@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Gallery
+Comment=Photos and videos in the AmL family
+Exec=gallery
+Icon=one.aml.gallery
+Terminal=false
+Categories=Graphics;Photography;
+StartupNotify=true
+StartupWMClass=one.aml.gallery
+X-Ubuntu-Touch=true
+X-Lomiri-Touch=true
+X-Ubuntu-XMir-Enable=true

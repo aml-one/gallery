@@ -1,0 +1,27 @@
+---
+description: Gallery agent
+alwaysApply: true
+---
+
+# Gallery agent
+
+Start **every** response with exactly: `[AmL] `
+
+Gallery is the AmL One World photo app (`one.aml.gallery`). Checkout:
+`C:\Users\ambru\source\repos\aml-systems\gallery`
+
+## Before you start
+
+If `graphify-out/graph.json` exists, prefer `graphify query` from **this**
+repo. After code changes: `graphify update .` here. Never query MessageMe.
+
+## Hard gates
+
+- Do not vendor `aml_ui` or bird PNGs. Import `package:aml_ui/aml_ui.dart`.
+- Settings always start with `SettingsAboutHero`.
+- Android biometrics use `FlutterFragmentActivity`. Do not change MessageMe's activity.
+- Client APK / OTA / Frankfurt deploy only when the user asks in this conversation.
+- Do not put Gallery on AmL One unless this conversation said **publish** and
+  meant the store. Use `GALLERY_LISTING` in `aml_one_store/server/src/catalog.ts`
+  and keep **One Drop** as a What's inside feature. See
+  `never-store-without-publish.mdc`.

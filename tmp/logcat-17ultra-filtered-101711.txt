@@ -1,0 +1,337 @@
+﻿
+09-01 10:17:00.268  3494  4287 D AmlWifiScoreReportInjector: getMaxRssiInWaeknet weaknetRssi = -72
+09-01 10:17:00.290  1978  3200 I SDM     : InterVmIpcUvmIntfImpl::SendCommand: response for cmd id: 1, status: 0
+09-01 10:17:00.545 29544 31763 D AirGrab : frame 320x240 hands=0 gaze=false look=null in=false
+09-01 10:17:00.728  3494  4166 D AlarmManager: mBroadcastRefCount -> 1
+09-01 10:17:00.732  3494  3494 D AlarmManager: mBroadcastRefCount -> 0
+09-01 10:17:00.784  1943  1943 I sensors-hal: send_sync_sensor_request:441, send sync request
+09-01 10:17:00.784  1943  1943 I sensors-hal: send_sync_sensor_request:474, wait for notification of response
+09-01 10:17:00.785  1943  1943 I sensors-hal: send_sync_sensor_request:480, takes 1 ms to receive the response with 0
+09-01 10:17:00.790  1943  1943 I sensors-hal: send_sync_sensor_request:441, send sync request
+09-01 10:17:00.790  1943  1943 I sensors-hal: send_sync_sensor_request:474, wait for notification of response
+09-01 10:17:00.790  1943  1943 I sensors-hal: send_sync_sensor_request:480, takes 0 ms to receive the response with 0
+09-01 10:17:00.799  3494  3569 D FileUtils: Rounded bytes from 15741366272 to 16000000000
+09-01 10:17:00.938  1947  7483 I WifiHAL : event received NL80211_CMD_VENDOR, vendor_id = 0x1374, subcmd = 0xd
+09-01 10:17:00.940 32073 32147 I mars::stn: [longlink_connect_monitor.cc:122, 
+__LongLinkStateToSystemLog]:longlink_progress longlink state: connected time: 71675328
+09-01 10:17:00.953 32073 32250 I mars::stn: [longlink_connect_monitor.cc:538, OnHeartbeatAlarmSet]:longlink_progress 
+on_heartbeat_set, time: 71675342, time interval:210000
+09-01 10:17:00.956 32073 32250 I mars::stn: [longlink_connect_monitor.cc:538, OnHeartbeatAlarmSet]:longlink_progress 
+on_heartbeat_set, time: 71675345, time interval:210000
+09-01 10:17:01.174  3494  4166 D AlarmManager: mBroadcastRefCount -> 1
+09-01 10:17:01.178  3494  4272 D AlarmManager: mBroadcastRefCount -> 0
+09-01 10:17:01.186  3494  3675 D BatteryStatsManagerStub: noteWifiScanStartedLocked 1010
+09-01 10:17:01.192  2778  2778 W wificond: Scan aborted
+09-01 10:17:01.193  3106  3193 I LOWI-9.0.1.125: [LOWIUtils] responseToOutPostcard - TO: FreeWifiScanObserver, FROM:   
+LOWI-SERVER, RESP:  LOWI_ASYNC_DISCOVERY_SCAN_RESULTS
+09-01 10:17:01.193  3494  3569 D WifiNl80211Manager: Scan failed event with error code: 3
+09-01 10:17:01.193  3494  3569 D WifiNative: Scan failed event: errorCode: -7
+09-01 10:17:01.193  3494  4284 W WificondScannerImpl: Scan failed: error code: -7
+09-01 10:17:01.678 29544 29544 I flutter : AIRGRAB frame shape=none in=false look=false att=0.00 
+hud=AirGrabHud.listening phase=idle
+09-01 10:17:01.825  3494  5608 W ActivityManagerServiceImpl: Sending non-protected broadcast 
+com.modemenhance.ACTION_MODEMWIFI_RSSI_POLL from system 5364:com.android.phone/1001 pkg com.android.phone. Callers=
+09-01 10:17:01.828  5364  5364 D AmlSlaveWifiManager: getWifiSlaveConnectionInfo
+09-01 10:17:01.863  3494  4339 I MdnsReplySender: Sending {MdnsReplyInfo: /[fe80::ada2:7efe:139:d592%wlan0]:5353 to 
+/[ff02::fb]:5353, answers: 2, additionalAnswers: 0, knownAnswers: 0, sendDelayMs 29}
+09-01 10:17:01.864  3494  4339 I MdnsReplySender: Sending {MdnsReplyInfo: /192.168.31.198:5353 to /224.0.0.251:5353, 
+answers: 2, additionalAnswers: 0, knownAnswers: 0, sendDelayMs 29}
+09-01 10:17:01.881 17059 17577 I lyra-mpt: MiplayTransportSession::CreateKcpSession:198 session=63713 rtt=78 srtt=95 
+rto=407 cwnd=29 incr=40832 srh=29 nsend=1132 nresend=38 nfastresend=0 nsent=1132 maxxmit=5
+09-01 10:17:01.895  3494  4339 I MdnsReplySender: Sending {MdnsReplyInfo: /192.168.31.198:5353 to /224.0.0.251:5353, 
+answers: 2, additionalAnswers: 0, knownAnswers: 0, sendDelayMs 68}
+09-01 10:17:01.944  3494  4339 I MdnsReplySender: Sending {MdnsReplyInfo: /[fe80::ada2:7efe:139:d592%wlan1]:5353 to 
+/[ff02::fb]:5353, answers: 2, additionalAnswers: 0, knownAnswers: 0, sendDelayMs 117}
+09-01 10:17:01.946 29544 31763 D AirGrab : frame 320x240 hands=0 gaze=false look=null in=false
+09-01 10:17:02.169  3494  4333 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+09-01 10:17:02.171  3494  4333 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+09-01 10:17:02.171  3494  4333 D InetDiagMessage: Destroyed live tcp sockets for uids={10362} in 4ms
+09-01 10:17:02.173  3494  4333 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+09-01 10:17:02.175  3494  4333 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+09-01 10:17:02.175  3494  4333 D InetDiagMessage: Destroyed live tcp sockets for uids={20362} in 4ms
+09-01 10:17:02.865 32211 32376 I chromium: [32376:0901/101702.865619:INFO:socket_impl.cc(157)] andromeda init, build 
+time: Apr 27 2026,07:50:33
+09-01 10:17:02.865 32211 32376 I chromium: [32376:0901/101702.865710:INFO:socket_impl.cc(158)] default supported QUIC 
+versions: RFCv1
+09-01 10:17:02.865 32211 32376 I chromium: [32376:0901/101702.865759:INFO:socket_impl.cc(173)]  pipe fd[0] 260, fd[1] 
+261
+09-01 10:17:02.919  3494  4272 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=8914, [ Capabilities: 
+NOT_RESTRICTED&TRUSTED&NOT_VPN&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10441 RequestorUid: 10441 RequestorPkg: 
+com.tencent.mm UnderlyingNetworks: Null] ]
+09-01 10:17:02.919  3494  4272 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=8914, [ 
+Capabilities: NOT_RESTRICTED&TRUSTED&NOT_VPN&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10441 RequestorUid: 10441 
+RequestorPkg: com.tencent.mm UnderlyingNetworks: Null] ]
+09-01 10:17:02.919  3494  4272 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=8914, [ 
+Capabilities: NOT_RESTRICTED&TRUSTED&NOT_VPN&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10441 RequestorUid: 10441 
+RequestorPkg: com.tencent.mm UnderlyingNetworks: Null] ]
+09-01 10:17:02.919  3494  4272 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=8914, [ 
+Capabilities: NOT_RESTRICTED&TRUSTED&NOT_VPN&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10441 RequestorUid: 10441 
+RequestorPkg: com.tencent.mm UnderlyingNetworks: Null] ]
+09-01 10:17:02.944  1947  7483 I WifiHAL : event received NL80211_CMD_VENDOR, vendor_id = 0x1374, subcmd = 0xd
+09-01 10:17:03.014 32430 32430 W wfdhdcphalservice: libminijail[32430]: allowing syscall: sendto
+09-01 10:17:03.014 32430 32430 W wfdhdcphalservice: libminijail[32430]: allowing syscall: socket
+09-01 10:17:03.097     1     1 I libc    : kill: send 9 to pid -32430
+09-01 10:17:03.195  3494  4166 D AlarmManager: mBroadcastRefCount -> 1
+09-01 10:17:03.198  3494  4272 D AlarmManager: mBroadcastRefCount -> 0
+09-01 10:17:03.202  3494  3675 D BatteryStatsManagerStub: noteWifiScanStartedLocked 1010
+09-01 10:17:03.202  2778  2778 W wificond: Scan aborted
+09-01 10:17:03.202  3494  5292 D WifiNl80211Manager: Scan failed event with error code: 3
+09-01 10:17:03.202  3494  5292 D WifiNative: Scan failed event: errorCode: -7
+09-01 10:17:03.203  3106  3193 I LOWI-9.0.1.125: [LOWIUtils] responseToOutPostcard - TO: FreeWifiScanObserver, FROM:   
+LOWI-SERVER, RESP:  LOWI_ASYNC_DISCOVERY_SCAN_RESULTS
+09-01 10:17:03.206  3494  4284 W WificondScannerImpl: Scan failed: error code: -7
+09-01 10:17:03.246 32211 32380 W HARDCODER: [localsocket.h,uninit:218]"uninit, pipe:[0,0], m_fd:0, queue:0, flag:1"
+09-01 10:17:03.246 32211 32380 D HARDCODER: [localsocket.h,createSocket:252]"createSocket, localPath: 
+com.tencent.mm.hardcoder.client.sock, remotePath: miui_booster"
+09-01 10:17:03.246 32211 32380 W HARDCODER: [localsocket.h,createSocket:313]"createSocket, connect socket, ret:0, 
+local:com.tencent.mm.hardcoder.client.sock, remote:miui_booster"
+09-01 10:17:03.246 32211 32380 W HARDCODER: [localsocket.h,createSocket:355]"create ClientProtocal socket:421 
+local:com.tencent.mm.hardcoder.client.sock remote:miui_booster"
+09-01 10:17:03.248 32211 32455 D HARDCODER: [localsocket.h,loop:128]"loop, m_fd:421, maxfd:421, isServer:0"
+09-01 10:17:03.248 32211 32455 E HARDCODER: [localsocket.h,loop:201]"loop, recv error, fd:421, ret:0, errno:0"
+09-01 10:17:03.248 32211 32455 E HARDCODER: [client.h,recvEvent:161]"LocalsocketClient recvEvent EVENT_ERROR: uid:0, 
+path:(null), fd:421. Reconnect now."
+09-01 10:17:03.255 32211 32455 D HARDCODER: [localsocket.h,loop:185]"loop, poll success, revents&POLLIN:1, read pipe 
+ret:4"
+09-01 10:17:03.255 32211 32455 D HARDCODER: [localsocket.h,checkCanWrite:63]"checkCanWrite poll ret:1 
+revent&POLLOUT:4, fd:421"
+09-01 10:17:03.255 32211 32455 E HARDCODER: [localsocket.h,loop:139]"loop, send failed, fd:421, m_fd:421"
+09-01 10:17:03.255 32211 32455 E HARDCODER: [client.h,recvEvent:161]"LocalsocketClient recvEvent EVENT_ERROR: uid:0, 
+path:(null), fd:421. Reconnect now."
+09-01 10:17:03.255 32211 32455 W HARDCODER: [localsocket.h,uninit:218]"uninit, pipe:[418,419], m_fd:421, queue:1, 
+flag:-1"
+09-01 10:17:03.255 32211 32455 W HARDCODER: [client.h,localsocketClientThread:269]"localsocketClientThread finish. 
+tid:32455"
+09-01 10:17:03.286  3494  4287 D AmlWifiScoreReportInjector: getMaxRssiInWaeknet weaknetRssi = -72
+09-01 10:17:03.290 29544 31763 D AirGrab : frame 320x240 hands=0 gaze=false look=null in=false
+09-01 10:17:03.292  3494  4272 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=8916, [ Capabilities: 
+INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10441 RequestorUid: 10441 RequestorPkg: 
+com.tencent.mm UnderlyingNetworks: Null] ]
+09-01 10:17:03.292  3494  4272 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=8916, [ 
+Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10441 RequestorUid: 10441 
+RequestorPkg: com.tencent.mm UnderlyingNetworks: Null] ]
+09-01 10:17:03.292  3494  4272 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=8916, [ 
+Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10441 RequestorUid: 10441 
+RequestorPkg: com.tencent.mm UnderlyingNetworks: Null] ]
+09-01 10:17:03.292  3494  4272 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=8916, [ 
+Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10441 RequestorUid: 10441 
+RequestorPkg: com.tencent.mm UnderlyingNetworks: Null] ]
+09-01 10:17:03.464  3494  4339 I MdnsReplySender: Sending {MdnsReplyInfo: /192.168.31.96:5353 to /224.0.0.251:5353, 
+answers: 2, additionalAnswers: 0, knownAnswers: 0, sendDelayMs 0}
+09-01 10:17:03.465  3494  4339 I MdnsReplySender: Sending {MdnsReplyInfo: /[fe80::c6c7:965c:d439:76d8%wlan1]:5353 to 
+/[ff02::fb]:5353, answers: 2, additionalAnswers: 0, knownAnswers: 0, sendDelayMs 0}
+09-01 10:17:03.475  3494  4339 I MdnsReplySender: Sending {MdnsReplyInfo: /192.168.31.96:5353 to /224.0.0.251:5353, 
+answers: 2, additionalAnswers: 0, knownAnswers: 0, sendDelayMs 0}
+09-01 10:17:03.476  3494  4339 I MdnsReplySender: Sending {MdnsReplyInfo: /[fe80::c6c7:965c:d439:76d8%wlan0]:5353 to 
+/[ff02::fb]:5353, answers: 2, additionalAnswers: 0, knownAnswers: 0, sendDelayMs 0}
+09-01 10:17:03.489  3494  3640 W BroadcastQueue: SmartPower Denial: receiving Intent { 
+act=android.net.wifi.WIFI_STATE_CHANGED flg=0x4000010 xflg=0x4 (has extras) } ordered=false from null (uid -1) to 
+ProcessRecord{da8458 32211:com.tencent.mm/u0a441}
+09-01 10:17:03.489  3494  3640 W BroadcastQueue: SmartPower Denial: receiving Intent { 
+act=android.net.wifi.STATE_CHANGE flg=0x4000010 xflg=0x4 (has extras) } ordered=false from null (uid -1) to 
+ProcessRecord{da8458 32211:com.tencent.mm/u0a441}
+09-01 10:17:03.489  3494  3640 W BroadcastQueue: SmartPower Denial: receiving Intent { 
+act=android.net.wifi.WIFI_STATE_CHANGED flg=0x4000010 xflg=0x4 (has extras) } ordered=false from null (uid -1) to 
+ProcessRecord{da8458 32211:com.tencent.mm/u0a441}
+09-01 10:17:03.489  3494  3640 W BroadcastQueue: SmartPower Denial: receiving Intent { 
+act=android.net.wifi.STATE_CHANGE flg=0x4000010 xflg=0x4 (has extras) } ordered=false from null (uid -1) to 
+ProcessRecord{da8458 32211:com.tencent.mm/u0a441}
+09-01 10:17:03.489  3494  3640 W BroadcastQueue: SmartPower Denial: receiving Intent { 
+act=android.net.wifi.WIFI_STATE_CHANGED flg=0x4000010 xflg=0x4 (has extras) } ordered=false from null (uid -1) to 
+ProcessRecord{da8458 32211:com.tencent.mm/u0a441}
+09-01 10:17:03.489  3494  3640 W BroadcastQueue: SmartPower Denial: receiving Intent { 
+act=android.net.wifi.STATE_CHANGE flg=0x4000010 xflg=0x4 (has extras) } ordered=false from null (uid -1) to 
+ProcessRecord{da8458 32211:com.tencent.mm/u0a441}
+09-01 10:17:03.495  3494  5887 D AS.BtHelper: isBluetoothScoOn() mBluetoothHeadset is null: 
+falsemBluetoothHeadsetDevice is null: true
+09-01 10:17:03.495  3494  3569 D AS.BtHelper: isBluetoothScoOn() mBluetoothHeadset is null: 
+falsemBluetoothHeadsetDevice is null: true
+09-01 10:17:03.496  3494  5887 D AS.BtHelper: isBluetoothScoOn() mBluetoothHeadset is null: 
+falsemBluetoothHeadsetDevice is null: true
+09-01 10:17:03.498  3494  5887 D AS.BtHelper: isBluetoothScoOn() mBluetoothHeadset is null: 
+falsemBluetoothHeadsetDevice is null: true
+09-01 10:17:03.517  3494  5608 D AS.BtHelper: isBluetoothScoOn() mBluetoothHeadset is null: 
+falsemBluetoothHeadsetDevice is null: true
+09-01 10:17:03.544 32211 32211 D [KindaLib] JniHelper: map_interface_default_constructor _classname  
+com.tencent.kinda.framework.widget.base.MMKProgressDialogImpl _interface KProgressDialog
+09-01 10:17:03.544 32211 32211 D [KindaLib] JniHelper: map_interface_default_constructor _classname  
+com.tencent.kinda.framework.widget.base.KindaCardNumberEditViewImpl _interface KCardNumberEditView
+09-01 10:17:03.547 32211 32211 D [KindaLib] JniHelper: map_interface_default_constructor _classname  
+com.tencent.kinda.framework.app.KTransferPayServiceImpl _interface KTransferPayService
+09-01 10:17:03.553  3494  5608 D AS.BtHelper: isBluetoothScoOn() mBluetoothHeadset is null: 
+falsemBluetoothHeadsetDevice is null: true
+09-01 10:17:03.553  3494  5859 D AS.BtHelper: isBluetoothScoOn() mBluetoothHeadset is null: 
+falsemBluetoothHeadsetDevice is null: true
+09-01 10:17:03.568  3494  5608 D FileUtils: Rounded bytes from 15741366272 to 16000000000
+09-01 10:17:03.685 32073 32250 I mars::stn: [longlink_connect_monitor.cc:538, OnHeartbeatAlarmSet]:longlink_progress 
+on_heartbeat_set, time: 71678074, time interval:210000
+09-01 10:17:03.700  1101  1176 D DrmLibFs: gpfile_readwrite_helper: 26032 bytes actually read
+09-01 10:17:03.700  1101  1176 D DrmLibFs: gpfile_read returns as err:0, num_bytes_read:26032
+09-01 10:17:03.701  3109  3109 E vendor.qti.hardware.soter: check AK send cmd failed
+09-01 10:17:03.710  1101  1177 D DrmLibFs: gpfile_readwrite_helper: 26032 bytes actually read
+09-01 10:17:03.710  1101  1177 D DrmLibFs: gpfile_read returns as err:0, num_bytes_read:26032
+09-01 10:17:03.711  3109  3109 E vendor.qti.hardware.soter: check AK send cmd failed
+09-01 10:17:03.714  1101  1176 D DrmLibFs: gpfile_readwrite_helper: 26032 bytes actually read
+09-01 10:17:03.714  1101  1176 D DrmLibFs: gpfile_read returns as err:0, num_bytes_read:26032
+09-01 10:17:03.715  3109  3109 E vendor.qti.hardware.soter: remove AK send cmd failed
+09-01 10:17:03.717  1101  1175 D DrmLibFs: gpfile_readwrite_helper: 26032 bytes actually read
+09-01 10:17:03.717  1101  1175 D DrmLibFs: gpfile_read returns as err:0, num_bytes_read:26032
+09-01 10:17:03.718  3109  3109 E vendor.qti.hardware.soter: remove AK send cmd failed
+09-01 10:17:03.722  1101  1174 D DrmLibFs: gpfile_readwrite_helper: 26032 bytes actually read
+09-01 10:17:03.722  1101  1174 D DrmLibFs: gpfile_read returns as err:0, num_bytes_read:26032
+09-01 10:17:03.726  1101  1174 D DrmLibFs: gpfile_readwrite_helper: 26032 bytes actually read
+09-01 10:17:03.727  1101  1174 D DrmLibFs: gpfile_read returns as err:0, num_bytes_read:26032
+09-01 10:17:03.729  1101  1138 D DrmLibRpmb: RPMB_SERVICE Dispatch starts! 
+09-01 10:17:03.729  1101  1138 D DrmLibRpmb: Received command id = 259
+09-01 10:17:03.729  1101  1138 D DrmLibRpmb: CMD:259, num_sectors: 2, rel_wr_count: 2
+09-01 10:17:03.730  1101  1138 D DrmLibRpmb: CMD:259, status:0
+09-01 10:17:03.730  1101  1138 D DrmLibRpmb: RPMB_SERVICE Dispatch ends! 
+09-01 10:17:03.750 32211 32228 W System.err: readComment:length bytes data = 0,0,
+09-01 10:17:03.778  3494  5594 D FileUtils: Rounded bytes from 15741366272 to 16000000000
+09-01 10:17:03.815 32211 32270 I com.tencent.mm: Explicit concurrent mark compact GC freed 8905KB AllocSpace bytes, 
+17(768KB) LOS objects, 43% free, 40MB/72MB, paused 1.712ms,2.729ms total 112.228ms
+09-01 10:17:03.848  3494  5594 D FileUtils: Rounded bytes from 15741366272 to 16000000000
+09-01 10:17:03.898 32073 32250 I mars::stn: [longlink_connect_monitor.cc:538, OnHeartbeatAlarmSet]:longlink_progress 
+on_heartbeat_set, time: 71678287, time interval:210000
+09-01 10:17:03.912 32211 32270 I com.tencent.mm: Explicit concurrent mark compact GC freed 2488KB AllocSpace bytes, 
+5(100KB) LOS objects, 45% free, 38MB/70MB, paused 544us,2.287ms total 95.775ms
+09-01 10:17:04.658 29544 31763 D AirGrab : frame 320x240 hands=0 gaze=false look=null in=false
+09-01 10:17:04.732  3494  3640 W BroadcastQueue: SmartPower Denial: receiving Intent { 
+act=android.net.wifi.WIFI_STATE_CHANGED flg=0x4000010 xflg=0x4 (has extras) } ordered=false from null (uid -1) to 
+ProcessRecord{da8458 32211:com.tencent.mm/u0a441}
+09-01 10:17:04.732  3494  3640 W BroadcastQueue: SmartPower Denial: receiving Intent { 
+act=android.net.wifi.STATE_CHANGE flg=0x4000010 xflg=0x4 (has extras) } ordered=false from null (uid -1) to 
+ProcessRecord{da8458 32211:com.tencent.mm/u0a441}
+09-01 10:17:04.880  3494  5292 W ActivityManagerServiceImpl: Sending non-protected broadcast 
+com.modemenhance.ACTION_MODEMWIFI_RSSI_POLL from system 5364:com.android.phone/1001 pkg com.android.phone. Callers=
+09-01 10:17:04.884  5364  5364 D AmlSlaveWifiManager: getWifiSlaveConnectionInfo
+09-01 10:17:04.954  1947  7483 I WifiHAL : event received NL80211_CMD_VENDOR, vendor_id = 0x1374, subcmd = 0xd
+09-01 10:17:05.089  1943  1943 I sensors-hal: send_sensor_config_request:542, resampler is used, set resampler config
+09-01 10:17:05.089  1943  1943 I sensors-hal: send_sync_sensor_request:441, send sync request
+09-01 10:17:05.089  1943  1943 I sensors-hal: send_sync_sensor_request:474, wait for notification of response
+09-01 10:17:05.090  1943  1943 I sensors-hal: send_sync_sensor_request:480, takes 1 ms to receive the response with 0
+09-01 10:17:05.205  3494  4339 I MdnsReplySender: Sending {MdnsReplyInfo: /192.168.31.96:5353 to /224.0.0.251:5353, 
+answers: 2, additionalAnswers: 0, knownAnswers: 0, sendDelayMs 0}
+09-01 10:17:05.205  3494  4339 I MdnsReplySender: Sending {MdnsReplyInfo: /[fe80::c6c7:965c:d439:76d8%wlan1]:5353 to 
+/[ff02::fb]:5353, answers: 2, additionalAnswers: 0, knownAnswers: 0, sendDelayMs 0}
+09-01 10:17:05.207  3494  4166 D AlarmManager: mBroadcastRefCount -> 1
+09-01 10:17:05.208  3494  4272 D AlarmManager: mBroadcastRefCount -> 0
+09-01 10:17:05.217  3494  4339 I MdnsReplySender: Sending {MdnsReplyInfo: /192.168.31.96:5353 to /224.0.0.251:5353, 
+answers: 2, additionalAnswers: 0, knownAnswers: 0, sendDelayMs 0}
+09-01 10:17:05.219  3494  4339 I MdnsReplySender: Sending {MdnsReplyInfo: /[fe80::c6c7:965c:d439:76d8%wlan0]:5353 to 
+/[ff02::fb]:5353, answers: 2, additionalAnswers: 0, knownAnswers: 0, sendDelayMs 0}
+09-01 10:17:05.222  3494  3675 D BatteryStatsManagerStub: noteWifiScanStartedLocked 1010
+09-01 10:17:05.223  2778  2778 W wificond: Scan aborted
+09-01 10:17:05.223  3494  5292 D WifiNl80211Manager: Scan failed event with error code: 3
+09-01 10:17:05.223  3494  5292 D WifiNative: Scan failed event: errorCode: -7
+09-01 10:17:05.223  3494  4284 W WificondScannerImpl: Scan failed: error code: -7
+09-01 10:17:05.223  3106  3193 I LOWI-9.0.1.125: [LOWIUtils] responseToOutPostcard - TO: FreeWifiScanObserver, FROM:   
+LOWI-SERVER, RESP:  LOWI_ASYNC_DISCOVERY_SCAN_RESULTS
+09-01 10:17:05.317  3494  3559 I system_server: Background young concurrent mark compact GC freed 89MB AllocSpace 
+bytes, 291(7348KB) LOS objects, 44% free, 121MB/217MB, paused 2.116ms,4.915ms total 109.205ms
+09-01 10:17:05.717 29544 29544 I flutter : AIRGRAB frame shape=none in=false look=false att=0.00 
+hud=AirGrabHud.listening phase=idle
+09-01 10:17:05.997 29544 31763 D AirGrab : frame 320x240 hands=0 gaze=false look=null in=false
+09-01 10:17:06.015 32544 32544 W ip      : type=1400 audit(0.0:143769): avc:  denied  { bind } for  
+scontext=u:r:untrusted_app:s0:c185,c257,c512,c768 tcontext=u:r:untrusted_app:s0:c185,c257,c512,c768 
+tclass=netlink_route_socket permissive=0 bug=b/155595000
+09-01 10:17:06.019 32073 32532 W System.err: readComment:length bytes data = 0,0,
+09-01 10:17:06.026 32073 32147 I mars::stn: [longlink_connect_monitor.cc:122, 
+__LongLinkStateToSystemLog]:longlink_progress longlink state: disconnect reason user disconnect, disconnected time: 
+71680414
+09-01 10:17:06.028 32073 32147 I mars::stn: [longlink_connect_monitor.cc:122, 
+__LongLinkStateToSystemLog]:longlink_progress longlink state: connecting time: 71680416
+09-01 10:17:06.089  3494  5859 D FileUtils: Rounded bytes from 15741366272 to 16000000000
+09-01 10:17:06.139 32073 32147 I mars::stn: [longlink_connect_monitor.cc:289, __IntervalConnect]:longlink_progress 
+next connect interval: 30000, process active state: true, process foreground: false
+09-01 10:17:06.146 32073 32147 I mars::stn: [longlink_connect_monitor.cc:122, 
+__LongLinkStateToSystemLog]:longlink_progress longlink state: connect failed connect socket error, disconnected time: 
+71680534
+09-01 10:17:06.149 32073 32147 I mars::stn: [longlink_connect_monitor.cc:122, 
+__LongLinkStateToSystemLog]:longlink_progress longlink state: connecting time: 71680537
+09-01 10:17:06.228  3494  4339 I MdnsReplySender: Sending {MdnsReplyInfo: /[fe80::c6c7:965c:d439:76d8%wlan1]:5353 to 
+/[ff02::fb]:5353, answers: 2, additionalAnswers: 0, knownAnswers: 0, sendDelayMs 0}
+09-01 10:17:06.228  3494  4339 I MdnsReplySender: Sending {MdnsReplyInfo: /192.168.31.96:5353 to /224.0.0.251:5353, 
+answers: 2, additionalAnswers: 0, knownAnswers: 0, sendDelayMs 0}
+09-01 10:17:06.229  3494  4339 I MdnsReplySender: Sending {MdnsReplyInfo: /[fe80::c6c7:965c:d439:76d8%wlan0]:5353 to 
+/[ff02::fb]:5353, answers: 2, additionalAnswers: 0, knownAnswers: 0, sendDelayMs 0}
+09-01 10:17:06.231  3494  4339 I MdnsReplySender: Sending {MdnsReplyInfo: /192.168.31.96:5353 to /224.0.0.251:5353, 
+answers: 2, additionalAnswers: 0, knownAnswers: 0, sendDelayMs 0}
+09-01 10:17:06.305  3494  4287 D AmlWifiScoreReportInjector: getMaxRssiInWaeknet weaknetRssi = -72
+09-01 10:17:06.580 17059 17485 I lyra-conn-phys: PhysConnHandler::DoSendProtocolFrame:208 phys_conn_id=48E4BD74, 
+frame_type=4(keep_alive_request), data.len=15
+09-01 10:17:06.580 17059 17485 I lyra-conn-phys: PhysConnHandler::SendPayload:137 phys_conn_id=48E4BD74, 
+device_id=53AB8D62, medium_type=100, options={type=1(physical), timeout=10000, restrict=1/1}, data={hash=303418985, 
+len=15}
+09-01 10:17:06.581 17059 17577 I lyra-mpt: MiplayTransportSession::CreateKcpSession:198 session=63713 rtt=78 srtt=95 
+rto=407 cwnd=29 incr=40832 srh=29 nsend=1133 nresend=38 nfastresend=0 nsent=1132 maxxmit=5
+09-01 10:17:06.703 17059 17485 I lyra-conn-phys: PhysConnHandler::SendPayload:188 finish, phys_conn_id=48E4BD74, 
+data={hash=303418985, len=15}, code=0, msg=success
+09-01 10:17:06.703 17059 17485 I lyra-conn-phys: PhysConnHandler::DoSendProtocolFrame:208 phys_conn_id=48E4BD74, 
+frame_type=4(keep_alive_request), data.len=20
+09-01 10:17:06.703 17059 17485 I lyra-conn-phys: PhysConnHandler::SendPayload:137 phys_conn_id=48E4BD74, 
+device_id=53AB8D62, medium_type=100, options={type=1(physical), timeout=10000, restrict=1/1}, data={hash=539289787, 
+len=20}
+09-01 10:17:06.791 17059 17485 I lyra-conn-phys: PhysConnHandler::SendPayload:188 finish, phys_conn_id=48E4BD74, 
+data={hash=539289787, len=20}, code=0, msg=success
+09-01 10:17:06.952  1947  7483 I WifiHAL : event received NL80211_CMD_VENDOR, vendor_id = 0x1374, subcmd = 0xd
+09-01 10:17:07.334 29544 31763 D AirGrab : frame 320x240 hands=0 gaze=false look=null in=false
+09-01 10:17:07.716  3494  5292 D FileUtils: Rounded bytes from 15741366272 to 16000000000
+09-01 10:17:07.885  3494  4924 D SSRU-CpuResourceTracker: [deal]doCpuMonitor:AppCpuState{uid=1010, pkgName='pkg_1010', 
+usages=0.963, duringTime=120235, details={android.hardware.wifi-service=0.848, wpa_supplicant=0.091, wificond=0.024}, 
+state=0, stateUpdateTime={}, restricter=0}
+09-01 10:17:07.885  3494  4924 D SSRU-CpuResourceTracker: [deal]doCpuMonitor:AppCpuState{uid=10110, 
+pkgName='com.android.providers.blockednumber', usages=0.008, duringTime=120239, details={android.process.acore=0.008}, 
+state=0, stateUpdateTime={}, restricter=0}
+09-01 10:17:07.885  3494  4924 D SSRU-CpuResourceTracker: [deal]doCpuMonitor:AppCpuState{uid=10419, 
+pkgName='com.nemoholding.android.rubi', usages=0.024, duringTime=120237, details={com.nemoholding.android.rubi=0.024}, 
+state=0, stateUpdateTime={}, restricter=1}
+09-01 10:17:07.936  3494  5859 W ActivityManagerServiceImpl: Sending non-protected broadcast 
+com.modemenhance.ACTION_MODEMWIFI_RSSI_POLL from system 5364:com.android.phone/1001 pkg com.android.phone. Callers=
+09-01 10:17:07.940  5364  5364 D AmlSlaveWifiManager: getWifiSlaveConnectionInfo
+09-01 10:17:08.175 32073 32147 I mars::stn: [longlink_connect_monitor.cc:122, 
+__LongLinkStateToSystemLog]:longlink_progress longlink state: connected time: 71682564
+09-01 10:17:08.183 32073 32555 I mars::stn: [longlink_connect_monitor.cc:538, OnHeartbeatAlarmSet]:longlink_progress 
+on_heartbeat_set, time: 71682571, time interval:210000
+09-01 10:17:08.184 32073 32555 I mars::stn: [longlink_connect_monitor.cc:538, OnHeartbeatAlarmSet]:longlink_progress 
+on_heartbeat_set, time: 71682572, time interval:210000
+09-01 10:17:08.196 32073 32555 I mars::stn: [longlink_connect_monitor.cc:538, OnHeartbeatAlarmSet]:longlink_progress 
+on_heartbeat_set, time: 71682584, time interval:210000
+09-01 10:17:08.661 29544 31763 D AirGrab : frame 320x240 hands=0 gaze=false look=null in=false
+09-01 10:17:08.719 32073 32555 I mars::stn: [longlink_connect_monitor.cc:538, OnHeartbeatAlarmSet]:longlink_progress 
+on_heartbeat_set, time: 71683108, time interval:210000
+09-01 10:17:08.744 13265 13265 I SLM-Slad-iptablesManager: SEND SLA NDC COMMAND - PASS  
+/system/bin/iptables-wrapper-1.0 -w -t mangle -F qcom_SLA
+09-01 10:17:08.772 13265 13265 I SLM-Slad-iptablesManager: SEND SLA NDC COMMAND - PASS  
+/system/bin/iptables-wrapper-1.0 -w -t mangle -A qcom_SLA -p tcp -m state --state NEW -m statistic --mode random 
+--probability 0.800000 -j qcom_fw_wlan0
+09-01 10:17:08.790 13265 13265 I SLM-Slad-iptablesManager: SEND SLA NDC COMMAND - PASS  
+/system/bin/iptables-wrapper-1.0 -w -t mangle -A qcom_SLA -p tcp -m state --state NEW -m statistic --mode random 
+--probability 1.000000 -j qcom_fw_wlan1_wrapper
+09-01 10:17:08.809 13265 13265 I SLM-Slad-iptablesManager: SEND SLA NDC COMMAND - PASS  
+/system/bin/iptables-wrapper-1.0 -w -t mangle -A qcom_SLA -p tcp -m state --state NEW -m statistic --mode random 
+--probability 0.000000 -j qcom_fw_rmnet_data1_wrapper
+09-01 10:17:08.955  1947  7483 I WifiHAL : event received NL80211_CMD_VENDOR, vendor_id = 0x1374, subcmd = 0xd
+09-01 10:17:09.318  3494  4287 D AmlWifiScoreReportInjector: getMaxRssiInWaeknet weaknetRssi = -72
+09-01 10:17:09.797 29544 29544 I flutter : AIRGRAB frame shape=none in=false look=false att=0.00 
+hud=AirGrabHud.listening phase=idle
+09-01 10:17:09.832 13265 13265 I SLM-Slad-iptablesManager: SEND SLA NDC COMMAND - PASS  
+/system/bin/iptables-wrapper-1.0 -w -t mangle -F qcom_SLA
+09-01 10:17:09.848 13265 13265 I SLM-Slad-iptablesManager: SEND SLA NDC COMMAND - PASS  
+/system/bin/iptables-wrapper-1.0 -w -t mangle -A qcom_SLA -p tcp -m state --state NEW -m statistic --mode random 
+--probability 0.064250 -j qcom_fw_wlan0
+09-01 10:17:09.870 13265 13265 I SLM-Slad-iptablesManager: SEND SLA NDC COMMAND - PASS  
+/system/bin/iptables-wrapper-1.0 -w -t mangle -A qcom_SLA -p tcp -m state --state NEW -m statistic --mode random 
+--probability 0.500000 -j qcom_fw_wlan1_wrapper
+09-01 10:17:09.893 13265 13265 I SLM-Slad-iptablesManager: SEND SLA NDC COMMAND - PASS  
+/system/bin/iptables-wrapper-1.0 -w -t mangle -A qcom_SLA -p tcp -m state --state NEW -m statistic --mode random 
+--probability 1.000000 -j qcom_fw_rmnet_data1_wrapper
+09-01 10:17:09.999  3159  3159 I adbd    : adbd service requested 'shell,v2,TERM=dumb:export ANDROID_LOG_TAGS=''; exec 
+logcat '-d' '-t' '4000' '*:S' 'Flutter:V' 'AIRGRAB:V' 'OneDrop:V' 'gallery:V' 'AirGrab:V' 'Drop:V' 'libc:W' 
+'AndroidRuntime:E''
+09-01 10:17:10.019  1977  2062 W SnapAlloc: Error in GetStrideInBytes
+09-01 10:17:10.069 29544 31763 D AirGrab : frame 320x240 hands=0 gaze=false look=null in=false
+09-01 10:17:10.346  3159  3159 I adbd    : adbd service requested 'shell,v2,TERM=dumb:export ANDROID_LOG_TAGS=''; exec 
+logcat '-d' '-t' '8000''
+
+

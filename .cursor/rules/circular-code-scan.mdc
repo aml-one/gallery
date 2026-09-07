@@ -1,0 +1,66 @@
+---
+description: Circular code scan UI — match digits in the center, countdown below
+alwaysApply: true
+---
+
+# Circular code scan layout
+
+Whenever a page or screen shows an AmL circular visual code for someone to
+scan (sign-in, enrollment, key transfer), use this layout. Do not invent a
+caption-under-the-ring or side-card match code.
+
+**Reference:** App Builder `apps/web/components/circular-code.tsx` plus
+`apps/web/app/login/page.tsx`.
+
+## Required layout
+
+1. **Match digits in the center** of the white hole. Overlay the two-digit
+   code on the canvas (`centerLabel` / `.circularCodeCenter`). Never leave
+   the hole empty.
+2. **Countdown directly below** the code, centered: `Fresh for 18s`.
+3. **Sign-in pages** add a full-width primary button under the countdown:
+   **Sign in with OneAuth**. Optional: `Need the app? Get OneAuth` and a
+   short numbered list.
+
+## Forbidden
+
+```
+❌ Empty center + "Match code 37 · refreshes in 42s" under the ring
+❌ Match digits only in a card, caption, or row beside the code
+❌ Countdown above the code or inside the ring
+❌ Sign-in page with no primary OneAuth button under the countdown
+```
+
+```
+✅ Circle with "56" in the hole
+✅ "Fresh for 18s" under the circle
+✅ "Sign in with OneAuth" under the countdown (sign-in only)
+```
+
+Enrollment / transfer pages still put any match digits in the center and the
+countdown under the code. The primary button label may be "Open in OneAuth"
+when the action is enroll, not sign-in.
+
+This is the display contract. Do not change the circular-code codec, magics,
+or payload size to make the number fit.
+
+## Reserved slot (loading and refresh)
+
+Keep the circle, the countdown line, and (on sign-in) the OneAuth button in
+the layout even when no payload is ready yet. Paint an empty white disk with
+`··` in the hole, show `Getting a new code` under it, and leave the primary
+button in place (disabled or `href="#"`). Keep the last payload while a new
+channel opens. Do not remount the widget with a changing `key`.
+
+```
+❌ Unmount the ring while opening or refreshing a channel (the page jumps)
+❌ Swap the circle for a spinner, bird, or empty gap
+❌ Hide the code wrap until the payload arrives
+❌ Canvas without an intrinsic square size (defaults to 300×150)
+```
+
+```
+✅ Wrap is always size×size (`flex-shrink: 0`)
+✅ Countdown line always has min-height
+✅ Sign-in OneAuth button always in the tree
+```

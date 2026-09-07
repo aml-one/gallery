@@ -1,0 +1,29 @@
+# Append to /etc/caddy/Caddyfile on Frankfurt (scripts/frankfurt-caddy-gallery.sh).
+gallery.aml.one {
+	encode zstd gzip
+
+	handle /downloads* {
+		root * /home/ambrus/www/aml/gallery.aml.one
+		file_server
+		header Cache-Control "public, max-age=300"
+		@manifest path /downloads/version.json /downloads/releases.json
+		header @manifest Cache-Control "no-cache"
+	}
+
+	handle {
+		reverse_proxy 127.0.0.1:4070
+	}
+
+	header {
+		Strict-Transport-Security "max-age=31536000; includeSubDomains; preload"
+		X-Content-Type-Options "nosniff"
+		X-Frame-Options "DENY"
+		Referrer-Policy "strict-origin-when-cross-origin"
+		-Server
+	}
+
+	# Sealed album members are up to 80MB ciphertext.
+	request_body {
+		max_size 90MB
+	}
+}

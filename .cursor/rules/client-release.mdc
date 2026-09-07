@@ -1,0 +1,20 @@
+---
+description: Never build, publish, or OTA-deploy the Gallery client without explicit user approval
+alwaysApply: true
+---
+
+# Client release approval
+
+**Never build, publish, or OTA-deploy the Gallery client without the user
+explicitly asking in that conversation.**
+
+## Forbidden without an explicit request
+
+- `flutter build` in release mode for any platform
+- Any version bump
+- Frankfurt OTA / downloads upload
+
+## Allowed at any time
+
+- Debug builds and `flutter run`
+- Analyzer and tests

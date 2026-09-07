@@ -1,0 +1,20 @@
+---
+description: Graphify for Gallery only — never MessageMe
+alwaysApply: true
+---
+
+# Graphify — Gallery (`gallery`)
+
+Use this graph **only** when the task is Gallery. Never run `graphify` in MessageMe (`messageme`) for gallery work.
+
+Repo root: `C:\Users\ambru\source\repos\aml-systems\gallery`
+
+```powershell
+Set-Location 'C:\Users\ambru\source\repos\aml-systems\gallery'
+graphify query "<question>"
+graphify path "<A>" "<B>"
+graphify explain "<concept>"
+graphify update .
+```
+
+If `graphify-out/graph.json` is missing, run `graphify .` **here**. After Gallery code changes: `graphify update .` from this root.

@@ -1,0 +1,41 @@
+---
+description: Regenerate Settings Fun facts before every client publish
+alwaysApply: true
+---
+
+# Fun facts (Settings)
+
+Settings includes **Fun facts** (`app/lib/screens/settings_fun_facts_screen.dart`)
+backed by generated data in `app/lib/core/fun_facts_data.dart`.
+
+## Before every client publish
+
+Run from the Gallery repo root:
+
+```powershell
+.\scripts\update-fun-facts.ps1
+```
+
+This scans `app/lib`, the OneDrop tray client, changelog notes, and `version`,
+then rewrites `fun_facts_data.dart`.
+
+**Mandatory before:**
+
+- OTA publish / release APK builds
+
+Release scripts should call the updater automatically; when publishing
+manually or editing facts, run it yourself and commit the regenerated file.
+
+## Do not hand-edit
+
+- Edit quips or add new metric types in `scripts/update-fun-facts.ps1`, then re-run.
+- Never edit `app/lib/core/fun_facts_data.dart` directly — it is overwritten
+  on the next run.
+
+## Agent checklist on publish tasks
+
+When the user asks to build, publish, or release the **Gallery client**:
+
+1. Run `.\scripts\update-fun-facts.ps1`
+2. Include `app/lib/core/fun_facts_data.dart` in the commit if it changed
+3. Proceed with build/publish

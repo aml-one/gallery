@@ -1,0 +1,12 @@
+---
+description: Performance-first coding — optimize every change
+alwaysApply: true
+---
+
+# Performance
+
+Treat performance as a requirement on every task.
+
+The library grid is the hot path. Pinch must only change `crossAxisCount`.
+Do not rebuild the whole tree on every MediaStore notify. Decode thumbs at
+display size. Never poll MediaStore on a 2s timer.

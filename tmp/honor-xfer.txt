@@ -1,0 +1,1353 @@
+﻿
+09-01 09:40:54.784  1662  1703 I StatusBarDisable: setFlags what=0 which=1 pkg=Window{d7ea79 u0 
+one.aml.gallery/one.aml.gallery.MainActivity}
+09-01 09:40:54.788  1662 12247 I TaskOrganizerController: onTaskInfoChanged,task=Task{12d0e80 #1493 type=standard 
+I=one.aml.gallery/.MainActivity U=0 visible=true mode=fullscreen bound=Rect(0, 0 - 2000, 1200) translucent=false sz=1}
+09-01 09:40:58.342  1662  1732 I NotificationService: enqueueNotificationInternal: pkg=one.aml.gallery id=4071 
+notification=Notification(channel=*** shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x42 
+color=0x00000000 groupKey=silent vis=PRIVATE)
+09-01 09:40:58.343  1662  1732 I NotificationService: enqueueNotificationInternal Channel Info : pkg=one.aml.gallery 
+id=4071 importance =2
+09-01 09:40:58.416  1662 14104 D ActivityTaskManager: notify camera state=2 for ActivityRecord{a0ddf03 u0 
+one.aml.gallery/.MainActivity t1493 mode=fullscreen boundsRect(0, 0 - 2000, 1200)}
+09-01 09:40:58.622  1662 14104 D ActivityTaskManager: notify camera state=3 for ActivityRecord{a0ddf03 u0 
+one.aml.gallery/.MainActivity t1493 mode=fullscreen boundsRect(0, 0 - 2000, 1200)}
+09-01 09:41:00.380  1662  1732 I NotificationService: enqueueNotificationInternal: pkg=one.aml.gallery id=4071 
+notification=Notification(channel=*** shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x42 
+color=0x00000000 groupKey=silent vis=PRIVATE)
+09-01 09:41:00.381  1662 14104 D WifiService: acquireWifiLock, pid:20748, uid:10386, 
+binder:android.os.BinderProxy@e930496, lockMode:3, tag:gallery:onedrop, ws:null
+09-01 09:41:00.381  1662  1732 I NotificationService: enqueueNotificationInternal Channel Info : pkg=one.aml.gallery 
+id=4071 importance =2
+09-01 09:41:00.439  1662  1732 I NotificationService: enqueueNotificationInternal: pkg=one.aml.gallery id=4071 
+notification=Notification(channel=*** shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x42 
+color=0x00000000 groupKey=silent vis=PRIVATE)
+09-01 09:41:00.440  1662  1732 I NotificationService: enqueueNotificationInternal Channel Info : pkg=one.aml.gallery 
+id=4071 importance =2
+09-01 09:41:00.472  1662  1676 D ActivityTaskManager: notify camera state=0 for ActivityRecord{a0ddf03 u0 
+one.aml.gallery/.MainActivity t1493 mode=fullscreen boundsRect(0, 0 - 2000, 1200)}
+09-01 09:41:00.610  1662 14104 D ActivityTaskManager: notify camera state=1 for ActivityRecord{a0ddf03 u0 
+one.aml.gallery/.MainActivity t1493 mode=fullscreen boundsRect(0, 0 - 2000, 1200)}
+09-01 09:42:07.617  1662  1676 D UsageStatsService: drop event
+09-01 09:42:07.618  1662  1676 I UsageStatsService: User[0] Results: 62
+09-01 09:42:07.630  1662  1676 D UsageStatsService: drop event
+09-01 09:42:07.631  1662  1676 I UsageStatsService: User[0] Results: 62
+09-01 09:43:07.255  1662  1732 I NotificationService: enqueueNotificationInternal: pkg=one.aml.gallery id=4071 
+notification=Notification(channel=*** shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x42 
+color=0x00000000 groupKey=silent vis=PRIVATE)
+09-01 09:43:07.256  1662  1732 I NotificationService: enqueueNotificationInternal Channel Info : pkg=one.aml.gallery 
+id=4071 importance =2
+09-01 09:43:07.344  1662 12247 D ActivityTaskManager: notify camera state=2 for ActivityRecord{a0ddf03 u0 
+one.aml.gallery/.MainActivity t1493 mode=fullscreen boundsRect(0, 0 - 2000, 1200)}
+09-01 09:43:07.453  1662 12247 D ActivityTaskManager: notify camera state=3 for ActivityRecord{a0ddf03 u0 
+one.aml.gallery/.MainActivity t1493 mode=fullscreen boundsRect(0, 0 - 2000, 1200)}
+09-01 09:43:07.662  1662 12247 V WindowManager: Loading animations: layout params pkg=com.android.systemui resId=0x0
+09-01 09:43:07.662  1662 12247 D HwAppTransitionImpl: windowAnimations = 0 dose not come from system, not to override 
+it.
+09-01 09:43:07.663  1662 12247 D HwWindowManagerServiceEx: recompute display mode
+09-01 09:43:07.663  1662 12247 D HwWindowManagerServiceEx: recompute display mode
+09-01 09:43:07.663  1662 12247 D HwWindowManagerServiceEx: recompute display mode
+09-01 09:43:07.663  1662 12247 D HwWindowManagerServiceEx: recompute display mode
+09-01 09:43:07.663  1662 12247 D HwWindowManagerServiceEx: recompute display mode
+09-01 09:43:07.663  1662 12247 D HwWindowManagerServiceEx: recompute display mode
+09-01 09:43:07.663  1662 12247 D HwWindowManagerServiceEx: recompute display mode
+09-01 09:43:07.663  1662 12247 D HwWindowManagerServiceEx: recompute display mode
+09-01 09:43:07.664  1662 12247 D HwWindowManagerServiceEx: recompute display mode
+09-01 09:43:07.665  1662 12247 D HwWindowManagerServiceEx: recompute display mode
+09-01 09:43:07.666  1662 12247 D HwInputMethodManagerService: 
+removeImeSurfaceFromWindowAsync.android.os.BinderProxy@3a9cbe2
+09-01 09:43:07.666  1662  1676 D HwWindowManagerServiceEx: recompute display mode
+09-01 09:43:07.667  1662  1676 D HwWindowManagerServiceEx: recompute display mode
+09-01 09:43:07.667  1662  1676 D HwWindowManagerServiceEx: recompute display mode
+09-01 09:43:07.667  1662  1676 D HwWindowManagerServiceEx: recompute display mode
+09-01 09:43:07.667  1662  1676 D HwWindowManagerServiceEx: recompute display mode
+09-01 09:43:07.667  1662  1676 D HwWindowManagerServiceEx: recompute display mode
+09-01 09:43:07.667  1662  1676 D HwWindowManagerServiceEx: recompute display mode
+09-01 09:43:07.667  1662  1676 D HwWindowManagerServiceEx: recompute display mode
+09-01 09:43:07.667  1662  1676 D HwWindowManagerServiceEx: recompute display mode
+09-01 09:43:12.302  1662  1732 I NotificationService: enqueueNotificationInternal: pkg=one.aml.gallery id=4071 
+notification=Notification(channel=*** shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x42 
+color=0x00000000 groupKey=silent vis=PRIVATE)
+09-01 09:43:12.304  1662  1732 I NotificationService: enqueueNotificationInternal Channel Info : pkg=one.aml.gallery 
+id=4071 importance =2
+09-01 09:43:12.304  1662  1676 D WifiService: acquireWifiLock, pid:20748, uid:10386, 
+binder:android.os.BinderProxy@1d5dc1e, lockMode:3, tag:gallery:onedrop, ws:null
+09-01 09:43:12.313  1662  1732 I NotificationService: enqueueNotificationInternal: pkg=one.aml.gallery id=4071 
+notification=Notification(channel=*** shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x42 
+color=0x00000000 groupKey=silent vis=PRIVATE)
+09-01 09:43:12.314  1662  1732 I NotificationService: enqueueNotificationInternal Channel Info : pkg=one.aml.gallery 
+id=4071 importance =2
+09-01 09:43:12.370  1662 14104 D ActivityTaskManager: notify camera state=0 for ActivityRecord{a0ddf03 u0 
+one.aml.gallery/.MainActivity t1493 mode=fullscreen boundsRect(0, 0 - 2000, 1200)}
+09-01 09:43:12.486  1662 14104 D ActivityTaskManager: notify camera state=1 for ActivityRecord{a0ddf03 u0 
+one.aml.gallery/.MainActivity t1493 mode=fullscreen boundsRect(0, 0 - 2000, 1200)}
+09-01 09:43:45.551  1662  1732 I NotificationService: enqueueNotificationInternal: pkg=one.aml.gallery id=4071 
+notification=Notification(channel=*** shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x42 
+color=0x00000000 groupKey=silent vis=PRIVATE)
+09-01 09:43:45.553  1662  1732 I NotificationService: enqueueNotificationInternal Channel Info : pkg=one.aml.gallery 
+id=4071 importance =2
+09-01 09:43:45.701  1662  1676 D ActivityTaskManager: notify camera state=2 for ActivityRecord{a0ddf03 u0 
+one.aml.gallery/.MainActivity t1493 mode=fullscreen boundsRect(0, 0 - 2000, 1200)}
+09-01 09:43:45.820  1662 12247 D ActivityTaskManager: notify camera state=3 for ActivityRecord{a0ddf03 u0 
+one.aml.gallery/.MainActivity t1493 mode=fullscreen boundsRect(0, 0 - 2000, 1200)}
+09-01 09:43:50.602  1662  1732 I NotificationService: enqueueNotificationInternal: pkg=one.aml.gallery id=4071 
+notification=Notification(channel=*** shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x42 
+color=0x00000000 groupKey=silent vis=PRIVATE)
+09-01 09:43:50.603  1662  1732 I NotificationService: enqueueNotificationInternal Channel Info : pkg=one.aml.gallery 
+id=4071 importance =2
+09-01 09:43:50.603  1662 11124 D WifiService: acquireWifiLock, pid:20748, uid:10386, 
+binder:android.os.BinderProxy@422218, lockMode:3, tag:gallery:onedrop, ws:null
+09-01 09:43:50.615  1662  1732 I NotificationService: enqueueNotificationInternal: pkg=one.aml.gallery id=4071 
+notification=Notification(channel=*** shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x42 
+color=0x00000000 groupKey=silent vis=PRIVATE)
+09-01 09:43:50.616  1662  1732 I NotificationService: enqueueNotificationInternal Channel Info : pkg=one.aml.gallery 
+id=4071 importance =2
+09-01 09:43:50.673  1662  1676 D ActivityTaskManager: notify camera state=0 for ActivityRecord{a0ddf03 u0 
+one.aml.gallery/.MainActivity t1493 mode=fullscreen boundsRect(0, 0 - 2000, 1200)}
+09-01 09:43:50.789  1662  1676 D ActivityTaskManager: notify camera state=1 for ActivityRecord{a0ddf03 u0 
+one.aml.gallery/.MainActivity t1493 mode=fullscreen boundsRect(0, 0 - 2000, 1200)}
+09-01 09:44:59.615  1662  1732 I NotificationService: enqueueNotificationInternal: pkg=one.aml.gallery id=4071 
+notification=Notification(channel=*** shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x42 
+color=0x00000000 groupKey=silent vis=PRIVATE)
+09-01 09:44:59.615  1662  1732 I NotificationService: enqueueNotificationInternal Channel Info : pkg=one.aml.gallery 
+id=4071 importance =2
+09-01 09:44:59.757  1662  1677 D ActivityTaskManager: notify camera state=2 for ActivityRecord{a0ddf03 u0 
+one.aml.gallery/.MainActivity t1493 mode=fullscreen boundsRect(0, 0 - 2000, 1200)}
+09-01 09:44:59.876  1662  1676 D ActivityTaskManager: notify camera state=3 for ActivityRecord{a0ddf03 u0 
+one.aml.gallery/.MainActivity t1493 mode=fullscreen boundsRect(0, 0 - 2000, 1200)}
+09-01 09:45:04.655  1662  1732 I NotificationService: enqueueNotificationInternal: pkg=one.aml.gallery id=4071 
+notification=Notification(channel=*** shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x42 
+color=0x00000000 groupKey=silent vis=PRIVATE)
+09-01 09:45:04.656  1662  1677 D WifiService: acquireWifiLock, pid:20748, uid:10386, 
+binder:android.os.BinderProxy@8f8f7ec, lockMode:3, tag:gallery:onedrop, ws:null
+09-01 09:45:04.657  1662  1732 I NotificationService: enqueueNotificationInternal Channel Info : pkg=one.aml.gallery 
+id=4071 importance =2
+09-01 09:45:04.667  1662  1732 I NotificationService: enqueueNotificationInternal: pkg=one.aml.gallery id=4071 
+notification=Notification(channel=*** shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x42 
+color=0x00000000 groupKey=silent vis=PRIVATE)
+09-01 09:45:04.668  1662  1732 I NotificationService: enqueueNotificationInternal Channel Info : pkg=one.aml.gallery 
+id=4071 importance =2
+09-01 09:45:04.731  1662 12516 D ActivityTaskManager: notify camera state=0 for ActivityRecord{a0ddf03 u0 
+one.aml.gallery/.MainActivity t1493 mode=fullscreen boundsRect(0, 0 - 2000, 1200)}
+09-01 09:45:04.845  1662 12516 D ActivityTaskManager: notify camera state=1 for ActivityRecord{a0ddf03 u0 
+one.aml.gallery/.MainActivity t1493 mode=fullscreen boundsRect(0, 0 - 2000, 1200)}
+09-01 09:45:20.392  1662  1676 V BroadcastQueue: Finished with ordered broadcast BroadcastRecord{f224dfa u0 
+GmsAlarm:FusedLocation:throttling_delivery:71}
+09-01 09:45:46.926  1662  1677 W AppOps  : Noting op not finished: uid 10031 pkg com.google.android.gms code 113 
+startTime of in progress event=1788217956603
+09-01 09:45:46.941  1662  1676 W AppOps  : Noting op not finished: uid 10031 pkg com.google.android.gms code 113 
+startTime of in progress event=1788217956603
+09-01 09:45:46.948  1662 11124 W AppOps  : Noting op not finished: uid 10031 pkg com.google.android.gms code 113 
+startTime of in progress event=1788217956603
+09-01 09:46:00.855  1662  3205 I SWAP_ParaConfig: key = one.aml.gallery, value = 4
+09-01 09:47:42.104  1662  1768 I HwPowerManagerService: UL_Power Screen timeout occured. mStayOn = true, 
+mProximityPositive = false, mWakeLockSummary = 0x1, mUserActivitySummary = 0x0, mScreenBrightnessBoostInProgress = 
+false
+09-01 09:48:19.613  1662  1677 I WindowManager: New wallpaper target: Window{d7ea79 u0 
+one.aml.gallery/one.aml.gallery.MainActivity} prevTarget: null
+09-01 09:48:19.658  1662  1703 I StatusBarDisable: setFlags what=0 which=1 pkg=Window{d7ea79 u0 
+one.aml.gallery/one.aml.gallery.MainActivity}
+09-01 09:48:19.689  1662 12516 I WindowManager: Changing focus from Window{d7ea79 u0 
+one.aml.gallery/one.aml.gallery.MainActivity} to null mode 0 displayId=0
+09-01 09:48:20.264  1662  1705 I HwWindowManagerServiceEx: one.aml.gallery/one.aml.gallery.MainActivity blur level: -1
+09-01 09:48:20.270  1662  1705 I HwWindowManagerServiceEx: one.aml.gallery blur level: -1
+09-01 09:48:20.313  1662  2224 W HwActivityTaskManagerServiceEx: appSwitch from: one.aml.gallery to: 
+com.hihonor.android.launcher
+09-01 09:48:20.313  1662  2224 V HwActivityTaskManagerServiceEx: takeTaskSnapShot package one.aml.gallery
+09-01 09:48:20.317  1662  2224 I WindowManager: New wallpaper target: Window{f69bd07 u0 
+com.hihonor.android.launcher/com.hihonor.android.launcher.quickstep.RecentsActivity} prevTarget: Window{d7ea79 u0 
+one.aml.gallery/one.aml.gallery.MainActivity}
+09-01 09:48:20.322  1662  1724 I SWAP_SCENE: Entering notifySceneData notifySceneData. EventType:APP_SWITCH_FROM 
+para:one.aml.gallery
+09-01 09:48:20.323  1662  3299 I SWAP_AppScore: adjustSwapRatio:pkg:one.aml.gallery
+09-01 09:48:20.323  1662  3299 I SWAP_AppScore: getSwapRatioForFrequentUseApp + pkgName:one.aml.gallery swapRatio:0
+09-01 09:48:20.323  1662  3299 I SWAP_AppScore: adjustSwapRatio:frequentUseAppMap:swapratio0 pkgName:one.aml.gallery
+09-01 09:48:20.323  1662  3299 I SWAP_AppScore: final ratio info: pkgName:one.aml.gallery, reclaime ratio:0, swap 
+ratio:0
+09-01 09:48:20.323  1662  3299 I SWAP_AppScore: setScoreAndRatioLive::pkgName:one.aml.gallery score:300 write 
+r-Ratio:0 s-Ratio: 0 refault:50
+09-01 09:48:20.328  1662  2224 I TaskOrganizerController: onTaskInfoChanged,task=Task{12d0e80 #1493 type=standard 
+I=one.aml.gallery/.MainActivity U=0 visible=false mode=fullscreen bound=Rect(0, 0 - 2000, 1200) translucent=true sz=1}
+09-01 09:48:20.329  1662  3299 I AdvancedKiller: BG one.aml.gallery
+09-01 09:48:20.332  1662  2224 D HwWindowManagerServiceEx: is app exit to launcher info: transit = 0, app = 
+ActivityRecord{a0ddf03 u0 one.aml.gallery/.MainActivity t1493 mode=fullscreen boundsRect(0, 0 - 2000, 1200)}, window = 
+Window{d7ea79 u0 one.aml.gallery/one.aml.gallery.MainActivity}, mClosingApps = {ActivityRecord{a0ddf03 u0 
+one.aml.gallery/.MainActivity t1493 mode=fullscreen boundsRect(0, 0 - 2000, 1200)}}, topOpeningApp = 
+ActivityRecord{c9950c5 u0 com.hihonor.android.launcher/.quickstep.RecentsActivity t1407 mode=fullscreen boundsRect(0, 
+0 - 2000, 1200)}, mExitIconBitmap = android.graphics.Bitmap@6ce4a38, mExitIconHeight = 118, mExitIconWidth = 118
+09-01 09:48:20.334  1662  2224 V WindowManager: Loading animations: layout params pkg=one.aml.gallery resId=0x1030001
+09-01 09:48:20.374  1662  1706 I TaskOrganizerController: onTaskInfoChanged,task=Task{12d0e80 #1493 type=standard 
+I=one.aml.gallery/.MainActivity U=0 visible=false mode=fullscreen bound=Rect(0, 0 - 2000, 1200) translucent=true sz=1}
+09-01 09:48:20.423  2397  2604 I SmartDualCardConfig: getAppType,pkgName=one.aml.gallery,appType=-1
+09-01 09:48:22.269 13171 13171 D ActivityThread: Won't deliver top position change in state=5
+09-01 09:48:22.490  1662  2224 I ActivityTaskManager: Activity reported stop, but no longer stopping: 
+ActivityRecord{a0ddf03 u0 one.aml.gallery/.MainActivity t1493 f} mode=fullscreen boundsRect(0, 0 - 2000, 1200)} 
+DESTROYING
+09-01 09:48:22.495  1662  1732 I NotificationService: enqueueNotificationInternal: pkg=one.aml.gallery id=4071 
+notification=Notification(channel=*** shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x42 
+color=0x00000000 groupKey=silent vis=PRIVATE)
+09-01 09:48:22.495  1662  1732 I NotificationService: enqueueNotificationInternal Channel Info : pkg=one.aml.gallery 
+id=4071 importance =2
+09-01 09:48:22.516 20748 20748 D ActivityThread: Remove activity client record, r= ActivityRecord{ccf5b9c 
+token=android.os.BinderProxy@ae5777d {one.aml.gallery/one.aml.gallery.MainActivity}} token= 
+android.os.BinderProxy@ae5777d
+09-01 09:48:22.533  1662  2224 I WindowManager: removeWindowToken: displayid:0 binder:Token{2d363b2 
+ActivityRecord{a0ddf03 u0 one.aml.gallery/.MainActivity t1493 f} mode=fullscreen boundsRect(0, 0 - 2000, 1200)}} 
+token:ActivityRecord{a0ddf03 u0 one.aml.gallery/.MainActivity t1493 f} mode=fullscreen boundsRect(0, 0 - 2000, 1200)}
+09-01 09:48:22.534  1662  2224 I WindowManager: removeWindowToken: displayid:0 binder:Token{2d363b2 
+ActivityRecord{a0ddf03 u0 one.aml.gallery/.MainActivity t1493 f} mode=fullscreen boundsRect(0, 0 - 2000, 1200)}} 
+token:null
+09-01 09:48:22.542  1662  2224 I ActivityTaskManager: destroy for ActivityRecord{a0ddf03 u0 
+one.aml.gallery/.MainActivity t-1 f} mode=fullscreen boundsRect(0, 0 - 2000, 1200)}, mLetterbox: null
+09-01 09:48:22.542  1662  2224 I removeFromHistory: ActivityRecord{a0ddf03 u0 one.aml.gallery/.MainActivity t-1 f} 
+mode=fullscreen boundsRect(0, 0 - 2000, 1200)} reason activityDestroyed 
+Callers=com.android.server.wm.ActivityRecord.destroyed:4130 
+com.android.server.wm.ActivityClientController.activityDestroyed:311 
+android.app.IActivityClientController$Stub.onTransact:578 
+com.android.server.wm.ActivityClientController.onTransact:167 android.os.Binder.execTransactInternal:1191 
+android.os.Binder.execTransact:1150 <bottom of call stack> <bottom of call stack> 
+09-01 09:48:22.546  1662  1706 I TaskOrganizerController: onTaskVanished,task=Task{12d0e80 #1493 type=standard 
+I=one.aml.gallery/.MainActivity U=0 visible=false mode=fullscreen bound=Rect(0, 0 - 2000, 1200) translucent=true sz=0}
+09-01 09:49:57.669  1662  2224 D UsageStatsService: drop event
+09-01 09:49:57.670  1662  2224 I UsageStatsService: User[0] Results: 62
+09-01 09:49:57.671  1662  1844 D UsageStatsService: drop event
+09-01 09:49:57.672  1662  1844 I UsageStatsService: User[0] Results: 62
+09-01 09:51:05.654  1662  2224 W AppOps  : Noting op not finished: uid 10031 pkg com.google.android.gms code 113 
+startTime of in progress event=1788217956603
+09-01 09:51:05.664  1662  2224 W AppOps  : Noting op not finished: uid 10031 pkg com.google.android.gms code 113 
+startTime of in progress event=1788217956603
+09-01 09:51:05.673  1662  2224 W AppOps  : Noting op not finished: uid 10031 pkg com.google.android.gms code 113 
+startTime of in progress event=1788217956603
+09-01 09:53:21.996  1662  1768 I HwPowerManagerService: UL_Power Screen timeout occured. mStayOn = true, 
+mProximityPositive = false, mWakeLockSummary = 0x1, mUserActivitySummary = 0x0, mScreenBrightnessBoostInProgress = 
+false
+09-01 09:55:20.420  1662  1677 V BroadcastQueue: Finished with ordered broadcast BroadcastRecord{c370cfe u0 
+GmsAlarm:FusedLocation:throttling_delivery:72}
+09-01 09:55:37.608  1662  2051 W NetworkStatsFactory: mTunAnd464xlatAdjustedStats size: 242,delta:242
+09-01 09:55:47.628  1662  2051 W NetworkStatsFactory: mTunAnd464xlatAdjustedStats size: 242,delta:242
+09-01 09:55:57.611  1662  2224 W NetworkStatsFactory: mTunAnd464xlatAdjustedStats size: 242,delta:242
+09-01 09:55:57.647  1662  2051 W NetworkStatsFactory: mTunAnd464xlatAdjustedStats size: 242,delta:242
+09-01 09:56:07.661  1662 12516 W NetworkStatsFactory: mTunAnd464xlatAdjustedStats size: 242,delta:242
+09-01 09:56:07.666  1662  2051 W NetworkStatsFactory: mTunAnd464xlatAdjustedStats size: 242,delta:242
+09-01 09:56:07.677  1662  4563 D UsageStatsService: drop event
+09-01 09:56:07.678  1662  4563 I UsageStatsService: User[0] Results: 62
+09-01 09:56:07.679  1662  1677 D UsageStatsService: drop event
+09-01 09:56:07.680  1662  1677 I UsageStatsService: User[0] Results: 62
+09-01 09:56:17.695  1662  2051 W NetworkStatsFactory: mTunAnd464xlatAdjustedStats size: 242,delta:242
+09-01 09:56:24.366  1662  4563 W AppOps  : Noting op not finished: uid 10031 pkg com.google.android.gms code 113 
+startTime of in progress event=1788217956603
+09-01 09:56:24.379  1662  4563 W AppOps  : Noting op not finished: uid 10031 pkg com.google.android.gms code 113 
+startTime of in progress event=1788217956603
+09-01 09:56:24.396  1662 12516 W AppOps  : Noting op not finished: uid 10031 pkg com.google.android.gms code 113 
+startTime of in progress event=1788217956603
+09-01 09:58:21.997  1662  1768 I HwPowerManagerService: UL_Power Screen timeout occured. mStayOn = true, 
+mProximityPositive = false, mWakeLockSummary = 0x1, mUserActivitySummary = 0x0, mScreenBrightnessBoostInProgress = 
+false
+09-01 10:01:43.118  1662  5417 W AppOps  : Noting op not finished: uid 10031 pkg com.google.android.gms code 113 
+startTime of in progress event=1788217956603
+09-01 10:01:43.133  1662  4827 W AppOps  : Noting op not finished: uid 10031 pkg com.google.android.gms code 113 
+startTime of in progress event=1788217956603
+09-01 10:01:43.144  1662  4827 W AppOps  : Noting op not finished: uid 10031 pkg com.google.android.gms code 113 
+startTime of in progress event=1788217956603
+09-01 10:02:07.683  1662  1849 I HwBatteryService: power_ui state= 1 mQuickChargeStatus=1
+09-01 10:02:07.684  1662  1849 I HwBatteryService: handleWirelessTxStatus
+09-01 10:02:07.685  1662  1849 I HwBatteryService: switch not open, return, mWirelessTxFlag : 0
+09-01 10:02:07.685  1662  1849 W HwBatteryService: need return. Invalid value: -1
+09-01 10:02:07.685  1662  1849 D HwBatteryService: setHwChargeTimeRemaining, time = -1 String time: -1
+09-01 10:02:07.698  1662  2090 I BatteryService: Processing new values: info={.chargerAcOnline = false, 
+.chargerUsbOnline = true, .chargerWirelessOnline = false, .maxChargingCurrent = 0, .maxChargingVoltage = 0, 
+.batteryStatus = DISCHARGING, .batteryHealth = GOOD, .batteryPresent = true, .batteryLevel = 80, .batteryVoltage = 
+4091, .batteryTemperature = 340, .batteryCurrent = 0, .batteryCycleCount = 46, .batteryFullCharge = 6917000, 
+.batteryChargeCounter = 3500000, .batteryTechnology = Unknown}, mBatteryLevelCritical=false, mPlugType=2, 
+mLastPlugType=2
+09-01 10:02:07.699  1662  2090 I BatteryService: check conditions changed
+09-01 10:02:17.627  1662  2634 D UsageStatsService: drop event
+09-01 10:02:17.629  1662  2634 I UsageStatsService: User[0] Results: 62
+09-01 10:02:17.630  1662  4827 D UsageStatsService: drop event
+09-01 10:02:17.631  1662  4827 I UsageStatsService: User[0] Results: 62
+09-01 10:05:20.442  1662  4558 V BroadcastQueue: Finished with ordered broadcast BroadcastRecord{cd53b34 u0 
+GmsAlarm:FusedLocation:throttling_delivery:73}
+09-01 10:07:01.853  1662  4563 W AppOps  : Noting op not finished: uid 10031 pkg com.google.android.gms code 113 
+startTime of in progress event=1788217956603
+09-01 10:07:01.883  1662 14104 W AppOps  : Noting op not finished: uid 10031 pkg com.google.android.gms code 113 
+startTime of in progress event=1788217956603
+09-01 10:07:01.898  1662  2243 W AppOps  : Noting op not finished: uid 10031 pkg com.google.android.gms code 113 
+startTime of in progress event=1788217956603
+09-01 10:08:27.628  1662  4563 D UsageStatsService: drop event
+09-01 10:08:27.630  1662  4563 I UsageStatsService: User[0] Results: 62
+09-01 10:08:27.631  1662  2243 D UsageStatsService: drop event
+09-01 10:08:27.631  1662  2243 I UsageStatsService: User[0] Results: 62
+09-01 10:12:07.601  1662 11689 W NetworkStatsFactory: mTunAnd464xlatAdjustedStats size: 242,delta:242
+09-01 10:12:17.655  1662 11689 W NetworkStatsFactory: mTunAnd464xlatAdjustedStats size: 242,delta:242
+09-01 10:12:20.617  1662 11689 W AppOps  : Noting op not finished: uid 10031 pkg com.google.android.gms code 113 
+startTime of in progress event=1788217956603
+09-01 10:12:20.634  1662 11689 W AppOps  : Noting op not finished: uid 10031 pkg com.google.android.gms code 113 
+startTime of in progress event=1788217956603
+09-01 10:12:20.644  1662  4563 W AppOps  : Noting op not finished: uid 10031 pkg com.google.android.gms code 113 
+startTime of in progress event=1788217956603
+09-01 10:14:48.088  1662  1780 I HwPreAppManager: checkUninstalledSystemApp check package:one.aml.gallery
+09-01 10:14:48.088  1662  1780 I HwUninstalledAppManager: getUninstalledAppPath package:one.aml.gallery, userId:-1
+09-01 10:14:48.088  1662  1780 I HwUninstalledAppManager: package:one.aml.gallery not in the uninstalled list
+09-01 10:14:48.088  1662  1780 I HwPreAppManager: one.aml.gallery not a uninstalled system app
+09-01 10:14:48.094  1662  1780 I PackageManager: top pkgName: one.aml.launcher, update pkgName: one.aml.gallery
+09-01 10:14:48.094  1662  1780 D PackageManager: mFrozenPackages add package:one.aml.gallery
+09-01 10:14:48.094  1662  1780 I HwPackageManagerServiceUtils: sendUpdateBroadCast updatePackageName = 
+one.aml.gallery, status = 0 , intentPackageName = com.hihonor.android.launcher
+09-01 10:14:48.094  1662  1732 I ActivityManager: Force stopping one.aml.gallery appid=10386 user=-1: installPackageLI
+09-01 10:14:48.095  1662  1780 I PackageManager: Update package one.aml.gallery code path from 
+/data/app/~~EydkIZchgoNakJWCwLxGYg==/one.aml.gallery-Rh0XRYlGThWCQQWkru_vlQ== to 
+/data/app/~~fJK6UqaDW7lyHrhSq71uGw==/one.aml.gallery-TcxH7gP8R9P02ZAbKkre-w==; Retain data and using new
+09-01 10:14:48.096  1662  1780 I PackageManager: Removing non-system or removable preinstalled package: 
+one.aml.gallery, isRemovablePreinstalledApp = false
+09-01 10:14:48.096  1662  1780 I PackageManager: removePackageDataLI: one.aml.gallery
+09-01 10:14:48.097  1662  1732 I ActivityManager: Killing 20748:one.aml.gallery/u0a386 (adj 200): stop one.aml.gallery 
+due to installPackageLI
+09-01 10:14:48.099  1662  1898 I CollectDataProc: [activity restore]  one.aml.gallery [killed reason] ignore
+09-01 10:14:48.117  1662  1780 I HwPackageManagerServiceExImpl: addGrantedInstalledPkg not granted: one.aml.gallery
+09-01 10:14:48.262   570   621 I vold    : try to fix app dir, path is /storage/emulated/0/Android/obb/one.aml.gallery/
+09-01 10:14:48.262   570   621 E vold    : /data/media/0/Android/obb/one.aml.gallery not exist, return directly.
+09-01 10:14:48.263  1662  1703 I SWAP_SCENE: Entering notifySceneData notifySceneData. EventType:PROCESS_DIED 
+para:one.aml.gallery
+09-01 10:14:48.264  1662  3299 I SWAP_AppModel: SWAP-APP_DIED_active:pkg:one.aml.gallery uid:10386 liveApp:4
+09-01 10:14:48.265  1662  3299 I SWAP_SCENE: This app was killed: one.aml.gallery
+09-01 10:14:48.276  1662  2115 V ActivityManager: Got obituary of 20748:one.aml.gallery
+09-01 10:14:48.276  1662  1662 I NotificationService: cancelNotificationLocked called,tell the app,reason = 8,sbn key 
+= 0|one.aml.gallery|4071|null|10386
+09-01 10:14:48.786  1662  1780 D PackageManager: mFrozenPackages remove package:one.aml.gallery
+09-01 10:14:48.786  1662  1780 I HwPackageManagerServiceUtils: sendUpdateBroadCast updatePackageName = 
+one.aml.gallery, status = 1 , intentPackageName = com.hihonor.android.launcher
+09-01 10:14:48.800  1662  1780 V HwPackageManagerServiceExImpl: POST_INSTALL: pkgName = one.aml.gallery, pkgUri = 
+/data/app/vmdl413005002.tmp;, pkgInstalledPath = /data/app/vmdl413005002.tmp, pkgInstallerPackageName = , pkgVerName = 
+1.0.0, pkgVerCode = 2616357, resultCode = 1, pkgUpdate = true
+09-01 10:14:48.800  1662  1780 I ActivityManager: Force stopping one.aml.gallery appid=10386 user=0: pkg removed
+09-01 10:14:48.810  1662  1835 I OverlayManager: reconcileSettingsForPackage : pkgName = one.aml.gallery, userId = 0, 
+flags = 2
+09-01 10:14:48.822  2397  2604 I SmartDualCardConfig: onPackageInstallStateUpdate 
+uid=10386,appName=one.aml.gallery,packageAddFlag=0
+09-01 10:14:48.913  1662  1835 I OverlayManager: reconcileSettingsForPackage : pkgName = one.aml.gallery, userId = 0, 
+flags = 0
+09-01 10:14:48.913  1662  1702 D CompanionDeviceManagerService: onPackageModified(packageName = one.aml.gallery)
+09-01 10:14:48.937  2397  2604 I SmartDualCardConfig: onPackageInstallStateUpdate 
+uid=10386,appName=one.aml.gallery,packageAddFlag=1
+09-01 10:14:48.945  1662  1662 I Telecom : CarModeTracker: Package one.aml.gallery is not tracked.: SSP.oR@Km8
+09-01 10:14:49.153  1662  1775 E VerityUtils: Failed to measure fs-verity, errno 1: 
+/data/app/~~fJK6UqaDW7lyHrhSq71uGw==/one.aml.gallery-TcxH7gP8R9P02ZAbKkre-w==/base.apk
+09-01 10:14:49.358  1662  1775 E VerityUtils: Failed to measure fs-verity, errno 1: 
+/data/app/~~fJK6UqaDW7lyHrhSq71uGw==/one.aml.gallery-TcxH7gP8R9P02ZAbKkre-w==/base.apk
+09-01 10:14:50.217  1662 12516 W BroadcastQueue: Background execution not allowed: receiving Intent { 
+act=android.intent.action.PACKAGE_REMOVED dat=package:one.aml.gallery flg=0x4000010 (has extras) } to 
+com.google.android.videos/com.google.android.libraries.social.peoplekit.thirdparty.viewcontrollers.ThirdPartyReceiver
+09-01 10:14:51.032  1662  2224 W BroadcastQueue: Background execution not allowed: receiving Intent { 
+act=android.intent.action.PACKAGE_ADDED dat=package:one.aml.gallery flg=0x4000010 (has extras) } to 
+com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver
+09-01 10:14:51.122  1662  1775 E VerityUtils: Failed to measure fs-verity, errno 1: 
+/data/app/~~fJK6UqaDW7lyHrhSq71uGw==/one.aml.gallery-TcxH7gP8R9P02ZAbKkre-w==/base.apk
+09-01 10:14:51.150  1662  1732 W BroadcastQueue: Skipping deliver [background] BroadcastRecord{64b29c9 u-1 
+android.net.conn.CONNECTIVITY_CHANGE} to ReceiverList{f3238ce 8678 (unknown name)/2000/u-1 remote:e060193}: process 
+gone or crashing
+09-01 10:14:51.202  1662  1844 I SWAP_SCENE: Entering notifySceneData notifySceneData. EventType:SWITCH_TO_FOREGROUND 
+para:one.aml.gallery
+09-01 10:14:51.202  1662  1844 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN 
+cat=[android.intent.category.LAUNCHER] flg=0x10200000 hwFlg=0x10 cmp=one.aml.gallery/.MainActivity} from uid 2000
+09-01 10:14:51.208  1662  3299 I SWAP_SCENE: Entering appColdCheck cold! Mkdir. appName:one.aml.gallery
+09-01 10:14:51.212  1662  1844 I ActivityTaskManager: ActivityRecord info: ActivityInfo{28f5600 
+one.aml.gallery.MainActivity}
+09-01 10:14:51.215  1662  1844 D ActivityTaskManager: TaskLaunchParamsModifier:task=null 
+activity=ActivityRecord{6625c7e u0 one.aml.gallery/.MainActivity display-id=0 display-windowing-mode=1 
+suggested-display-area=DefaultTaskDisplayArea@50352097
+09-01 10:14:51.215  1662  1844 D ActivityTaskManager: TaskLaunchParamsModifier:task=null 
+activity=ActivityRecord{6625c7e u0 one.aml.gallery/.MainActivity t-1 mode=undefined boundsRect(0, 0 - 0, 0)} 
+display-id=0 display-windowing-mode=1 suggested-display-area=DefaultTaskDisplayArea@50352097 non-freeform-display 
+display-area=DefaultTaskDisplayArea@50352097
+09-01 10:14:51.218  1662  1844 D ActivityTaskManager: TaskLaunchParamsModifier:task=Task{783f5df #1494 type=standard 
+I=one.aml.gallery/.MainActivity U=0 visible=false mode=fullscreen bound=Rect(0, 0 - 2000, 1200) translucent=true sz=0} 
+activity=ActivityRecord{6625c7e u0 one.aml.gallery/.MainActivity t-1 mode=undefined boundsRect(0, 0 - 0, 0)} 
+display-from-task=0 display-id=0 display-windowing-mode=1 suggested-display-area=DefaultTaskDisplayArea@50352097 
+non-freeform-display display-area=DefaultTaskDisplayArea@50352097
+09-01 10:14:51.218  1662  1844 I WindowManager: addWindowToken: displayid:0 binder:Token{73bce39 
+ActivityRecord{6625c7e u0 one.aml.gallery/.MainActivity t-1 mode=undefined boundsRect(0, 0 - 0, 0)}} 
+token:ActivityRecord{6625c7e u0 one.aml.gallery/.MainActivity t-1 mode=undefined boundsRect(0, 0 - 0, 0)}
+09-01 10:14:51.220  1662  1844 I ActivityTaskManager:  mStartActivity ActivityRecord{6625c7e u0 
+one.aml.gallery/.MainActivity t1494 mode=fullscreen boundsRect(0, 0 - 2000, 1200)}
+09-01 10:14:51.237  1662  1705 V ActivityManager: startProcess: name=one.aml.gallery app=null knownToBeDead=false 
+thread=null pid=-1 preloadStatus=-1
+09-01 10:14:51.273  1662  2224 D WindowManager: construct win Window{6b7b042 u0 Splash Screen one.aml.gallery},comp 
+ComponentInfo{one.aml.gallery/one.aml.gallery.MainActivity},mLayoutInCutoutLandscape false
+09-01 10:14:51.275  1662  2224 I WindowManager: handleTopActivityLaunchingInDifferentOrientation isTransitionSet: 
+false, mOpeningApps: true, activityRecord:ActivityRecord{6625c7e u0 one.aml.gallery/.MainActivity t1494 
+mode=fullscreen boundsRect(0, 0 - 2000, 1200)}
+09-01 10:14:51.288  1662 12516 I WindowManager: handleTopActivityLaunchingInDifferentOrientation isTransitionSet: 
+false, mOpeningApps: true, activityRecord:ActivityRecord{6625c7e u0 one.aml.gallery/.MainActivity t1494 
+mode=fullscreen boundsRect(0, 0 - 2000, 1200)}
+09-01 10:14:51.288  1662 12516 W WindowManager: force to relayout later when size is 1*1 for:Window{6b7b042 u0 Splash 
+Screen one.aml.gallery}
+09-01 10:14:51.295  1662  1705 V ActivityManager: startProcess: name=one.aml.gallery app=ProcessRecord{7967e92 
+0:one.aml.gallery/u0a386} knownToBeDead=false thread=null pid=0 preloadStatus=0
+09-01 10:14:51.295  1662  1734 I ActivityManager: Start proc 8943:one.aml.gallery/u0a386 for pre-top-activity 
+{one.aml.gallery/one.aml.gallery.MainActivity}
+09-01 10:14:51.296  1662  1734 I SWAP_SCENE: Entering notifySceneData notifySceneData. EventType:PROCESS_CREATE 
+para:one.aml.gallery
+09-01 10:14:51.296  1662  1734 I HwActivityManagerServiceEx: notifyProcessStatusChange::pkg:one.aml.gallery pid:8943 
+uid:10386
+09-01 10:14:51.297  1662  3299 I SWAP_SCENE: Entering appColdCheck cold! appName:one.aml.gallery
+09-01 10:14:51.298  1662  1705 V ActivityManager: startProcess: name=one.aml.gallery app=ProcessRecord{7967e92 
+8943:one.aml.gallery/u0a386} knownToBeDead=false thread=null pid=8943 preloadStatus=0
+09-01 10:14:51.302  1662  4561 W BroadcastQueue: Background execution not allowed: receiving Intent { 
+act=android.intent.action.PACKAGE_REPLACED dat=package:one.aml.gallery flg=0x4000010 (has extras) } to 
+com.wssc.simpleclock/.standby.receiver.StandbyBootReceiver
+09-01 10:14:51.305  1662  1732 W BroadcastQueue: Background execution not allowed: receiving Intent { 
+act=android.intent.action.PACKAGE_REPLACED dat=package:one.aml.gallery flg=0x4000010 (has extras) } to 
+com.wssc.simpleclock/.alarm.receiver.AlarmPackageReceiver
+09-01 10:14:51.305  1662  1732 W BroadcastQueue: Background execution not allowed: receiving Intent { 
+act=android.intent.action.PACKAGE_REPLACED dat=package:one.aml.gallery flg=0x4000010 (has extras) } to 
+com.wssc.simpleclock/.chime.receiver.ChimeRestartReceiver
+09-01 10:14:51.305  1662  1732 W BroadcastQueue: Background execution not allowed: receiving Intent { 
+act=android.intent.action.PACKAGE_REPLACED dat=package:one.aml.gallery flg=0x4000010 (has extras) } to 
+com.wssc.simpleclock/.aod.receiver.AlwaysBootReceiver
+09-01 10:14:51.312  1662  1705 V ActivityManager: startProcess: name=one.aml.gallery app=ProcessRecord{7967e92 
+8943:one.aml.gallery/u0a386} knownToBeDead=false thread=null pid=8943 preloadStatus=0
+09-01 10:14:51.359  1662 12991 I WindowManager: handleTopActivityLaunchingInDifferentOrientation isTransitionSet: 
+false, mOpeningApps: true, activityRecord:ActivityRecord{6625c7e u0 one.aml.gallery/.MainActivity t1494 
+mode=fullscreen boundsRect(0, 0 - 1200, 2000)}
+09-01 10:14:51.367  1662  4561 I WindowManager: finishDrawing of orientation change: Window{6b7b042 u0 Splash Screen 
+one.aml.gallery} 16ms
+09-01 10:14:51.370  1662  1706 D TaskOrganizerController: onTaskAppeared add task: Task{783f5df #1494 type=standard 
+I=one.aml.gallery/.MainActivity U=0 visible=true mode=fullscreen bound=Rect(0, 0 - 1200, 2000) translucent=false sz=1} 
+called by :com.android.server.wm.Task.sendTaskAppeared:6875 com.android.server.wm.Task.setHasBeenVisible:6830 
+com.android.server.wm.ActivityRecord.onStartingWindowDrawn:6779 
+com.android.server.wm.WindowState.performShowLocked:6062 
+com.android.server.wm.WindowStateAnimator.commitFinishDrawingLocked:441 
+com.android.server.wm.DisplayContent.lambda$new$9$DisplayContent:1201 
+com.android.server.wm.DisplayContent$$ExternalSyntheticLambda32.accept:4 
+com.android.server.wm.WindowContainer$ForAllWindowsConsumerWrapper.apply:2463 
+09-01 10:14:51.370  1662  1706 I TaskOrganizerController: onTaskAppeared,task=Task{783f5df #1494 type=standard 
+I=one.aml.gallery/.MainActivity U=0 visible=true mode=fullscreen bound=Rect(0, 0 - 1200, 2000) translucent=false sz=1}
+09-01 10:14:51.382  1662  2136 I WindowManager: handleTopActivityLaunchingInDifferentOrientation isTransitionSet: 
+false, mOpeningApps: true, activityRecord:ActivityRecord{6625c7e u0 one.aml.gallery/.MainActivity t1494 
+mode=fullscreen boundsRect(0, 0 - 1200, 2000)}
+09-01 10:14:51.384  1662  1955 I WindowManager: handleTopActivityLaunchingInDifferentOrientation isTransitionSet: 
+false, mOpeningApps: true, activityRecord:ActivityRecord{6625c7e u0 one.aml.gallery/.MainActivity t1494 
+mode=fullscreen boundsRect(0, 0 - 1200, 2000)}
+09-01 10:14:51.390  1662  5417 I WindowManager: handleTopActivityLaunchingInDifferentOrientation isTransitionSet: 
+false, mOpeningApps: true, activityRecord:ActivityRecord{6625c7e u0 one.aml.gallery/.MainActivity t1494 
+mode=fullscreen boundsRect(0, 0 - 1200, 2000)}
+09-01 10:14:51.398  1662  3299 I SWAP_KernelInterface: addToProcs:one.aml.gallery pid:8943
+09-01 10:14:51.400  1662  1955 I WindowManager: handleTopActivityLaunchingInDifferentOrientation isTransitionSet: 
+false, mOpeningApps: true, activityRecord:ActivityRecord{6625c7e u0 one.aml.gallery/.MainActivity t1494 
+mode=fullscreen boundsRect(0, 0 - 1200, 2000)}
+09-01 10:14:51.402  1662 12516 I WindowManager: handleTopActivityLaunchingInDifferentOrientation isTransitionSet: 
+false, mOpeningApps: true, activityRecord:ActivityRecord{6625c7e u0 one.aml.gallery/.MainActivity t1494 
+mode=fullscreen boundsRect(0, 0 - 1200, 2000)}
+09-01 10:14:51.405  1662 12516 I WindowManager: handleTopActivityLaunchingInDifferentOrientation isTransitionSet: 
+false, mOpeningApps: true, activityRecord:ActivityRecord{6625c7e u0 one.aml.gallery/.MainActivity t1494 
+mode=fullscreen boundsRect(0, 0 - 1200, 2000)}
+09-01 10:14:51.429  1662 12516 I TaskOrganizerController: onTaskInfoChanged,task=Task{783f5df #1494 type=standard 
+I=one.aml.gallery/.MainActivity U=0 visible=true mode=fullscreen bound=Rect(0, 0 - 2000, 1200) translucent=false sz=1}
+09-01 10:14:51.434  1662 12516 W HwActivityTaskManagerServiceEx: appSwitch from: one.aml.launcher to: one.aml.gallery
+09-01 10:14:51.435  1662  1724 I SWAP_SCENE: Entering notifySceneData notifySceneData. EventType:APP_SWITCH_TO 
+para:one.aml.gallery
+09-01 10:14:51.436  1662  3299 I AdvancedKiller: FG one.aml.gallery
+09-01 10:14:51.441  1662  3299 I SWAP_AppModel: setDailyUseCount pkgName:one.aml.gallery dailyUseCount:12
+09-01 10:14:51.441  1662  3299 I SWAP_AppModel: getDailyUseCount. pkgName:one.aml.gallery dailyUseCount:12
+09-01 10:14:51.443  1662  3299 I SWAP_AppScore: final ratio info: pkgName:one.aml.gallery, reclaime ratio:0, swap 
+ratio:0
+09-01 10:14:51.443  1662  3299 I SWAP_AppScore: setScoreAndRatioForeground::pkgName:one.aml.gallery score:0  write 
+r-Ratio:0 s-Ratio:0 refault:50
+09-01 10:14:51.444  1662  1706 I TaskOrganizerController: onTaskInfoChanged,task=Task{783f5df #1494 type=standard 
+I=one.aml.gallery/.MainActivity U=0 visible=true mode=fullscreen bound=Rect(0, 0 - 2000, 1200) translucent=false sz=1}
+09-01 10:14:51.472  1662  2243 I WindowManager: finishDrawing of orientation change: Window{6b7b042 u0 Splash Screen 
+one.aml.gallery} 42ms
+09-01 10:14:51.507  1662  1775 E VerityUtils: Failed to measure fs-verity, errno 1: 
+/data/app/~~fJK6UqaDW7lyHrhSq71uGw==/one.aml.gallery-TcxH7gP8R9P02ZAbKkre-w==/base.apk
+09-01 10:14:51.518  1662 12991 I DE J DES: [effect] Pg pkg:one.aml.gallery
+09-01 10:14:51.544  1662  1706 I TaskOrganizerController: onTaskInfoChanged,task=Task{783f5df #1494 type=standard 
+I=one.aml.gallery/.MainActivity U=0 visible=true mode=fullscreen bound=Rect(0, 0 - 2000, 1200) translucent=false sz=1}
+09-01 10:14:51.622  1662  2537 I DE J DES: [effect] pkgStatusfalse, FocusPkg:one.aml.gallery, mIsInSplitScreenStatus: 
+false, mIsInFreeFormStatus:false
+09-01 10:14:51.622  1662  2537 I DE J DES: [effect] pkgStatusfalse, FocusPkg:one.aml.gallery, mDarkModeStatus: false
+09-01 10:14:51.622  1662  2537 I DE J DES: [effect] Pg pkg:one.aml.gallery
+09-01 10:14:51.623  1662 12991 I ActivityManager: App 10386/one.aml.gallery targets O+, restricted
+09-01 10:14:51.648  1662  1898 I CollectDataProc: [activity restore] procUserAction one.aml.gallery uid 10386 action 
+coldStart isLastKilled:true
+09-01 10:14:52.108  8943  8943 D ActivityThread: add activity client record, r= ActivityRecord{c334f3b 
+token=android.os.BinderProxy@6ac0281 {one.aml.gallery/one.aml.gallery.MainActivity}} token= 
+android.os.BinderProxy@6ac0281
+09-01 10:14:52.112  1662  1706 I TaskOrganizerController: onTaskInfoChanged,task=Task{783f5df #1494 type=standard 
+I=one.aml.gallery/.MainActivity U=0 visible=true mode=fullscreen bound=Rect(0, 0 - 2000, 1200) translucent=false sz=1}
+09-01 10:14:52.183  1662  2319 I HWMW_HwMagicActivityStarter: ### Execute overrideIntentFlagForHwMagicWin focus 
+ActivityRecord{6625c7e u0 one.aml.gallery/.MainActivity t1494 mode=fullscreen boundsRect(0, 0 - 2000, 1200)}
+09-01 10:14:52.184  1662  2319 D ActivityTaskManager: TaskLaunchParamsModifier:task=Task{783f5df #1494 type=standard 
+I=one.aml.gallery/.MainActivity U=0 visible=true mode=fullscreen bound=Rect(0, 0 - 2000, 1200) translucent=false sz=1} 
+activity=ActivityRecord{5e2379f u0 
+com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity t-1 
+mode=undefined boundsRect(0, 0 - 0, 0)} display-area-from-source=DefaultTaskDisplayArea@50352097 display-id=0 
+display-windowing-mode=1 suggested-display-area=DefaultTaskDisplayArea@50352097 activity-options-fullscreen=Rect(0, 0 
+- 0, 0) non-freeform-display display-area=DefaultTaskDisplayArea@50352097
+09-01 10:14:52.187  1662  2319 I ActivityTaskManager: HWMW_startActivityInner POLICY_UPDATE_INTENT mSourceRecord 
+ActivityRecord{6625c7e u0 one.aml.gallery/.MainActivity t1494 mode=fullscreen boundsRect(0, 0 - 2000, 1200)}
+09-01 10:14:52.187  1662  2319 I ActivityTaskManager:  topFocused ActivityRecord{6625c7e u0 
+one.aml.gallery/.MainActivity t1494 mode=fullscreen boundsRect(0, 0 - 2000, 1200)}
+09-01 10:14:52.207  1662  2319 D WindowManager: construct win Window{3bcaebb u0 
+one.aml.gallery/one.aml.gallery.MainActivity},comp 
+ComponentInfo{one.aml.gallery/one.aml.gallery.MainActivity},mLayoutInCutoutLandscape false
+09-01 10:14:52.214  1662  2319 I HWMW_HwMagicActivityLifeManager: ### Execute -> resumeActivityForHwMagicWin 
+ActivityRecord resumeActivity = ActivityRecord{6625c7e u0 one.aml.gallery/.MainActivity t1494 mode=fullscreen 
+boundsRect(0, 0 - 2000, 1200)} isInFoldedStatus:false
+09-01 10:14:52.226  2397  2604 I SmartDualCardConfig: getAppType,pkgName=one.aml.gallery,appType=-1
+09-01 10:14:52.243  1662  2319 I WindowManager: Changing focus from null to Window{3bcaebb u0 
+one.aml.gallery/one.aml.gallery.MainActivity} mode 0 displayId=0
+09-01 10:14:52.243  1662  2319 V HwPhoneWindowManager: updateSystemUiColorLw window=Window{3bcaebb u0 
+one.aml.gallery/one.aml.gallery.MainActivity},MagicStyle=0,StatusBarColor=0x40000000,NavigationBarColor=0xff000000, 
+mForceNotchStatusBar=false
+09-01 10:14:52.689  1662  1705 W ActivityTaskManager: Activity top resumed state loss timeout for 
+ActivityRecord{6625c7e u0 one.aml.gallery/.MainActivity t1494 mode=fullscreen boundsRect(0, 0 - 2000, 1200)}
+09-01 10:14:52.691  1662  1705 W ActivityTaskManager: Activity pause timeout for ActivityRecord{6625c7e u0 
+one.aml.gallery/.MainActivity t1494 mode=fullscreen boundsRect(0, 0 - 2000, 1200)}
+09-01 10:14:52.693  1662  1705 W HwActivityTaskManagerServiceEx: appSwitch from: one.aml.gallery to: 
+com.google.android.permissioncontroller
+09-01 10:14:52.694  1662  1705 I WindowManager: Changing focus from Window{3bcaebb u0 
+one.aml.gallery/one.aml.gallery.MainActivity} to null mode 0 displayId=0
+09-01 10:14:52.695  1662  1724 I SWAP_SCENE: Entering notifySceneData notifySceneData. EventType:APP_SWITCH_FROM 
+para:one.aml.gallery
+09-01 10:14:52.699  1662  3299 I SWAP_AppScore: adjustSwapRatio:pkg:one.aml.gallery
+09-01 10:14:52.699  1662  3299 I SWAP_AppScore: getSwapRatioForFrequentUseApp + pkgName:one.aml.gallery swapRatio:0
+09-01 10:14:52.699  1662  3299 I SWAP_AppScore: adjustSwapRatio:frequentUseAppMap:swapratio0 pkgName:one.aml.gallery
+09-01 10:14:52.699  1662  3299 I SWAP_AppScore: final ratio info: pkgName:one.aml.gallery, reclaime ratio:0, swap 
+ratio:0
+09-01 10:14:52.699  1662  3299 I SWAP_AppScore: setScoreAndRatioLive::pkgName:one.aml.gallery score:300 write 
+r-Ratio:0 s-Ratio: 0 refault:50
+09-01 10:14:52.699  1662  3299 I AdvancedKiller: BG one.aml.gallery
+09-01 10:14:52.703  1662  1705 I TaskOrganizerController: onTaskInfoChanged,task=Task{783f5df #1494 type=standard 
+I=one.aml.gallery/.MainActivity U=0 visible=true mode=fullscreen bound=Rect(0, 0 - 2000, 1200) translucent=false sz=2}
+09-01 10:14:52.811  1662  2224 I DE J DES: [effect] Pg pkg:com.google.android.permissioncontroller#one.aml.gallery
+09-01 10:14:52.913  1662  1706 I TaskOrganizerController: onTaskInfoChanged,task=Task{783f5df #1494 type=standard 
+I=one.aml.gallery/.MainActivity U=0 visible=true mode=fullscreen bound=Rect(0, 0 - 2000, 1200) translucent=false sz=2}
+09-01 10:14:52.997  1662  1844 W HwActivityTaskManagerServiceEx: appSwitch from: 
+com.google.android.permissioncontroller to: one.aml.gallery
+09-01 10:14:52.998  1662  1844 I WindowManager: Changing focus from Window{280269b u0 
+com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity} to 
+Window{3bcaebb u0 one.aml.gallery/one.aml.gallery.MainActivity} mode 0 displayId=0
+09-01 10:14:52.999  1662  1724 I SWAP_SCENE: Entering notifySceneData notifySceneData. EventType:APP_SWITCH_TO 
+para:one.aml.gallery
+09-01 10:14:53.002  1662  3299 I AdvancedKiller: FG one.aml.gallery
+09-01 10:14:53.003  1662  3299 I SWAP_AppModel: setDailyUseCount pkgName:one.aml.gallery dailyUseCount:13
+09-01 10:14:53.005  1662  3299 I SWAP_AppModel: getDailyUseCount. pkgName:one.aml.gallery dailyUseCount:13
+09-01 10:14:53.005  1662  3299 I SWAP_AppScore: final ratio info: pkgName:one.aml.gallery, reclaime ratio:0, swap 
+ratio:0
+09-01 10:14:53.005  1662  3299 I SWAP_AppScore: setScoreAndRatioForeground::pkgName:one.aml.gallery score:0  write 
+r-Ratio:0 s-Ratio:0 refault:50
+09-01 10:14:53.012  2397  2604 I SmartDualCardConfig: getAppType,pkgName=one.aml.gallery,appType=-1
+09-01 10:14:53.012  2397  2604 I PowerMsgAdapter: UID hot switch, uid:10386, pkgName:one.aml.gallery
+09-01 10:14:53.015  1662 12247 I DE J DES: [effect] Pg pkg:one.aml.gallery
+09-01 10:14:53.017  1662  1844 I TaskOrganizerController: onTaskInfoChanged,task=Task{783f5df #1494 type=standard 
+I=one.aml.gallery/.MainActivity U=0 visible=true mode=fullscreen bound=Rect(0, 0 - 2000, 1200) translucent=false sz=2}
+09-01 10:14:53.102  1662  2319 I DE J DES: [effect] pkgStatusfalse, FocusPkg:one.aml.gallery, mIsInSplitScreenStatus: 
+false, mIsInFreeFormStatus:false
+09-01 10:14:53.102  1662  2319 I DE J DES: [effect] pkgStatusfalse, FocusPkg:one.aml.gallery, mDarkModeStatus: false
+09-01 10:14:53.102  1662  2319 I DE J DES: [effect] Pg pkg:one.aml.gallery
+09-01 10:14:53.211  1662  1898 I CollectDataProc: [activity restore] procUserAction one.aml.gallery uid 10386 action 
+hotStart isLastKilled:true
+09-01 10:14:53.336  8943  8943 D ActivityThread: Won't deliver top position change in state=4
+09-01 10:14:53.345  1662  1844 I HWMW_HwMagicActivityLifeManager: ### Execute -> resumeActivityForHwMagicWin 
+ActivityRecord resumeActivity = ActivityRecord{6625c7e u0 one.aml.gallery/.MainActivity t1494 mode=fullscreen 
+boundsRect(0, 0 - 2000, 1200)} isInFoldedStatus:false
+09-01 10:14:53.345  1662  1844 D HWMW_HwMagicActivityLifeManager: resumeActivityForHwMagicWin call scheduleIdleLocked 
+topActivity ActivityRecord{5e2379f u0 
+com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity t1494 
+f} mode=fullscreen boundsRect(0, 0 - 2000, 1200)} resumeActivity ActivityRecord{6625c7e u0 
+one.aml.gallery/.MainActivity t1494 mode=fullscreen boundsRect(0, 0 - 2000, 1200)}
+09-01 10:14:53.345  1662  1844 D HwTaskEx: setIsMwUnlocked mIsMwUnLocked false mStack Task{783f5df #1494 type=standard 
+I=one.aml.gallery/.MainActivity U=0 visible=true mode=fullscreen bound=Rect(0, 0 - 2000, 1200) translucent=false sz=2}
+09-01 10:14:53.417  1662  1732 I NotificationService: enqueueNotificationInternal: pkg=one.aml.gallery id=4071 
+notification=Notification(channel=*** shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x42 
+color=0x00000000 groupKey=silent vis=PRIVATE)
+09-01 10:14:53.417  1662  1732 I NotificationService: enqueueNotificationInternal Channel Info : pkg=one.aml.gallery 
+id=4071 importance =2
+09-01 10:14:53.451  1662  1703 I StatusBarDisable: setFlags what=0 which=1 pkg=Window{3bcaebb u0 
+one.aml.gallery/one.aml.gallery.MainActivity}
+09-01 10:14:53.451  1662  2224 I TaskOrganizerController: onTaskInfoChanged,task=Task{783f5df #1494 type=standard 
+I=one.aml.gallery/.MainActivity U=0 visible=true mode=fullscreen bound=Rect(0, 0 - 2000, 1200) translucent=false sz=2}
+09-01 10:14:53.455  8943  8943 I HwForceDarkManager: setAllowedHwForceDark:false package:one.aml.gallery 
+mCurrProcessState:0 mIsPackageNameChange:false hwForceDarkState:0 isViewAllowedForceDark:true 
+isLastHonorForceDark:false
+09-01 10:14:53.473  1662  1732 I NotificationService: enqueueNotificationInternal: pkg=one.aml.gallery id=4071 
+notification=Notification(channel=*** shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x42 
+color=0x00000000 groupKey=silent vis=PRIVATE)
+09-01 10:14:53.473  1662  1732 I NotificationService: enqueueNotificationInternal Channel Info : pkg=one.aml.gallery 
+id=4071 importance =2
+09-01 10:14:53.481  1662  1706 E WindowManager: mPostDrawTransaction apply due to timeout Window{6b7b042 u0 Splash 
+Screen one.aml.gallery}
+09-01 10:14:53.482  1662  2183 V ActivityTaskManager: Activity idle: ActivityRecord{6625c7e u0 
+one.aml.gallery/.MainActivity t1494 mode=fullscreen boundsRect(0, 0 - 2000, 1200)}
+09-01 10:14:53.483  1662  2183 I SWAP_SCENE: Entering notifySceneData notifySceneData. EventType:SWITCH_TO_FOREGROUND 
+para:one.aml.gallery
+09-01 10:14:53.485  1662  2183 V ActivityTaskManager: Activity idle: ActivityRecord{6625c7e u0 
+one.aml.gallery/.MainActivity t1494 mode=fullscreen boundsRect(0, 0 - 2000, 1200)}
+09-01 10:14:53.485  1662  2183 I SWAP_SCENE: Entering notifySceneData notifySceneData. EventType:SWITCH_TO_FOREGROUND 
+para:one.aml.gallery
+09-01 10:14:53.489  1662  1706 I WindowManager: Screen frozen for +2s248ms due to Window{3bcaebb u0 
+one.aml.gallery/one.aml.gallery.MainActivity}
+09-01 10:14:53.568  1662  1706 I TaskOrganizerController: onTaskInfoChanged,task=Task{783f5df #1494 type=standard 
+I=one.aml.gallery/.MainActivity U=0 visible=true mode=fullscreen bound=Rect(0, 0 - 2000, 1200) translucent=false sz=1}
+09-01 10:14:53.783  6237  6267 I ViewRootImpl[gallery]: dispatchDetachedFromWindow in doDie
+09-01 10:14:53.785  1662  2537 I WindowManager: removeLeash, the window position need update Window{3bcaebb u0 
+one.aml.gallery/one.aml.gallery.MainActivity}
+09-01 10:14:53.793  1662  1703 I StatusBarDisable: setFlags what=0 which=1 pkg=Window{3bcaebb u0 
+one.aml.gallery/one.aml.gallery.MainActivity}
+09-01 10:14:57.665  1662  2183 D UsageStatsService: drop event
+09-01 10:14:57.665  1662  2183 I UsageStatsService: User[0] Results: 62
+09-01 10:14:57.666  1662  1844 D UsageStatsService: drop event
+09-01 10:14:57.666  1662  1844 I UsageStatsService: User[0] Results: 62
+09-01 10:15:20.474  1662  2183 V BroadcastQueue: Finished with ordered broadcast BroadcastRecord{9955722 u0 
+GmsAlarm:FusedLocation:throttling_delivery:74}
+09-01 10:15:23.071  1662  1780 I HwPreAppManager: checkUninstalledSystemApp check package:one.aml.gallery
+09-01 10:15:23.071  1662  1780 I HwUninstalledAppManager: getUninstalledAppPath package:one.aml.gallery, userId:-1
+09-01 10:15:23.071  1662  1780 I HwUninstalledAppManager: package:one.aml.gallery not in the uninstalled list
+09-01 10:15:23.071  1662  1780 I HwPreAppManager: one.aml.gallery not a uninstalled system app
+09-01 10:15:23.081  1662  1780 I PackageManager: top pkgName: one.aml.gallery, update pkgName: one.aml.gallery
+09-01 10:15:23.081  1662  1780 I PackageManager: appName: Gallery
+09-01 10:15:23.100  1662  1780 D PackageManager: mFrozenPackages add package:one.aml.gallery
+09-01 10:15:23.100  1662  1780 I HwPackageManagerServiceUtils: sendUpdateBroadCast updatePackageName = 
+one.aml.gallery, status = 0 , intentPackageName = com.hihonor.android.launcher
+09-01 10:15:23.100  1662  1732 I ActivityManager: Force stopping one.aml.gallery appid=10386 user=-1: installPackageLI
+09-01 10:15:23.101  1662  1780 I PackageManager: Update package one.aml.gallery code path from 
+/data/app/~~fJK6UqaDW7lyHrhSq71uGw==/one.aml.gallery-TcxH7gP8R9P02ZAbKkre-w== to 
+/data/app/~~qwlvieO1yGvVqUcTNGRHMg==/one.aml.gallery-HyakfK15RaoaDLuLK4BQLw==; Retain data and using new
+09-01 10:15:23.102  1662  1780 I PackageManager: Removing non-system or removable preinstalled package: 
+one.aml.gallery, isRemovablePreinstalledApp = false
+09-01 10:15:23.102  1662  1780 I PackageManager: removePackageDataLI: one.aml.gallery
+09-01 10:15:23.102  1662  1732 I ActivityManager: Killing 8943:one.aml.gallery/u0a386 (adj 0): stop one.aml.gallery 
+due to installPackageLI
+09-01 10:15:23.106  1662  1898 I CollectDataProc: [activity restore]  one.aml.gallery [killed reason] ignore
+09-01 10:15:23.139  1662  1780 I HwPackageManagerServiceExImpl: addGrantedInstalledPkg not granted: one.aml.gallery
+09-01 10:15:23.168  1662  2634 I WindowManager: WIN DEATH: Window{3bcaebb u0 
+one.aml.gallery/one.aml.gallery.MainActivity}
+09-01 10:15:23.169  1662  2634 V WindowManager: Loading animations: layout params pkg=one.aml.gallery resId=0x1030001
+09-01 10:15:23.177  1662  2634 I WindowManager: Changing focus from Window{3bcaebb u0 
+one.aml.gallery/one.aml.gallery.MainActivity} to null mode 3 displayId=0
+09-01 10:15:23.280   570   621 I vold    : try to fix app dir, path is /storage/emulated/0/Android/obb/one.aml.gallery/
+09-01 10:15:23.280   570   621 E vold    : /data/media/0/Android/obb/one.aml.gallery not exist, return directly.
+09-01 10:15:23.283  2397  2604 I SmartDualCardConfig: getAppType,pkgName=one.aml.gallery,appType=-1
+09-01 10:15:23.290  1662  1703 I SWAP_SCENE: Entering notifySceneData notifySceneData. EventType:PROCESS_DIED 
+para:one.aml.gallery
+09-01 10:15:23.291  1662  3299 I SWAP_AppModel: SWAP-APP_DIED_active:pkg:one.aml.gallery uid:10386 liveApp:5
+09-01 10:15:23.292  1662  3299 I SWAP_SCENE: This app was killed: one.aml.gallery
+09-01 10:15:23.304  1662  1732 W ActivityTaskManager: Force removing ActivityRecord{6625c7e u0 
+one.aml.gallery/.MainActivity t1494 f} mode=fullscreen boundsRect(0, 0 - 2000, 1200)}: app died, no saved state
+09-01 10:15:23.306  1662  1732 I WindowManager: removeWindowToken: displayid:0 binder:Token{73bce39 
+ActivityRecord{6625c7e u0 one.aml.gallery/.MainActivity t1494 f} mode=fullscreen boundsRect(0, 0 - 2000, 1200)}} 
+token:ActivityRecord{6625c7e u0 one.aml.gallery/.MainActivity t1494 f} mode=fullscreen boundsRect(0, 0 - 2000, 1200)}
+09-01 10:15:23.310  1662  1732 I WindowManager: removeWindowToken: displayid:0 binder:Token{73bce39 
+ActivityRecord{6625c7e u0 one.aml.gallery/.MainActivity t1494 f} mode=fullscreen boundsRect(0, 0 - 2000, 1200)}} 
+token:null
+09-01 10:15:23.320  1662  1732 I ActivityTaskManager: destroy for ActivityRecord{6625c7e u0 
+one.aml.gallery/.MainActivity t-1 f} mode=fullscreen boundsRect(0, 0 - 2000, 1200)}, mLetterbox: null
+09-01 10:15:23.321  1662  1732 I removeFromHistory: ActivityRecord{6625c7e u0 one.aml.gallery/.MainActivity t-1 f} 
+mode=fullscreen boundsRect(0, 0 - 2000, 1200)} reason appDied 
+Callers=com.android.server.wm.ActivityRecord.handleAppDied:4303 
+com.android.server.wm.WindowProcessController.handleAppDied:1299 
+com.android.server.wm.ActivityTaskManagerService$LocalService.handleAppDied:6640 
+com.android.server.am.ActivityManagerService.handleAppDiedLocked:3384 
+com.android.server.am.ProcessList.removeProcessLocked:3256 
+com.android.server.am.ProcessList.killPackageProcessesLSP:3185 
+com.android.server.am.ActivityManagerService.forceStopPackageLocked:4682 
+com.android.server.am.ActivityManagerService$MainHandler.handleMessage:1884 
+09-01 10:15:23.324  1662  1732 W HwActivityTaskManagerServiceEx: appSwitch from: one.aml.gallery to: one.aml.launcher
+09-01 10:15:23.324  1662  1732 V HwActivityTaskManagerServiceEx: takeTaskSnapShot package one.aml.gallery
+09-01 10:15:23.330  1662  1724 I SWAP_SCENE: Entering notifySceneData notifySceneData. EventType:APP_SWITCH_FROM 
+para:one.aml.gallery
+09-01 10:15:23.335  1662  3299 E SWAP_AppModel: getAppScore error! pkgName:one.aml.gallery scoreType:1
+09-01 10:15:23.335  1662  3299 I AdvancedKiller: BG one.aml.gallery
+09-01 10:15:23.336  1662  1732 I TaskOrganizerController: onTaskVanished,task=Task{783f5df #1494 type=standard 
+I=one.aml.gallery/.MainActivity U=0 visible=false mode=fullscreen bound=Rect(0, 0 - 2000, 1200) translucent=true sz=0}
+09-01 10:15:23.339  1662  1725 W HwMultiWindowManager: isSupportFreeFormOrSplit task activity record or info is null: 
+Task{783f5df #1494 type=standard I=one.aml.gallery/.MainActivity U=0 visible=false mode=fullscreen bound=Rect(0, 0 - 
+2000, 1200) translucent=true sz=0}
+09-01 10:15:23.347  1662  2653 V ActivityManager: Got obituary of 8943:one.aml.gallery
+09-01 10:15:23.347  1662  1662 I NotificationService: cancelNotificationLocked called,tell the app,reason = 8,sbn key 
+= 0|one.aml.gallery|4071|null|10386
+09-01 10:15:23.357  1662  1702 W Looper  : Slow delivery took 249ms android.fg h=android.os.Handler 
+c=com.android.server.utils.quota.QuotaTracker$$ExternalSyntheticLambda1@3e99655 m=0
+09-01 10:15:23.368 13171 13171 D ActivityThread: Won't deliver top position change in state=5
+09-01 10:15:23.570  1662  1702 W Looper  : Slow delivery took 207ms android.fg h=android.os.Handler c=<recycled 
+PooledLambda@d4e9d27> m=0
+09-01 10:15:23.856  1662  1780 D PackageManager: mFrozenPackages remove package:one.aml.gallery
+09-01 10:15:23.856  1662  1780 I HwPackageManagerServiceUtils: sendUpdateBroadCast updatePackageName = 
+one.aml.gallery, status = 1 , intentPackageName = com.hihonor.android.launcher
+09-01 10:15:23.872  1662  1780 V HwPackageManagerServiceExImpl: POST_INSTALL: pkgName = one.aml.gallery, pkgUri = 
+/data/app/vmdl588066747.tmp;, pkgInstalledPath = /data/app/vmdl588066747.tmp, pkgInstallerPackageName = , pkgVerName = 
+1.0.0, pkgVerCode = 2616357, resultCode = 1, pkgUpdate = true
+09-01 10:15:23.872  1662  1780 I ActivityManager: Force stopping one.aml.gallery appid=10386 user=0: pkg removed
+09-01 10:15:23.895  1662  1835 I OverlayManager: reconcileSettingsForPackage : pkgName = one.aml.gallery, userId = 0, 
+flags = 2
+09-01 10:15:23.901  2397  2604 I SmartDualCardConfig: onPackageInstallStateUpdate 
+uid=10386,appName=one.aml.gallery,packageAddFlag=0
+09-01 10:15:24.004  1662  1835 I OverlayManager: reconcileSettingsForPackage : pkgName = one.aml.gallery, userId = 0, 
+flags = 0
+09-01 10:15:24.005  1662  1702 D CompanionDeviceManagerService: onPackageModified(packageName = one.aml.gallery)
+09-01 10:15:24.038  1662  1662 I Telecom : CarModeTracker: Package one.aml.gallery is not tracked.: SSP.oR@Kn4
+09-01 10:15:24.189  2397  2604 I SmartDualCardConfig: onPackageInstallStateUpdate 
+uid=10386,appName=one.aml.gallery,packageAddFlag=1
+09-01 10:15:24.209  1662  1775 E VerityUtils: Failed to measure fs-verity, errno 1: 
+/data/app/~~qwlvieO1yGvVqUcTNGRHMg==/one.aml.gallery-HyakfK15RaoaDLuLK4BQLw==/base.apk
+09-01 10:15:24.314  1662 12247 W BroadcastQueue: Background execution not allowed: receiving Intent { 
+act=android.intent.action.PACKAGE_REMOVED dat=package:one.aml.gallery flg=0x4000010 (has extras) } to 
+com.google.android.videos/com.google.android.libraries.social.peoplekit.thirdparty.viewcontrollers.ThirdPartyReceiver
+09-01 10:15:24.329  1662  1775 E VerityUtils: Failed to measure fs-verity, errno 1: 
+/data/app/~~qwlvieO1yGvVqUcTNGRHMg==/one.aml.gallery-HyakfK15RaoaDLuLK4BQLw==/base.apk
+09-01 10:15:24.389  1662  2537 W BroadcastQueue: Background execution not allowed: receiving Intent { 
+act=android.intent.action.PACKAGE_ADDED dat=package:one.aml.gallery flg=0x4000010 (has extras) } to 
+com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver
+09-01 10:15:24.462  1662  1775 E VerityUtils: Failed to measure fs-verity, errno 1: 
+/data/app/~~qwlvieO1yGvVqUcTNGRHMg==/one.aml.gallery-HyakfK15RaoaDLuLK4BQLw==/base.apk
+09-01 10:15:24.579  1662  1844 W BroadcastQueue: Background execution not allowed: receiving Intent { 
+act=android.intent.action.PACKAGE_REPLACED dat=package:one.aml.gallery flg=0x4000010 (has extras) } to 
+com.wssc.simpleclock/.standby.receiver.StandbyBootReceiver
+09-01 10:15:24.580  1662  1732 W BroadcastQueue: Background execution not allowed: receiving Intent { 
+act=android.intent.action.PACKAGE_REPLACED dat=package:one.aml.gallery flg=0x4000010 (has extras) } to 
+com.wssc.simpleclock/.alarm.receiver.AlarmPackageReceiver
+09-01 10:15:24.581  1662  1732 W BroadcastQueue: Background execution not allowed: receiving Intent { 
+act=android.intent.action.PACKAGE_REPLACED dat=package:one.aml.gallery flg=0x4000010 (has extras) } to 
+com.wssc.simpleclock/.chime.receiver.ChimeRestartReceiver
+09-01 10:15:24.581  1662  1732 W BroadcastQueue: Background execution not allowed: receiving Intent { 
+act=android.intent.action.PACKAGE_REPLACED dat=package:one.aml.gallery flg=0x4000010 (has extras) } to 
+com.wssc.simpleclock/.aod.receiver.AlwaysBootReceiver
+09-01 10:15:24.601  1662  1775 E VerityUtils: Failed to measure fs-verity, errno 1: 
+/data/app/~~qwlvieO1yGvVqUcTNGRHMg==/one.aml.gallery-HyakfK15RaoaDLuLK4BQLw==/base.apk
+09-01 10:15:24.669  1662  2319 I ActivityManager: App 10386/one.aml.gallery targets O+, restricted
+09-01 10:15:24.670  1662  2319 V ActivityManager: startProcess: name=one.aml.gallery app=null knownToBeDead=true 
+thread=null pid=-1 preloadStatus=-1
+09-01 10:15:24.689  1662  1734 I ActivityManager: Start proc 9286:one.aml.gallery/u0a386 for broadcast 
+{one.aml.gallery/one.aml.gallery.OneDropBootReceiver}
+09-01 10:15:24.689  1662  1734 I SWAP_SCENE: Entering notifySceneData notifySceneData. EventType:PROCESS_CREATE 
+para:one.aml.gallery
+09-01 10:15:24.690  1662  1734 I HwActivityManagerServiceEx: notifyProcessStatusChange::pkg:one.aml.gallery pid:9286 
+uid:10386
+09-01 10:15:24.691  1662  3299 I SWAP_SCENE: Entering appColdCheck cold! appName:one.aml.gallery
+09-01 10:15:24.692  1662  3299 I SWAP_SCENE: Entering appColdCheck cold! Mkdir. appName:one.aml.gallery
+09-01 10:15:24.738  1662  3299 I SWAP_KernelInterface: addToProcs:one.aml.gallery pid:9286
+09-01 10:15:24.817  1662  2319 I ActivityManager: Background started FGS: Allowed [callingPackage: one.aml.gallery; 
+callingUid: 10386; uidState: RCVR; intent: Intent { cmp=one.aml.gallery/.OneDropListenService }; 
+code:SYSTEM_ALERT_WINDOW_PERMISSION; tempAllowListReason:<broadcast:1000:android.intent.action.MY_PACKAGE_REPLACED,reas
+on:,reasonCode:PACKAGE_REPLACED,duration:20000,callingUid:1000>; targetSdkVersion:36; callerTargetSdkVersion:36; 
+startForegroundCount:0; bindFromPackage:null]
+09-01 10:15:25.113  1662  2319 W ActivityManager: Foreground service started from background can not have 
+location/camera/microphone access: service one.aml.gallery/.OneDropListenService
+09-01 10:15:25.115  1662  1732 I NotificationService: enqueueNotificationInternal: pkg=one.aml.gallery id=4071 
+notification=Notification(channel=*** shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x42 
+color=0x00000000 groupKey=silent vis=PRIVATE)
+09-01 10:15:25.116  1662  1732 I NotificationService: enqueueNotificationInternal Channel Info : pkg=one.aml.gallery 
+id=4071 importance =2
+09-01 10:15:25.315  1662  1844 W ActivityManager: Foreground service started from background can not have 
+location/camera/microphone access: service one.aml.gallery/.OneDropListenService
+09-01 10:15:25.317  1662  1732 I NotificationService: enqueueNotificationInternal: pkg=one.aml.gallery id=4071 
+notification=Notification(channel=*** shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x42 
+color=0x00000000 groupKey=silent vis=PRIVATE)
+09-01 10:15:25.319  1662  1732 I NotificationService: enqueueNotificationInternal Channel Info : pkg=one.aml.gallery 
+id=4071 importance =2
+09-01 10:15:25.831  1662  1732 W BroadcastQueue: Skipping deliver [background] BroadcastRecord{f4d988 u-1 
+android.net.conn.CONNECTIVITY_CHANGE} to ReceiverList{9b83f21 9277 (unknown name)/2000/u-1 remote:3ba257a}: process 
+gone or crashing
+09-01 10:15:25.865  1662  1844 I SWAP_SCENE: Entering notifySceneData notifySceneData. EventType:SWITCH_TO_FOREGROUND 
+para:one.aml.gallery
+09-01 10:15:25.865  1662  1844 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN 
+cat=[android.intent.category.LAUNCHER] flg=0x10200000 hwFlg=0x10 cmp=one.aml.gallery/.MainActivity} from uid 2000
+09-01 10:15:25.871  1662  1844 I ActivityTaskManager: ActivityRecord info: ActivityInfo{b49d507 
+one.aml.gallery.MainActivity}
+09-01 10:15:25.872  1662  1844 D ActivityTaskManager: TaskLaunchParamsModifier:task=null 
+activity=ActivityRecord{bb8ac5d u0 one.aml.gallery/.MainActivity display-id=0 display-windowing-mode=1 
+suggested-display-area=DefaultTaskDisplayArea@50352097
+09-01 10:15:25.873  1662  1844 D ActivityTaskManager: TaskLaunchParamsModifier:task=null 
+activity=ActivityRecord{bb8ac5d u0 one.aml.gallery/.MainActivity t-1 mode=undefined boundsRect(0, 0 - 0, 0)} 
+display-id=0 display-windowing-mode=1 suggested-display-area=DefaultTaskDisplayArea@50352097 non-freeform-display 
+display-area=DefaultTaskDisplayArea@50352097
+09-01 10:15:25.875  1662  1844 D ActivityTaskManager: TaskLaunchParamsModifier:task=Task{f13e9d2 #1495 type=standard 
+I=one.aml.gallery/.MainActivity U=0 visible=false mode=fullscreen bound=Rect(0, 0 - 2000, 1200) translucent=true sz=0} 
+activity=ActivityRecord{bb8ac5d u0 one.aml.gallery/.MainActivity t-1 mode=undefined boundsRect(0, 0 - 0, 0)} 
+display-from-task=0 display-id=0 display-windowing-mode=1 suggested-display-area=DefaultTaskDisplayArea@50352097 
+non-freeform-display display-area=DefaultTaskDisplayArea@50352097
+09-01 10:15:25.875  1662  1844 I WindowManager: addWindowToken: displayid:0 binder:Token{7c20634 
+ActivityRecord{bb8ac5d u0 one.aml.gallery/.MainActivity t-1 mode=undefined boundsRect(0, 0 - 0, 0)}} 
+token:ActivityRecord{bb8ac5d u0 one.aml.gallery/.MainActivity t-1 mode=undefined boundsRect(0, 0 - 0, 0)}
+09-01 10:15:25.876  1662  1844 I ActivityTaskManager:  mStartActivity ActivityRecord{bb8ac5d u0 
+one.aml.gallery/.MainActivity t1495 mode=fullscreen boundsRect(0, 0 - 2000, 1200)}
+09-01 10:15:25.902  1662  1844 I ActivityTaskManager: Making visible and scheduling visibility: ActivityRecord{bb8ac5d 
+u0 one.aml.gallery/.MainActivity t1495 mode=fullscreen boundsRect(0, 0 - 2000, 1200)}
+09-01 10:15:25.903  1662  1844 W HwActivityTaskManagerServiceEx: appSwitch from: one.aml.launcher to: one.aml.gallery
+09-01 10:15:25.905  1662  1724 I SWAP_SCENE: Entering notifySceneData notifySceneData. EventType:APP_SWITCH_TO 
+para:one.aml.gallery
+09-01 10:15:25.906  1662  3299 I AdvancedKiller: FG one.aml.gallery
+09-01 10:15:25.907  1662  3299 I SWAP_AppModel: setDailyUseCount pkgName:one.aml.gallery dailyUseCount:14
+09-01 10:15:25.907  1662  3299 I SWAP_AppModel: getDailyUseCount. pkgName:one.aml.gallery dailyUseCount:14
+09-01 10:15:25.907  1662  3299 I SWAP_AppScore: final ratio info: pkgName:one.aml.gallery, reclaime ratio:0, swap 
+ratio:0
+09-01 10:15:25.907  1662  3299 I SWAP_AppScore: setScoreAndRatioForeground::pkgName:one.aml.gallery score:0  write 
+r-Ratio:0 s-Ratio:0 refault:50
+09-01 10:15:25.910  1662  2319 D WindowManager: construct win Window{324db1b u0 Splash Screen one.aml.gallery},comp 
+ComponentInfo{one.aml.gallery/one.aml.gallery.MainActivity},mLayoutInCutoutLandscape false
+09-01 10:15:25.936  1662  1844 I DE J DES: [effect] Pg pkg:one.aml.gallery
+09-01 10:15:25.959  1662  1844 D HwWindowManagerServiceEx: setStartWindowTransitionReady for 
+record=ActivityRecord{bb8ac5d u0 one.aml.gallery/.MainActivity t1495 mode=fullscreen boundsRect(0, 0 - 2000, 1200)}
+09-01 10:15:25.961  1662  1706 D TaskOrganizerController: onTaskAppeared add task: Task{f13e9d2 #1495 type=standard 
+I=one.aml.gallery/.MainActivity U=0 visible=true mode=fullscreen bound=Rect(0, 0 - 2000, 1200) translucent=false sz=1} 
+called by :com.android.server.wm.Task.sendTaskAppeared:6875 com.android.server.wm.Task.setHasBeenVisible:6830 
+com.android.server.wm.ActivityRecord.onStartingWindowDrawn:6779 
+com.android.server.wm.WindowState.performShowLocked:6062 
+com.android.server.wm.WindowStateAnimator.commitFinishDrawingLocked:441 
+com.android.server.wm.DisplayContent.lambda$new$9$DisplayContent:1201 
+com.android.server.wm.DisplayContent$$ExternalSyntheticLambda32.accept:4 
+com.android.server.wm.WindowContainer$ForAllWindowsConsumerWrapper.apply:2463 
+09-01 10:15:25.962  1662  1706 I TaskOrganizerController: onTaskAppeared,task=Task{f13e9d2 #1495 type=standard 
+I=one.aml.gallery/.MainActivity U=0 visible=true mode=fullscreen bound=Rect(0, 0 - 2000, 1200) translucent=false sz=1}
+09-01 10:15:25.963  1662  1706 V WindowManager: Loading animations: layout params pkg=one.aml.gallery resId=0x1030001
+09-01 10:15:25.967  1662  1706 V WindowManager: Loading animations: layout params pkg=one.aml.gallery resId=0x1030001
+09-01 10:15:25.969  1662  1706 D HwWindowManagerServiceEx: is app exit to launcher info: transit = 8, app = 
+ActivityRecord{a55357e u0 one.aml.launcher/.LauncherActivity t1384 mode=fullscreen boundsRect(0, 0 - 2000, 1200)}, 
+window = Window{ba2fb0d u0 one.aml.launcher/one.aml.launcher.LauncherActivity}, mClosingApps = {ActivityRecord{a55357e 
+u0 one.aml.launcher/.LauncherActivity t1384 mode=fullscreen boundsRect(0, 0 - 2000, 1200)}}, topOpeningApp = 
+ActivityRecord{bb8ac5d u0 one.aml.gallery/.MainActivity t1495 mode=fullscreen boundsRect(0, 0 - 2000, 1200)}, 
+mExitIconBitmap = android.graphics.Bitmap@6ce4a38, mExitIconHeight = 118, mExitIconWidth = 118
+09-01 10:15:25.972  1662  1706 V WindowManager: Loading animations: layout params pkg=one.aml.gallery resId=0x1030001
+09-01 10:15:25.986  9286  9286 D ActivityThread: add activity client record, r= ActivityRecord{ccf5b9c 
+token=android.os.BinderProxy@ae5777d {one.aml.gallery/one.aml.gallery.MainActivity}} token= 
+android.os.BinderProxy@ae5777d
+09-01 10:15:25.994  1662  1706 I TaskOrganizerController: onTaskInfoChanged,task=Task{f13e9d2 #1495 type=standard 
+I=one.aml.gallery/.MainActivity U=0 visible=true mode=fullscreen bound=Rect(0, 0 - 2000, 1200) translucent=false sz=1}
+09-01 10:15:26.016  1662  2537 D WindowManager: construct win Window{589ef18 u0 
+one.aml.gallery/one.aml.gallery.MainActivity},comp 
+ComponentInfo{one.aml.gallery/one.aml.gallery.MainActivity},mLayoutInCutoutLandscape false
+09-01 10:15:26.022  1662  2537 I HWMW_HwMagicActivityLifeManager: ### Execute -> resumeActivityForHwMagicWin 
+ActivityRecord resumeActivity = ActivityRecord{bb8ac5d u0 one.aml.gallery/.MainActivity t1495 mode=fullscreen 
+boundsRect(0, 0 - 2000, 1200)} isInFoldedStatus:false
+09-01 10:15:26.025  2397  2604 I SmartDualCardConfig: getAppType,pkgName=one.aml.gallery,appType=-1
+09-01 10:15:26.026  1662  2653 I DE J DES: [effect] pkgStatusfalse, FocusPkg:one.aml.gallery, mIsInSplitScreenStatus: 
+false, mIsInFreeFormStatus:false
+09-01 10:15:26.027  1662  2653 I DE J DES: [effect] pkgStatusfalse, FocusPkg:one.aml.gallery, mDarkModeStatus: false
+09-01 10:15:26.027  1662  2653 I DE J DES: [effect] Pg pkg:one.aml.gallery
+09-01 10:15:26.042  1662  2653 I WindowManager: Changing focus from null to Window{589ef18 u0 
+one.aml.gallery/one.aml.gallery.MainActivity} mode 0 displayId=0
+09-01 10:15:26.043  1662  2653 V HwPhoneWindowManager: updateSystemUiColorLw window=Window{589ef18 u0 
+one.aml.gallery/one.aml.gallery.MainActivity},MagicStyle=0,StatusBarColor=0x40000000,NavigationBarColor=0xff000000, 
+mForceNotchStatusBar=false
+09-01 10:15:26.110  1662  1898 I CollectDataProc: [activity restore] procUserAction one.aml.gallery uid 10386 action 
+coldStart isLastKilled:true
+09-01 10:15:27.134  1662  1703 I StatusBarDisable: setFlags what=0 which=1 pkg=Window{589ef18 u0 
+one.aml.gallery/one.aml.gallery.MainActivity}
+09-01 10:15:27.136  1662  2653 I TaskOrganizerController: onTaskInfoChanged,task=Task{f13e9d2 #1495 type=standard 
+I=one.aml.gallery/.MainActivity U=0 visible=true mode=fullscreen bound=Rect(0, 0 - 2000, 1200) translucent=false sz=1}
+09-01 10:15:27.146  9286  9286 I HwForceDarkManager: setAllowedHwForceDark:false package:one.aml.gallery 
+mCurrProcessState:0 mIsPackageNameChange:false hwForceDarkState:0 isViewAllowedForceDark:true 
+isLastHonorForceDark:false
+09-01 10:15:27.171  1662  1676 V ActivityTaskManager: Activity idle: ActivityRecord{bb8ac5d u0 
+one.aml.gallery/.MainActivity t1495 mode=fullscreen boundsRect(0, 0 - 2000, 1200)}
+09-01 10:15:27.171  1662  1676 I SWAP_SCENE: Entering notifySceneData notifySceneData. EventType:SWITCH_TO_FOREGROUND 
+para:one.aml.gallery
+09-01 10:15:27.474  6237  6267 I ViewRootImpl[gallery]: dispatchDetachedFromWindow in doDie
+09-01 10:15:27.476  1662  2653 I WindowManager: removeLeash, the window position need update Window{589ef18 u0 
+one.aml.gallery/one.aml.gallery.MainActivity}
+09-01 10:15:27.579  1662  1706 I WindowManager: removeLeash, the window position need update Window{324db1b u0 Splash 
+Screen one.aml.gallery EXITING}
+09-01 10:15:27.586  1662  1703 I StatusBarDisable: setFlags what=0 which=1 pkg=Window{589ef18 u0 
+one.aml.gallery/one.aml.gallery.MainActivity}
+09-01 10:15:27.675  1662  3205 I SWAP_BufferProc: current buffer: 1525
+09-01 10:15:27.676  1662  3205 D SWAP_BufferProc: handle activity start finish, reset failCount, targetBuffer:1000
+09-01 10:16:09.442  1662  1732 I NotificationService: enqueueNotificationInternal: pkg=one.aml.gallery id=4071 
+notification=Notification(channel=*** shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x42 
+color=0x00000000 groupKey=silent vis=PRIVATE)
+09-01 10:16:09.444  1662  1732 I NotificationService: enqueueNotificationInternal Channel Info : pkg=one.aml.gallery 
+id=4071 importance =2
+09-01 10:16:09.447  1662  2634 D WifiService: acquireWifiLock, pid:9286, uid:10386, 
+binder:android.os.BinderProxy@a738e37, lockMode:3, tag:gallery:onedrop, ws:null
+09-01 10:16:09.489  9286  9286 I HwForceDarkManager: setAllowedHwForceDark:false package:one.aml.gallery 
+mCurrProcessState:0 mIsPackageNameChange:false hwForceDarkState:0 isViewAllowedForceDark:true 
+isLastHonorForceDark:false
+09-01 10:16:09.520  1662  1732 I NotificationService: enqueueNotificationInternal: pkg=one.aml.gallery id=4071 
+notification=Notification(channel=*** shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x42 
+color=0x00000000 groupKey=silent vis=PRIVATE)
+09-01 10:16:09.522  1662  1732 I NotificationService: enqueueNotificationInternal Channel Info : pkg=one.aml.gallery 
+id=4071 importance =2
+09-01 10:16:09.524  1662  1706 V WindowManager: Loading animations: layout params pkg=one.aml.gallery resId=0x0
+09-01 10:16:09.635  1662  2537 D ActivityTaskManager: notify camera state=0 for ActivityRecord{bb8ac5d u0 
+one.aml.gallery/.MainActivity t1495 mode=fullscreen boundsRect(0, 0 - 2000, 1200)}
+09-01 10:16:09.794  1662  2653 D ActivityTaskManager: notify camera state=1 for ActivityRecord{bb8ac5d u0 
+one.aml.gallery/.MainActivity t1495 mode=fullscreen boundsRect(0, 0 - 2000, 1200)}
+09-01 10:16:12.194  1662  1732 I NotificationService: enqueueNotificationInternal: pkg=one.aml.gallery id=4071 
+notification=Notification(channel=*** shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x42 
+color=0x00000000 groupKey=silent vis=PRIVATE)
+09-01 10:16:12.203  1662  1732 I NotificationService: enqueueNotificationInternal Channel Info : pkg=one.aml.gallery 
+id=4071 importance =2
+09-01 10:16:12.279  1662  2634 D ActivityTaskManager: notify camera state=2 for ActivityRecord{bb8ac5d u0 
+one.aml.gallery/.MainActivity t1495 mode=fullscreen boundsRect(0, 0 - 2000, 1200)}
+09-01 10:16:12.390  1662  2634 D ActivityTaskManager: notify camera state=3 for ActivityRecord{bb8ac5d u0 
+one.aml.gallery/.MainActivity t1495 mode=fullscreen boundsRect(0, 0 - 2000, 1200)}
+09-01 10:16:14.275  9286  9286 I ViewRootImpl[AirGrab target]: dispatchDetachedFromWindow in doDie
+09-01 10:16:14.282  1662  2653 V WindowManager: Loading animations: layout params pkg=one.aml.gallery resId=0x0
+09-01 10:16:14.287  1662  1662 I NotificationService: cancelNotificationLocked called,tell the app,reason = 8,sbn key 
+= 0|android|0|com.android.server.wm.AlertWindowNotification - one.aml.gallery|1000
+09-01 10:16:37.620  1662  2041 I NetworkStatsCollection: getSummary, uid = 1000stats size = 6
+09-01 10:16:37.620  1662  2041 I NetworkStatsCollection: getSummary, uid = 1000stats size = 6
+09-01 10:16:37.620  1662  2041 I NetworkStatsCollection: getSummary, uid = 1000stats size = 216
+09-01 10:16:37.620  1662  2041 I NetworkStatsCollection: getSummary, uid = 1000stats size = 6
+09-01 10:16:37.621  1662  2041 I NetworkStatsCollection: getSummary, uid = 1000stats size = 6
+09-01 10:16:37.621  1662  2041 I NetworkStatsCollection: getSummary, uid = 1000stats size = 216
+09-01 10:16:37.632  1662  2042 I HwNetworkStatsServiceEx: hwUpdateUidAndProcPersistThresholds persistThreshold = 
+2097152
+09-01 10:16:37.649  1662  2042 I HwNetworkStatsServiceEx: hwMaybeUidAndProcPersistLocked currentTime = 1788246996076
+09-01 10:16:55.126  1662  4071 I ContentProviderHelper: Need to start process com.hihonor.medialibrary for provider 
+ContentProviderInfo{name=com.hihonor.medialibrary.provider 
+className=com.hihonor.medialibrary.common.provider.GalleryProvider}, callerApp: ProcessRecord{4eff232 1662:system/1000}
+09-01 10:16:55.137  1662  1734 I ActivityManager: Start proc 9802:com.hihonor.medialibrary/u0a45 for content provider 
+{com.hihonor.medialibrary/com.hihonor.medialibrary.common.provider.GalleryProvider}
+09-01 10:16:57.870  1662  1732 I NotificationService: enqueueNotificationInternal: pkg=one.aml.gallery id=4071 
+notification=Notification(channel=*** shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x42 
+color=0x00000000 groupKey=silent vis=PRIVATE)
+09-01 10:16:57.871  1662  1732 I NotificationService: enqueueNotificationInternal Channel Info : pkg=one.aml.gallery 
+id=4071 importance =2
+09-01 10:16:57.871  1662  4071 D WifiService: acquireWifiLock, pid:9286, uid:10386, 
+binder:android.os.BinderProxy@1f723bd, lockMode:3, tag:gallery:onedrop, ws:null
+09-01 10:16:57.913  1662  1703 I StatusBarDisable: setFlags what=0 which=1 pkg=Window{589ef18 u0 
+one.aml.gallery/one.aml.gallery.MainActivity}
+09-01 10:16:57.918  1662  2634 I TaskOrganizerController: onTaskInfoChanged,task=Task{f13e9d2 #1495 type=standard 
+I=one.aml.gallery/.MainActivity U=0 visible=true mode=fullscreen bound=Rect(0, 0 - 2000, 1200) translucent=false sz=1}
+09-01 10:16:57.934  1662  1732 I NotificationService: enqueueNotificationInternal: pkg=one.aml.gallery id=4071 
+notification=Notification(channel=*** shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x42 
+color=0x00000000 groupKey=silent vis=PRIVATE)
+09-01 10:16:57.935  1662  1732 I NotificationService: enqueueNotificationInternal Channel Info : pkg=one.aml.gallery 
+id=4071 importance =2
+09-01 10:16:57.973  1662  2634 D ActivityTaskManager: notify camera state=0 for ActivityRecord{bb8ac5d u0 
+one.aml.gallery/.MainActivity t1495 mode=fullscreen boundsRect(0, 0 - 2000, 1200)}
+09-01 10:16:58.112  1662  4071 D ActivityTaskManager: notify camera state=1 for ActivityRecord{bb8ac5d u0 
+one.aml.gallery/.MainActivity t1495 mode=fullscreen boundsRect(0, 0 - 2000, 1200)}
+09-01 10:17:03.194  1662  2653 W AppOps  : Noting op not finished: uid 10031 pkg com.google.android.gms code 113 
+startTime of in progress event=1788217956603
+09-01 10:17:03.207  1662  2537 W AppOps  : Noting op not finished: uid 10031 pkg com.google.android.gms code 113 
+startTime of in progress event=1788217956603
+09-01 10:17:03.212  1662  2653 W AppOps  : Noting op not finished: uid 10031 pkg com.google.android.gms code 113 
+startTime of in progress event=1788217956603
+09-01 10:17:12.632  1662  2653 I HwApsManagerConfig: registerCallbackLocked success, pkgName:one.aml.gallery, 
+callback_count:14
+09-01 10:17:12.632  1662  2653 I HwApsManagerConfig: doCallbackAtFirstRegisterLocked, start ! pkgName:one.aml.gallery
+09-01 10:17:15.116   958  1750 E sensors-hal: HandleFingerEvent:284, HandleFingerEvent: recv data = 378.000000, 
+dataSize = 128
+09-01 10:17:15.121   958  1750 E sensors-hal: HandleFingerEvent:284, HandleFingerEvent: recv data = 378.000000, 
+dataSize = 128
+09-01 10:17:15.293  4019  7822 W MediaProvider: Ignoring mutation of date_expires from one.aml.gallery
+09-01 10:17:15.315  9286  9286 I flutter : AIRGRAB camera stop
+09-01 10:17:17.066  8375  8375 W ThreadPoolForeg: type=1400 audit(0.0:2301623): avc: denied { write } for 
+name="traced_producer" dev="tmpfs" ino=29955 scontext=u:r:gmscore_app:s0:c512,c768 
+tcontext=u:object_r:traced_producer_socket:s0 tclass=sock_file permissive=0 app=com.google.android.gms
+09-01 10:17:17.314 13334 13334 W ThreadPoolForeg: type=1400 audit(0.0:2301624): avc: denied { write } for 
+name="traced_producer" dev="tmpfs" ino=29955 scontext=u:r:gmscore_app:s0:c512,c768 
+tcontext=u:object_r:traced_producer_socket:s0 tclass=sock_file permissive=0
+09-01 10:17:17.321  1662  2047 I MQoS    : rtt=2432,tcpTxPkts=573632,tcpRxPkts=507599
+09-01 10:17:17.322  1662  2137 I HihonorWifiWatchdogStateMachine: PTcp RTT:0, rtt pkt=0, tcp_rx=0, tcp_tx=0, 
+tcp_reTran=0, rtRate=0
+09-01 10:17:17.323  1662  2137 I HihonorWifiWatchdogStateMachine: start computeQosLevel tcpRtt = 0 ,rssi = -47 
+,mBestSpeedInPeriod = 1303
+09-01 10:17:17.358  1662  1732 I NotificationService: enqueueNotificationInternal: pkg=one.aml.gallery id=4071 
+notification=Notification(channel=*** shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x42 
+color=0x00000000 groupKey=silent vis=PRIVATE)
+09-01 10:17:17.358  1662  1732 I NotificationService: enqueueNotificationInternal Channel Info : pkg=one.aml.gallery 
+id=4071 importance =2
+09-01 10:17:17.359  3042 24310 I HotspotComponent: handleEvent
+09-01 10:17:17.360  3042 24310 I HotspotComponent: handleEvent not handle the event:1030
+09-01 10:17:17.360  9286  9286 I AirGrab : stop unbound
+09-01 10:17:17.370  9286  9542 I CameraDevice-JV-1: close camera: 1, package name: one.aml.gallery
+09-01 10:17:17.414  1662  1703 I StatusBarDisable: setFlags what=0 which=1 pkg=Window{589ef18 u0 
+one.aml.gallery/one.aml.gallery.MainActivity}
+09-01 10:17:17.416  1662  4071 I TaskOrganizerController: onTaskInfoChanged,task=Task{f13e9d2 #1495 type=standard 
+I=one.aml.gallery/.MainActivity U=0 visible=true mode=fullscreen bound=Rect(0, 0 - 2000, 1200) translucent=false sz=1}
+09-01 10:17:17.506  1662  2537 I HwCameraServiceProxy: notifyCameraStateChangeForRotate begin cameraId 1, 
+newCameraState 2, facing 1, clientName one.aml.gallery
+09-01 10:17:17.506  1662  2537 D ActivityTaskManager: notify camera state=2 for ActivityRecord{bb8ac5d u0 
+one.aml.gallery/.MainActivity t1495 mode=fullscreen boundsRect(0, 0 - 2000, 1200)}
+09-01 10:17:17.507  6237  6237 I AppOpsControllerImpl: onOpActiveChanged,code = 26,uid = 10386,packageName = 
+one.aml.gallery,active = false
+09-01 10:17:17.507  6237  6237 D AppOpsControllerImpl: notifySuscribers: code = 26,uid = 10386,packageName = 
+one.aml.gallery,active = false
+09-01 10:17:17.507  6237  6303 D AppOpsControllerImpl: Notifying of change in package one.aml.gallery
+09-01 10:17:17.508  6237  6303 I PrivacyItemController: onActiveStateChanged,code = 26,uid = 10386,packageName = 
+one.aml.gallery,active = false
+09-01 10:17:17.515   931   931 I CHIUSECASE: [CONFIG ] chifeature2base.cpp:579 ExecuteFlushHelper() pSessionData 
+isFlushInProgress TRUE Feature RealTime Session RealTime
+09-01 10:17:17.515   931   931 I CHIUSECASE: [CONFIG ] chifeature2base.cpp:591 ExecuteFlushHelper() pSessionData 
+isFlushInProgress FALSE Feature RealTime Session RealTime
+09-01 10:17:17.515   931   931 I CHIUSECASE: [CONFIG ] chifeature2base.cpp:579 ExecuteFlushHelper() pSessionData 
+isFlushInProgress TRUE Feature Memcpy Session Memcpy
+09-01 10:17:17.515   931   931 I CHIUSECASE: [CONFIG ] chifeature2base.cpp:591 ExecuteFlushHelper() pSessionData 
+isFlushInProgress FALSE Feature Memcpy Session Memcpy
+09-01 10:17:17.515   931   931 I CHIUSECASE: [CONFIG ] chifeature2base.cpp:579 ExecuteFlushHelper() pSessionData 
+isFlushInProgress TRUE Feature Bayer2Yuv Session Bayer2Yuv
+09-01 10:17:17.515   931   931 I CHIUSECASE: [CONFIG ] chifeature2base.cpp:591 ExecuteFlushHelper() pSessionData 
+isFlushInProgress FALSE Feature Bayer2Yuv Session Bayer2Yuv
+09-01 10:17:17.515   931   931 I CHIUSECASE: [CONFIG ] chifeature2base.cpp:579 ExecuteFlushHelper() pSessionData 
+isFlushInProgress TRUE Feature SWMF Session SWMF
+09-01 10:17:17.515   931   931 I CHIUSECASE: [CONFIG ] chifeature2base.cpp:591 ExecuteFlushHelper() pSessionData 
+isFlushInProgress FALSE Feature SWMF Session SWMF
+09-01 10:17:17.515   931   931 I CHIUSECASE: [CONFIG ] chifeature2base.cpp:579 ExecuteFlushHelper() pSessionData 
+isFlushInProgress TRUE Feature SWMF Session SWMF
+09-01 10:17:17.515   931   931 I CHIUSECASE: [CONFIG ] chifeature2base.cpp:591 ExecuteFlushHelper() pSessionData 
+isFlushInProgress FALSE Feature SWMF Session SWMF
+09-01 10:17:17.515   931   931 I CHIUSECASE: [CONFIG ] chifeature2base.cpp:579 ExecuteFlushHelper() pSessionData 
+isFlushInProgress TRUE Feature Bayer2Yuv Session Bayer2Yuv
+09-01 10:17:17.515   931   931 I CHIUSECASE: [CONFIG ] chifeature2base.cpp:591 ExecuteFlushHelper() pSessionData 
+isFlushInProgress FALSE Feature Bayer2Yuv Session Bayer2Yuv
+09-01 10:17:17.521   931   931 I CHIUSECASE: [CONFIG ] chifeature2base.cpp:579 ExecuteFlushHelper() pSessionData 
+isFlushInProgress TRUE Feature RealTime Session RealTime
+09-01 10:17:17.521   931   931 I CHIUSECASE: [CONFIG ] chifeature2base.cpp:591 ExecuteFlushHelper() pSessionData 
+isFlushInProgress FALSE Feature RealTime Session RealTime
+09-01 10:17:17.521   931   931 I CHIUSECASE: [CONFIG ] chifeature2base.cpp:579 ExecuteFlushHelper() pSessionData 
+isFlushInProgress TRUE Feature Memcpy Session Memcpy
+09-01 10:17:17.521   931   931 I CHIUSECASE: [CONFIG ] chifeature2base.cpp:591 ExecuteFlushHelper() pSessionData 
+isFlushInProgress FALSE Feature Memcpy Session Memcpy
+09-01 10:17:17.521   931   931 I CHIUSECASE: [CONFIG ] chifeature2base.cpp:579 ExecuteFlushHelper() pSessionData 
+isFlushInProgress TRUE Feature Bayer2Yuv Session Bayer2Yuv
+09-01 10:17:17.521   931   931 I CHIUSECASE: [CONFIG ] chifeature2base.cpp:591 ExecuteFlushHelper() pSessionData 
+isFlushInProgress FALSE Feature Bayer2Yuv Session Bayer2Yuv
+09-01 10:17:17.521   931   931 I CHIUSECASE: [CONFIG ] chifeature2base.cpp:579 ExecuteFlushHelper() pSessionData 
+isFlushInProgress TRUE Feature SWMF Session SWMF
+09-01 10:17:17.521   931   931 I CHIUSECASE: [CONFIG ] chifeature2base.cpp:591 ExecuteFlushHelper() pSessionData 
+isFlushInProgress FALSE Feature SWMF Session SWMF
+09-01 10:17:17.521   931   931 I CHIUSECASE: [CONFIG ] chifeature2base.cpp:579 ExecuteFlushHelper() pSessionData 
+isFlushInProgress TRUE Feature SWMF Session SWMF
+09-01 10:17:17.521   931   931 I CHIUSECASE: [CONFIG ] chifeature2base.cpp:591 ExecuteFlushHelper() pSessionData 
+isFlushInProgress FALSE Feature SWMF Session SWMF
+09-01 10:17:17.521   931   931 I CHIUSECASE: [CONFIG ] chifeature2base.cpp:579 ExecuteFlushHelper() pSessionData 
+isFlushInProgress TRUE Feature Bayer2Yuv Session Bayer2Yuv
+09-01 10:17:17.521   931   931 I CHIUSECASE: [CONFIG ] chifeature2base.cpp:591 ExecuteFlushHelper() pSessionData 
+isFlushInProgress FALSE Feature Bayer2Yuv Session Bayer2Yuv
+09-01 10:17:17.565  2360  2786 I AppManager: app:one.aml.gallery Notification update time:2900106824
+09-01 10:17:17.565  2360  2786 I AppManager: app : one.aml.gallery add Notification persist:true now Ids:[4071]
+09-01 10:17:17.566  6237  6237 I NotificationListener: onNotificationPosted: StatusBarNotification(pkg=one.aml.gallery 
+user=UserHandle{0} id=4071 tag=null key=0|one.aml.gallery|4071|null|10386: Notification(channel=*** shortcut=null 
+contentView=null vibrate=null sound=null defaults=0x0 flags=0x62 color=0x00000000 groupKey=silent vis=PRIVATE)) 
+important=2, post=1788247037358, when=1788247037356,showWhen=true, vis=0, userid=0, hasFullScreenIntent=false
+09-01 10:17:17.573  6237  6237 I PNP-SystemUI-10.0.23.328-43437498-NotificationResultProcessor: 
+msg://one.aml.gallery/one.aml.gallery?style=100001100101&prob=44&pass=true&reason=Success
+09-01 10:17:17.580  6237  6237 I InterruptionStateProvider: No alerting: suppressed due to group alert 
+behavior0|one.aml.gallery|4071|null|10386
+09-01 10:17:17.584  6237  6237 I InterruptionStateProvider: No alerting: suppressed due to group alert 
+behavior0|one.aml.gallery|4071|null|10386 is grouptrue supresstrue
+09-01 10:17:17.584  6237  6237 I InterruptionStateProvider: No pulsing: not dozing: 0|one.aml.gallery|4071|null|10386
+09-01 10:17:17.586  6237  6237 I InterruptionStateProvider: No alerting: suppressed due to group alert 
+behavior0|one.aml.gallery|4071|null|10386 is grouptrue supresstrue
+09-01 10:17:17.586  6237  6237 I InterruptionStateProvider: No heads up: notification shouldn't alert: 
+0|one.aml.gallery|4071|null|10386
+09-01 10:17:17.587  6237  6237 I InterruptionStateProvider: No alerting: suppressed due to group alert 
+behavior0|one.aml.gallery|4071|null|10386 is grouptrue supresstrue
+09-01 10:17:17.588  6237  6237 D PeopleSpaceWidgetMgr: Notification posted, key: 0|one.aml.gallery|4071|null|10386
+09-01 10:17:17.588  6237  6303 D PeopleSpaceWidgetMgr: Sbn doesn't contain valid PeopleTileKey: null/0/one.aml.gallery
+09-01 10:17:17.588  6237  6254 E HiEvent.Payload: new JsonPayload exception:Unterminated object at character 90 of 
+{PKG:"one.aml.gallery",ID:4071,TAG:"null",CHANNELID:"onedrop_listen",CHANNELNAME:OneDrop 
+li,ISONGOING:true,IMPORTANCE:2,ISCUSTOMNOTIFICATION:false}
+09-01 10:17:17.618  6237  6329 D PrivacyDotViewController: processNextViewState: 
+09-01 10:17:17.618  6237  6329 D PrivacyDotViewController: resolveState ViewState(systemPrivacyEventIsActive=false, 
+shadeExpanded=true, panelExpanded=false, foldDisplayMode=0, marginLeft=0, marginRight=0, rotation=0, layoutDirection=0)
+09-01 10:17:17.618  6237  6329 D PrivacyDotViewController: active = false ; shadeExpanded = true ; panelExpanded = 
+false
+09-01 10:17:17.618  6237  6329 D PrivacyDotViewController: hideDotView animation = true
+09-01 10:17:17.623   931  9881 I CHIUSECASE: [INFO   ] chifeature2base.cpp:514 FlushThreadHandler() 
+ChiFeature2Base::Flush GO featureId: 0
+09-01 10:17:17.623   931  9881 I CHIUSECASE: [INFO   ] chifeature2base.cpp:518 FlushThreadHandler() 
+ChiFeature2Base::TERMINATE Flush Thread featureId: 0
+09-01 10:17:17.623   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:2066 ReleaseHolder() [CMB_DEBUG] Release buffer 
+0 client 0 subclient 0, frameNum 0 refCount 7 handle 0xb400007a59bede00 0xb400007a7d39c760
+09-01 10:17:17.623   931   931 I CHIUSECASE: [INFO   ] chifeature2usecaserequestobject.cpp:92 Destroy() 
+URO:519_Destroyed
+09-01 10:17:17.623   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:2066 ReleaseHolder() [CMB_DEBUG] Release buffer 
+0 client 0 subclient 0, frameNum 0 refCount 6 handle 0xb400007a59bede00 0xb400007a7d39c760
+09-01 10:17:17.623   931   931 I CHIUSECASE: [INFO   ] chifeature2usecaserequestobject.cpp:92 Destroy() 
+URO:520_Destroyed
+09-01 10:17:17.623   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:2066 ReleaseHolder() [CMB_DEBUG] Release buffer 
+0 client 0 subclient 0, frameNum 0 refCount 5 handle 0xb400007a59bede00 0xb400007a7d39c760
+09-01 10:17:17.623   931   931 I CHIUSECASE: [INFO   ] chifeature2usecaserequestobject.cpp:92 Destroy() 
+URO:521_Destroyed
+09-01 10:17:17.623   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:2066 ReleaseHolder() [CMB_DEBUG] Release buffer 
+0 client 0 subclient 0, frameNum 0 refCount 4 handle 0xb400007a59bede00 0xb400007a7d39c760
+09-01 10:17:17.623   931   931 I CHIUSECASE: [INFO   ] chifeature2usecaserequestobject.cpp:92 Destroy() 
+URO:522_Destroyed
+09-01 10:17:17.623   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:2066 ReleaseHolder() [CMB_DEBUG] Release buffer 
+0 client 0 subclient 0, frameNum 0 refCount 3 handle 0xb400007a59bede00 0xb400007a7d39c760
+09-01 10:17:17.623   931   931 I CHIUSECASE: [INFO   ] chifeature2usecaserequestobject.cpp:92 Destroy() 
+URO:523_Destroyed
+09-01 10:17:17.623   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1121 ~AndroidMetadataHolder() Destroy FWO 
+0xb400007a7d3b80c0 entry_cap 2 data_cap 16
+09-01 10:17:17.623   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1121 ~AndroidMetadataHolder() Destroy FWO 
+0xb400007a7d3b8060 entry_cap 2 data_cap 16
+09-01 10:17:17.623   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1121 ~AndroidMetadataHolder() Destroy FWO 
+0xb400007a7d3b8000 entry_cap 2 data_cap 16
+09-01 10:17:17.623   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1121 ~AndroidMetadataHolder() Destroy FWO 
+0xb400007aa6c6e3a0 entry_cap 2 data_cap 16
+09-01 10:17:17.623   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1121 ~AndroidMetadataHolder() Destroy FWO 
+0xb400007aa6c6e340 entry_cap 2 data_cap 16
+09-01 10:17:17.623   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1121 ~AndroidMetadataHolder() Destroy FWO 
+0xb400007aa6c6e2e0 entry_cap 2 data_cap 16
+09-01 10:17:17.623   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1121 ~AndroidMetadataHolder() Destroy FWO 
+0xb400007aa6c6e280 entry_cap 2 data_cap 16
+09-01 10:17:17.623   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1121 ~AndroidMetadataHolder() Destroy FWO 
+0xb400007a7d3b8900 entry_cap 2 data_cap 16
+09-01 10:17:17.623   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1121 ~AndroidMetadataHolder() Destroy FWO 
+0xb400007a68432ac0 entry_cap 256 data_cap 262144
+09-01 10:17:17.623   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1121 ~AndroidMetadataHolder() Destroy FWO 
+0xb400007a683e19c0 entry_cap 256 data_cap 262144
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1121 ~AndroidMetadataHolder() Destroy FWO 
+0xb400007a683903c0 entry_cap 256 data_cap 262144
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1121 ~AndroidMetadataHolder() Destroy FWO 
+0xb400007a6833f400 entry_cap 256 data_cap 262144
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1121 ~AndroidMetadataHolder() Destroy FWO 
+0xb400007a682eef00 entry_cap 256 data_cap 262144
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1121 ~AndroidMetadataHolder() Destroy FWO 
+0xb400007a68bf1240 entry_cap 256 data_cap 262144
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1121 ~AndroidMetadataHolder() Destroy FWO 
+0xb400007a68ffe240 entry_cap 256 data_cap 262144
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1121 ~AndroidMetadataHolder() Destroy FWO 
+0xb400007a70aa29c0 entry_cap 256 data_cap 262144
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c9633f8 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c963268 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c9630d8 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c962f48 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c962db8 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c962c28 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c962a98 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c962908 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c962778 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c9625e8 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c962458 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c9622c8 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c962138 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c961fa8 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c961e18 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c961c88 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c961af8 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c961968 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c9617d8 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c961648 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c9614b8 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c961328 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c961198 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c961008 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c960e78 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c960ce8 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c960b58 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c9609c8 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c960838 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c9606a8 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c960518 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c960388 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c9601f8 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c960068 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c95fed8 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c95fd48 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c95fbb8 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c95fa28 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c95f898 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c95f708 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c95f578 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c95f3e8 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c95f258 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c95f0c8 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c95ef38 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c95eda8 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c95ec18 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c95ea88 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c95e8f8 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c95e768 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c95e5d8 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c95e448 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c95e2b8 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c95e128 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c95df98 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c95de08 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c95dc78 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c95dae8 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c95d958 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c95d7c8 type 0 size 0
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c95d638 type 3 size 1
+09-01 10:17:17.624   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c95d4a8 type 2 size 64
+09-01 10:17:17.628  6237  6329 D Choreographer: still have 1 traversal callbacks
+09-01 10:17:17.629   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c95d318 type 0 size 16
+09-01 10:17:17.629   931   931 I CHIUSECASE: [INFO   ] chxmetadata.cpp:1015 ReleaseBuffers() [CMB_DEBUG] Release 
+buffers for client 0xb400007a7c95d188 type 1 size 16
+09-01 10:17:17.630   931   931 I CHIUSECASE: [INFO   ] chxextensionmodule.cpp:3373 TeardownOverrideUsecase() [X]
+09-01 10:17:17.630   931   931 I CHIUSECASE: [INFO   ] chxperf.cpp:337 ReleasePerfLock() Release perflock type: 4
+09-01 10:17:17.630   931  9890 I CHIUSECASE: [CONFIG ] chxextensionmodule.cpp:3758 RequestThreadProcessing() 
+Terminating recovery thread for logical cameraId: 1
+09-01 10:17:17.631  1386  1533 I ThermalEngine: Thermal-Server: removing client on fd 5
+09-01 10:17:17.631   931   931 I Thermal-Lib: thermal_bandwidth_client_cancel_request: Removing all bw request for 
+camera_bw
+09-01 10:17:17.631   931   931 I CHIUSECASE: [INFO   ] chxblmclient.cpp:333 CancelUsecaseHint() BWL client released 
+camera_bw
+09-01 10:17:17.631   931   931 I CHIUSECASE: [INFO   ] chxextensionmodule.cpp:3344 TeardownOverrideSession() Tearing 
+down of logical CameraId: 1 session is Done!!
+09-01 10:17:17.631   931   931 I CHIUSECASE: [INFO   ] chxextensionmodule.cpp:1308 GetCameraIdIndex() AppId => 
+LogicalId:1  =>  1
+09-01 10:17:17.631   931   931 I CHIUSECASE: [INFO   ] chxextensionmodule.cpp:1308 GetCameraIdIndex() AppId => 
+LogicalId:1  =>  1
+09-01 10:17:17.631   931   931 I CHIUSECASE: [INFO   ] chxextensionmodule.cpp:1308 GetCameraIdIndex() AppId => 
+LogicalId:1  =>  1
+09-01 10:17:17.631   931   931 I CamX    : [ INFO][HAL    ] camxhal3.cpp:1279 close() HalOp: End CLOSE, 
+logicalCameraId: 1, cameraId: 1
+09-01 10:17:17.631   931   931 I CamX    : [ INFO][HAL    ] camxhal3.cpp:1317 close() Clean memory
+09-01 10:17:17.633  1322  1856 I Camera3-Device: close: X
+09-01 10:17:17.633  9286  9542 I BufferQueueProducer: [SurfaceTexture-0-9286-1](id:244600000006,api:4,p:1322,c:9286) 
+disconnect: api 4
+09-01 10:17:17.634  1322  1856 I CameraLatencyHistogram: Stream 0 dequeueBuffer latency histogram (524) samples:
+09-01 10:17:17.634  1322  1856 I CameraLatencyHistogram:         5     10     15     20     25     30     35     40    
+ 45    inf (max ms)
+09-01 10:17:17.634  1322  1856 I CameraLatencyHistogram:      99.62   0.38   0.00   0.00   0.00   0.00   0.00   0.00   
+0.00   0.00 (%)
+09-01 10:17:17.634  1322  1856 I Camera3-Stream: ~Camera3Stream(), destruct stream 0xb400007d00785c00, 1440 x 1080, 
+format: 0x22
+09-01 10:17:17.634  9286  9542 I BufferQueueProducer: 
+[ImageReader-640x480f23m4-9286-1](id:244600000005,api:4,p:1322,c:9286) disconnect: api 4
+09-01 10:17:17.635  1322  1856 I CameraLatencyHistogram: Stream 1 dequeueBuffer latency histogram (525) samples:
+09-01 10:17:17.635  1322  1856 I CameraLatencyHistogram:         5     10     15     20     25     30     35     40    
+ 45    inf (max ms)
+09-01 10:17:17.635  1322  1856 I CameraLatencyHistogram:      99.05   0.38   0.00   0.00   0.00   0.00   0.00   0.00   
+0.00   0.57 (%)
+09-01 10:17:17.635  1322  1856 I Camera3-Stream: ~Camera3Stream(), destruct stream 0xb400007d00788980, 640 x 480, 
+format: 0x23
+09-01 10:17:17.635  1322  1856 I Camera3-Device: disconnectImpl: X, cameraId: 1
+09-01 10:17:17.635  1322  1856 I Camera2ClientBase: Camera 1: Detach complete
+09-01 10:17:17.635  1322  1856 I CameraService: disconnect: mDisconnected: 0
+09-01 10:17:17.636  1662  4071 I HwCameraServiceProxy: notifyCameraStateChangeForMediaAssistant cameraId 1, 
+newCameraState 3, facing 1, isMediaAssitant :false, isVideocallAssitant false
+09-01 10:17:17.636  1662  4071 I HwCameraServiceProxy: notifyCameraStateChangeForRotate begin cameraId 1, 
+newCameraState 3, facing 1, clientName one.aml.gallery
+09-01 10:17:17.636  1662  4071 D ActivityTaskManager: notify camera state=3 for ActivityRecord{bb8ac5d u0 
+one.aml.gallery/.MainActivity t1495 mode=fullscreen boundsRect(0, 0 - 2000, 1200)}
+09-01 10:17:17.636  1662  4071 I HwCameraServiceProxy: notifyCameraStateChangeForRotate end
+09-01 10:17:17.636  1662  4071 I HwCameraServiceProxy: notifyCameraStateChangeForVibrator begin cameraId 1, 
+newCameraState 3, facing 1
+09-01 10:17:17.636  1662  4071 I HwCameraServiceProxy: notifyCameraStateChangeForVibrator end
+09-01 10:17:17.636  2397 20026 I HwCameraUtil: package name: com.hihonor.systemserver
+09-01 10:17:17.637 11155  5337 I HwCameraUtil: hide aux camera for app: com.google.android.googlequicksearchbox
+09-01 10:17:17.637  2360  3232 I HwCameraUtil: hide aux camera for app: com.hihonor.android.hnaps
+09-01 10:17:17.637  2360  2882 I CameraManager: cameraTmp is 1_com.hihonor.powergenie
+09-01 10:17:17.637  1662  4071 I HwCameraServiceProxy: notifyCameraStateChangeForSurfaceFlinger 8012 transact success!
+09-01 10:17:17.637  1322  1856 I CameraService: disconnect: Disconnected client for camera 1 for PID 9286
+09-01 10:17:17.637  1662  2537 I HwCameraUtil: package name: android
+09-01 10:17:17.637  2411  8446 I HwCameraUtil: package name: com.hihonor.securityserver
+09-01 10:17:17.637  1322   874 I HwCameraServiceEx: Enter ModifyImageCoreState().
+09-01 10:17:17.637  1322   874 I CameraService: getCameraCharacteristics cameraId and clientName: 
+1_com.hihonor.powergenie
+09-01 10:17:17.637  1322   874 I CameraService: splitcameraIdAndclientNameFromString16 cameraId: 1, clientName: 
+com.hihonor.powergenie
+09-01 10:17:17.637  9286  9442 I HwCameraUtil: hide aux camera for app: one.aml.gallery
+09-01 10:17:17.637  6237  6280 I HwCameraUtil: hide aux camera for app: com.android.systemui
+09-01 10:17:17.637  1322  1856 I cameraserver: allowNfcPolling(33) nfc is not exist in ServiceManager!
+09-01 10:17:17.637  1322  1856 I Camera2ClientBase: Camera 1: Shut down complete
+09-01 10:17:17.638  9286  9542 D DeferrableSurface: use count-1,  useCount=0 closed=true B.m0@2d7db2f
+09-01 10:17:17.638  9286  9542 D DeferrableSurface: Surface no longer in use[total_surfaces=2, 
+used_surfaces=1](B.m0@2d7db2f}
+09-01 10:17:17.638  9286  9542 D DeferrableSurface: Surface terminated[total_surfaces=1, used_surfaces=1](B.m0@2d7db2f}
+09-01 10:17:17.638  9286  9542 D DeferrableSurface: use count-1,  useCount=0 closed=true B.m0@e4e0928
+09-01 10:17:17.638  9286  9286 D TextureViewImpl: Safe to release surface.
+09-01 10:17:17.638  9286  9542 D DeferrableSurface: Surface no longer in use[total_surfaces=1, 
+used_surfaces=0](B.m0@e4e0928}
+09-01 10:17:17.638  9286  9542 D DeferrableSurface: Surface terminated[total_surfaces=0, used_surfaces=0](B.m0@e4e0928}
+09-01 10:17:17.638  9286  9542 D Camera2CameraImpl: {Camera@8bd8203[id=1]} CameraDevice.onClosed()
+09-01 10:17:17.638  9286  9286 I BufferQueueConsumer: 
+[ImageReader-640x480f23m4-9286-1](id:244600000005,api:0,p:-1,c:9286) disconnect
+09-01 10:17:17.638  9286  9542 D Camera2CameraImpl: {Camera@8bd8203[id=1]} Transitioning camera internal state: 
+CLOSING --> INITIALIZED
+09-01 10:17:17.639  9286  9542 D CameraStateRegistry: Recalculating open cameras:
+09-01 10:17:17.639  9286  9542 D CameraStateRegistry: Camera                                       State               
+  
+09-01 10:17:17.639  9286  9542 D CameraStateRegistry: 
+-------------------------------------------------------------------
+09-01 10:17:17.639  9286  9542 D CameraStateRegistry: Camera@de3e168[id=0]                         UNKNOWN             
+  
+09-01 10:17:17.639  9286  9542 D CameraStateRegistry: Camera@8bd8203[id=1]                         CLOSED              
+  
+09-01 10:17:17.639  9286  9542 D CameraStateRegistry: 
+-------------------------------------------------------------------
+09-01 10:17:17.639  9286  9542 D CameraStateRegistry: Open count: 0 (Max allowed: 1)
+09-01 10:17:17.639  9286  9542 D CameraStateMachine: New public camera state CameraState{type=CLOSED, error=null} from 
+CLOSED and null
+09-01 10:17:17.639  9286  9542 D CameraStateMachine: Publishing new public camera state CameraState{type=CLOSED, 
+error=null}
+09-01 10:17:17.639  9286  9298 I CameraDevice-JV-1: Camera now idle
+09-01 10:17:17.639  9286  9542 D SyncCaptureSessionImpl: [u.Y@b03626e] onClosed()
+09-01 10:17:17.639  2360  2786 I AppManager: handleVideoRecord, add: false, pid: , uid: 10386, type: 1
+09-01 10:17:17.639  2360  2936 I PGServer: report state:10019 event type:1 pid:0 uid:0 pkg:one.aml.gallery to pid: 2360
+09-01 10:17:18.846  1095  1095 I SurfaceFlinger: [onLayerDestroyed] [Surface(name=589ef18 
+one.aml.gallery/one.aml.gallery.MainActivity)/@0x702288d - animation-leash of starting_reveal#0] has destroyed
+09-01 10:17:21.346  1662  2047 I MQoS    : rtt=2432,tcpTxPkts=573632,tcpRxPkts=507599
+09-01 10:17:21.348  1662  2137 I HihonorWifiWatchdogStateMachine: PTcp RTT:0, rtt pkt=0, tcp_rx=0, tcp_tx=0, 
+tcp_reTran=0, rtRate=0
+09-01 10:17:21.348  1662  2137 I HihonorWifiWatchdogStateMachine: start computeQosLevel tcpRtt = 0 ,rssi = -46 
+,mBestSpeedInPeriod = 1303
+09-01 10:17:24.110  8375  8375 W ThreadPoolForeg: type=1400 audit(0.0:2301638): avc: denied { write } for 
+name="traced_producer" dev="tmpfs" ino=29955 scontext=u:r:gmscore_app:s0:c512,c768 
+tcontext=u:object_r:traced_producer_socket:s0 tclass=sock_file permissive=0 app=com.google.android.gms
+09-01 10:17:25.409  1662  2047 I MQoS    : rtt=2432,tcpTxPkts=573632,tcpRxPkts=507599
+09-01 10:17:25.410  1662  2137 I HihonorWifiWatchdogStateMachine: PTcp RTT:0, rtt pkt=0, tcp_rx=0, tcp_tx=0, 
+tcp_reTran=0, rtRate=0
+09-01 10:17:25.410  1662  2137 I HihonorWifiWatchdogStateMachine: start computeQosLevel tcpRtt = 0 ,rssi = -48 
+,mBestSpeedInPeriod = 1303
+
+

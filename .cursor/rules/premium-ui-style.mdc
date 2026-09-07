@@ -1,0 +1,19 @@
+---
+description: Keep Gallery UI consistent with the AmL pastel-glass style
+alwaysApply: true
+---
+
+# Premium UI style
+
+Gallery must be visually indistinguishable from MessageMe and OneAuth in
+material, colour and rhythm.
+
+Reuse `aml_ui` settings primitives. Use `SettingsChoicePicker` and
+`SettingsChoice`, never `SegmentedButton` or `RadioListTile`.
+
+Corner radii 22–28px on cards. The library grid is the hottest surface —
+virtualise it, decode thumbs at cell size, `RepaintBoundary` per cell.
+
+When the user asks to make a screen **fancier**, try `package:mesh`
+(`OMeshGradient`) on a bounded hero — never on library cells. See
+`mesh-gradients.mdc`.

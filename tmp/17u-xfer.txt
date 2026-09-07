@@ -1,0 +1,1982 @@
+﻿
+09-01 10:15:26.704 15361 15740 I AppOpsAdapter: doApplyAppPermissionConfig: one.aml.gallery perm: 21 permissionAction: 
+3 userChangedPermission: false forceChange: false update: true cloudControl:  false
+09-01 10:15:26.704 15361 15740 I AppOpsAdapter: doApplyAppPermissionConfig: one.aml.gallery , perm21 , op 10001 
+permissionAction 3permissionItem.changeByUser false
+09-01 10:15:26.705 15361 15740 I AppOpsAdapter: doApplyAppPermissionConfig: one.aml.gallery perm: 22 permissionAction: 
+3 userChangedPermission: false forceChange: false update: true cloudControl:  false
+09-01 10:15:26.705 15361 15740 I AppOpsAdapter: doApplyAppPermissionConfig: one.aml.gallery , perm22 , op 10002 
+permissionAction 3permissionItem.changeByUser false
+09-01 10:15:26.705 15361 15740 I AppOpsAdapter: doApplyAppPermissionConfig: one.aml.gallery perm: 52 permissionAction: 
+2 userChangedPermission: false forceChange: false update: true cloudControl:  false
+09-01 10:15:26.705 15361 15740 I AppOpsAdapter: doApplyAppPermissionConfig: one.aml.gallery , perm52 , op 10017 
+permissionAction 2permissionItem.changeByUser false
+09-01 10:15:26.705 15361 15740 I AppOpsAdapter: doApplyAppPermissionConfig: one.aml.gallery perm: 55 permissionAction: 
+3 userChangedPermission: false forceChange: false update: true cloudControl:  false
+09-01 10:15:26.705 15361 15740 I AppOpsAdapter: doApplyAppPermissionConfig: one.aml.gallery , perm55 , op 10020 
+permissionAction 3permissionItem.changeByUser false
+09-01 10:15:26.705 29544 31509 I flutter : 
+[IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(62)] Using the Impeller rendering backend 
+(Vulkan).
+09-01 10:15:26.705 15361 15740 D PermissionUtil: userChangedPermission packageNameone.aml.gallery 
+permId56permissionFlags: 0
+09-01 10:15:26.705 15361 15740 I AppOpsAdapter: doApplyAppPermissionConfig: one.aml.gallery perm: 56 permissionAction: 
+3 userChangedPermission: false forceChange: false update: true cloudControl:  false
+09-01 10:15:26.705 15361 15740 I AppOpsAdapter: doApplyAppPermissionConfig: one.aml.gallery , perm56 , op 10021 
+permissionAction 3permissionItem.changeByUser false
+09-01 10:15:26.705 15361 15740 I AppOpsAdapter: doApplyAppPermissionConfig: one.aml.gallery , perm56 , op 133 
+permissionAction 3permissionItem.changeByUser false
+09-01 10:15:26.705 15361 15740 I AppOpsAdapter: doApplyAppPermissionConfig: one.aml.gallery perm: 25 permissionAction: 
+1 userChangedPermission: true forceChange: false update: true cloudControl:  false
+09-01 10:15:26.705  3494  3640 I SmartPower: com.miui.android.fashiongallery/10350(28536): idle->background(31263ms) 
+R(broadcast start Intent { act=android.intent.action.PACKAGE_ADDED dat=package: flg=0x4000010 (has extras) }) adj=925.
+09-01 10:15:26.705 15361 15740 I AppOpsAdapter: doApplyAppPermissionConfig: one.aml.gallery perm: 14 permissionAction: 
+1 userChangedPermission: false forceChange: false update: true cloudControl:  false
+09-01 10:15:26.705 15361 15740 I AppOpsAdapter: doApplyAppPermissionConfig: one.aml.gallery , perm14 , op 10008 
+permissionAction 1permissionItem.changeByUser false
+09-01 10:15:26.705 15361 15740 I AppOpsAdapter: doApplyAppPermissionConfig: one.aml.gallery , perm14 , op 10053 
+permissionAction 1permissionItem.changeByUser false
+09-01 10:15:26.705 15361 15740 I AppOpsAdapter: doApplyAppPermissionConfig: one.aml.gallery perm: 58 permissionAction: 
+3 userChangedPermission: false forceChange: false update: true cloudControl:  false
+09-01 10:15:26.705 15361 15740 I AppOpsAdapter: doApplyAppPermissionConfig: one.aml.gallery , perm58 , op 10023 
+permissionAction 3permissionItem.changeByUser false
+09-01 10:15:26.705 15361 15740 I AppOpsAdapter: doApplyAppPermissionConfig: one.aml.gallery perm: 62 permissionAction: 
+6 userChangedPermission: false forceChange: false update: true cloudControl:  false
+09-01 10:15:26.705 15361 15740 I AppOpsAdapter: doApplyAppPermissionConfig: one.aml.gallery , perm62 , op 29 
+permissionAction 6permissionItem.changeByUser false
+09-01 10:15:26.705 15361 15740 I AppOpsAdapter: doApplyAppPermissionConfig: one.aml.gallery , perm62 , op 30 
+permissionAction 6permissionItem.changeByUser false
+09-01 10:15:26.705 15361 15740 I AppOpsAdapter: doApplyAppPermissionConfig: one.aml.gallery perm: 27 permissionAction: 
+3 userChangedPermission: false forceChange: false update: true cloudControl:  false
+09-01 10:15:26.705 15361 15740 I AppOpsAdapter: doApplyAppPermissionConfig: one.aml.gallery , perm27 , op 10007 
+permissionAction 3permissionItem.changeByUser false
+09-01 10:15:26.714 29544 29544 D Activity: Activity = ActivityInfo{2f75f4b one.aml.gallery.MainActivity}, Resume 
+onConfigurationChanged = {0.9 202mcc5mnc [en_US] ldltr sw400dp w400dp h869dp 480dpi nrml long hdr widecg port 
+uimode=12 finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1200, 2608) mAppBounds=Rect(0, 0 - 1200, 2608) 
+mMaxBounds=Rect(0, 0 - 1200, 2608) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=standard 
+mAlwaysOnTop=undefined mRotation=ROTATION_0 mInSplitScreen=false letterBoxed=false foScaled=false 
+isSpecificEmbedded=false embeddingScale=1.0} s.2 fontWeightAdjustment=0/d/o themeChanged=0 themeChangedFlags=0 
+display=0 extraData = Bundle[{}] screenType=0/o}
+09-01 10:15:26.720 29544 29544 D one.aml.gallery: MiuiProcessManagerServiceStub setSchedFifo
+09-01 10:15:26.722 29544 29544 I ViewRootImpl: one.aml.gallery/one.aml.gallery.MainActivity use first frame 
+acceleration
+09-01 10:15:26.725 29544 29544 D DecorViewImmersiveImpl: onAttachedToWindow. pkg: one.aml.gallery
+09-01 10:15:26.725  3494  3570 D CoreBackPreview: Window{25c44e3 u0 one.aml.gallery/one.aml.gallery.MainActivity}: 
+Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@55b4255, 
+mPriority=-1, mIsAnimationCallback=false, mOverrideBehavior=0}
+09-01 10:15:26.725 29544 29544 D DecorViewImmersiveImpl: one.aml.gallery.MainActivity@a080cb3 already set forced E2E 
+by app
+09-01 10:15:26.728  3494  5888 D BarFollowAnimation: pairAppearanceRegionAndWin win=Window{721c942 u0 Splash Screen 
+one.aml.gallery} 8
+09-01 10:15:26.730  4790  4790 D RecentsImpl: mActivityStateObserver one.aml.gallery.MainActivity
+09-01 10:15:26.730  4790  4790 W RecentsImpl: updateGestureWindowVisibleImpl, className=one.aml.gallery.MainActivity
+09-01 10:15:26.730  5455  5954 D MiuiDecorationController: relayout::taskId=10094, visible=true, bounds=Rect(0, 0 - 
+1200, 2608), focused=true, oldImmersive=false, newImmersive=false, windowMode=1, activityType=1, displayId=0, 
+baseActivity=ComponentInfo{one.aml.gallery/one.aml.gallery.MainActivity}, 
+topActivity=ComponentInfo{one.aml.gallery/one.aml.gallery.MainActivity}, callers=com.android.wm.shell.multitasking.miui
+multiwinswitch.miuiwindowdecor.decoration.MiuiDecorationController.relayout:4 
+com.android.wm.shell.multitasking.miuimultiwinswitch.miuiwindowdecor.MulWinSwitchDecorViewModel.onTaskInfoChanged:18 
+com.android.wm.shell.multitasking.common.taskmanager.MultiTaskingTaskListener.onTaskInfoChanged:47 
+com.android.wm.shell.ShellTaskOrganizer.onTaskInfoChanged:136 
+android.window.TaskOrganizer$1.lambda$onTaskInfoChanged$6:300 
+09-01 10:15:26.731  3494  5888 D BarFollowAnimation: current status bar control target is : Window{25c44e3 u0 
+one.aml.gallery/one.aml.gallery.MainActivity}
+09-01 10:15:26.731  3494  5888 D WindowManager: updateSystemBarAttributes displayId: 0 Window{25c44e3 u0 
+one.aml.gallery/one.aml.gallery.MainActivity} winAppearance=
+09-01 10:15:26.731  3494  5888 D WindowManager: wms.Input focus has changed to Window{25c44e3 u0 
+one.aml.gallery/one.aml.gallery.MainActivity} display=0 updateInputWindows = true
+09-01 10:15:26.731  3494  5888 I WindowManager: Allow fixed rotation for not collecting:ActivityRecord{256493939 u0 
+one.aml.gallery/.MainActivity t10094}
+09-01 10:15:26.731  3494  3613 D WmSystemUiDebug: on system bar attributes changed displayId=0 
+appearance=LIGHT_NAVIGATION_BARS appearanceRegions=[AppearanceRegion{LIGHT_STATUS_BARS bounds=[0,0][1200,2608]}] 
+navbarColorManagedByIme=false behavior=1 requestedVisibleTypes=[statusBars navigationBars captionBar systemGestures 
+mandatorySystemGestures tappableElement displayCutout windowDecor systemOverlays] packageName=one.aml.gallery 
+letterboxDetails=[]
+09-01 10:15:26.733  8559 31535 W SQLiteLog: (28) double-quoted string literal: "one.aml.gallery"
+09-01 10:15:26.733  2569  5892 I GPP-Service: [GPPService](0xb4000075d760fb50) isSupportedGame: package 
+one.aml.gallery is not supported
+09-01 10:15:26.734  2569  5892 I GPP-Service: [GPPService](0xb4000075d760fb50) isSupportedGame: package 
+one.aml.gallery is not supported
+09-01 10:15:26.734  3494  5886 D ActivityTaskManager:  setSkipCaptureLayers tr: Task{53aef5c #10094 type=standard 
+I=one.aml.gallery/.MainActivity}
+09-01 10:15:26.735 29544 29544 D ViewRootImplStubImpl: , vri:android.view.ViewRootImpl@7e33a64, 
+one.aml.gallery/one.aml.gallery.MainActivity
+09-01 10:15:26.735 29544 29544 D ViewRootImplStubImpl: , surfaceView:h4.m{9fb7bf7 V.E...... ......ID 0,0-1200,2608}, 
+SurfaceView[one.aml.gallery/one.aml.gallery.MainActivity]
+09-01 10:15:26.735 29544 29544 D ViewRootImplStubImpl: , surfaceControl:Surface(name=9fb7bf7 
+SurfaceView[one.aml.gallery/one.aml.gallery.MainActivity](BLAST)#10550)/@0x4e284cd
+09-01 10:15:26.735  2569  5892 I GPP-Service: [GPPService](0xb4000075d760fb50) isSupportedGame: package 
+one.aml.gallery is not supported
+09-01 10:15:26.736  2140  2229 D GameOptimizeReporter: addParameterListener: add listener QueuedBuffer - 9fb7bf7 
+SurfaceView[one.aml.gallery/one.aml.gallery.MainActivity]#1BLAST#1
+09-01 10:15:26.737  2569  5892 I GPP-Service: [GPPService](0xb4000075d760fb50) isSupportedGame: package 
+one.aml.gallery is not supported
+09-01 10:15:26.738  4790  6864 W RecentsModel: getRunningTask   taskInfo=TaskInfo{userId=0 taskId=10094 
+effectiveUid=10489 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN 
+cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=one.aml.gallery/.MainActivity } 
+baseActivity=ComponentInfo{one.aml.gallery/one.aml.gallery.MainActivity} 
+topActivity=ComponentInfo{one.aml.gallery/one.aml.gallery.MainActivity} origActivity=null 
+realActivity=ComponentInfo{one.aml.gallery/one.aml.gallery.MainActivity} numActivities=1 lastActiveTime=71581128 
+supportsSplitScreenMultiWindow=true mSoScDisplayMode=-1 supportsMultiWindow=true resizeMode=1 isResizeable=true 
+minWidth=-1 minHeight=-1 defaultMinSize=200 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@ecddb1a} 
+topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 
+lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 0 - 0, 0) topActivityInfo=ActivityInfo{684664b 
+one.aml.gallery.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true 
+isVisible=true isVisibleRequested=true isTopActivityNoDisplay=false isSleeping=false locusId=null 
+displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=false 
+lastNonFullscreenBounds=Rect(302, 752 - 898, 1952) capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=-9 
+topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { 
+topActivityInSizeCompat=false eligibleForLetterboxEducation= false topActivityInMiuiSizeCompat=false 
+isLetterboxEducationEnabled= false isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false 
+topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 
+topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 
+topActivityAppBounds=Rect(0, 0 - 1200, 2608) isUserFullscreenOverrideEnabled=false 
+isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null 
+cameraCompatTaskInfo=CameraCompatTaskInfo { freeformCameraCompatMode=inactive}} isImmersive=false 
+mTopActivityRequestOrientation=-1 mStatusBarParent=null mNavBarParent=null mBehindAppLockPkg=null mOriginatingUid=0 
+isEmbedded=false shouldBeVisible=true isCreatedByOrganizer=false mIsCastMode=false mTopActivityMediaSize=null 
+mTopActivityRecordName=ActivityRecord{256493939 u0 one.aml.gallery/.MainActivity t10094} mTopActivityOrientation=-1 
+topActivityMainWindowFrame=null}
+09-01 10:15:26.742  4790  6864 E ActivityManagerWrapper:  mainTaskId=10094   userId=0   windowMode=1   
+isExcludedFromRecents=false   baseIntent=Intent { act=android.intent.action.MAIN flag=270532608 
+cmp=ComponentInfo{one.aml.gallery/one.aml.gallery.MainActivity} }
+09-01 10:15:26.742 29544 29544 D SurfaceView: UPDATE Surface(name=9fb7bf7 
+SurfaceView[one.aml.gallery/one.aml.gallery.MainActivity]#10549)/@0xc61e093, mIsProjectionMode = false
+09-01 10:15:26.742  4790  6864 D RecentsTaskLoader: reloadTasksData [TaskKey{id=10094, stackId=0, baseIntent=Intent { 
+act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=one.aml.gallery/.MainActivity 
+}, userId=0, lastActiveTime=71581058, windowingMode=1, isThumbnailBlur=false, isAccessLocked=false, isScreening=false, 
+topActivity=ComponentInfo{one.aml.gallery/one.aml.gallery.MainActivity}, mHashCode=301633906}, title=Gallery, 
+titleDescription=Gallery, bounds=null, isLaunchTarget=true, isStackTask=true, isSystemApp=false, isDockable=true, 
+baseActivity=ComponentInfo{one.aml.gallery/one.aml.gallery.MainActivity}, isLocked=false, mNeedHide=false, 
+hasMultipleTasks=false, cti1Key=, cti2Key=, cti1Task=, cti2Task=] 
+09-01 10:15:26.744 23541 31552 I ProximityAuth: [RecentAppsMediator] Package added: (user=UserHandle{0}) 
+one.aml.gallery
+09-01 10:15:26.744 29544 29544 D WindowLayoutComponentImpl: Register WindowLayoutInfoListener on 
+Context=one.aml.gallery.MainActivity@a080cb3, of which baseContext=android.app.ContextImpl@4bff2ef
+09-01 10:15:26.756  3494  3569 D BarFollowAnimation: onTaskInfoChanedForCaptionBar Task{53aef5c #10094 type=standard 
+I=one.aml.gallery/.MainActivity} shouldbeVisible:true isVisible:true isOnTop:true windowMode:1 preDisplayId:-1 
+displayId:0 mCaptionAssociatedTask:null mIsTouchedInCaption:false
+09-01 10:15:26.757  3494  5292 D BarFollowAnimation: onTaskInfoChanedForCaptionBar Task{53aef5c #10094 type=standard 
+I=one.aml.gallery/.MainActivity} shouldbeVisible:true isVisible:true isOnTop:true windowMode:1 preDisplayId:-1 
+displayId:0 mCaptionAssociatedTask:null mIsTouchedInCaption:false
+09-01 10:15:26.757  3494  5887 D BarFollowAnimation: pairAppearanceRegionAndWin win=Window{721c942 u0 Splash Screen 
+one.aml.gallery} 8
+09-01 10:15:26.757  3494  5887 D WindowManager: updateSystemBarAttributes displayId: 0 Window{25c44e3 u0 
+one.aml.gallery/one.aml.gallery.MainActivity} winAppearance=LIGHT_STATUS_BARS
+09-01 10:15:26.758  3494  3613 D WmSystemUiDebug: on system bar attributes changed displayId=0 
+appearance=LIGHT_STATUS_BARS LIGHT_NAVIGATION_BARS appearanceRegions=[AppearanceRegion{LIGHT_STATUS_BARS 
+bounds=[0,0][1200,2608]}] navbarColorManagedByIme=false behavior=1 requestedVisibleTypes=[statusBars navigationBars 
+captionBar systemGestures mandatorySystemGestures tappableElement displayCutout windowDecor systemOverlays] 
+packageName=one.aml.gallery letterboxDetails=[]
+09-01 10:15:26.758  3494  5887 I WindowManager: Allow fixed rotation for not collecting:ActivityRecord{256493939 u0 
+one.aml.gallery/.MainActivity t10094}
+09-01 10:15:26.758  5455  5954 D MiuiDecorationController: relayout::taskId=10094, visible=true, bounds=Rect(0, 0 - 
+1200, 2608), focused=true, oldImmersive=false, newImmersive=false, windowMode=1, activityType=1, displayId=0, 
+baseActivity=ComponentInfo{one.aml.gallery/one.aml.gallery.MainActivity}, 
+topActivity=ComponentInfo{one.aml.gallery/one.aml.gallery.MainActivity}, callers=com.android.wm.shell.multitasking.miui
+multiwinswitch.miuiwindowdecor.decoration.MiuiDecorationController.relayout:4 
+com.android.wm.shell.multitasking.miuimultiwinswitch.miuiwindowdecor.MulWinSwitchDecorViewModel.onTaskInfoChanged:18 
+com.android.wm.shell.multitasking.common.taskmanager.MultiTaskingTaskListener.onTaskInfoChanged:47 
+com.android.wm.shell.ShellTaskOrganizer.onTaskInfoChanged:136 
+android.window.TaskOrganizer$1.lambda$onTaskInfoChanged$6:300 
+09-01 10:15:26.759 29544 29544 I AirGrab : event sink listening
+09-01 10:15:26.759  3494  5886 D ActivityTaskManager:  setSkipCaptureLayers tr: Task{53aef5c #10094 type=standard 
+I=one.aml.gallery/.MainActivity}
+09-01 10:15:26.759  3494  5886 D CoreBackPreview: Window{25c44e3 u0 one.aml.gallery/one.aml.gallery.MainActivity}: 
+Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@3ffef46, 
+mPriority=0, mIsAnimationCallback=true, mOverrideBehavior=0}
+09-01 10:15:26.775  5003  5031 D ScanManager: startScan()  [ScanClient scanModeApp 0 scanModeUsed 0 scannerId 8 
+[appScanStats one.aml.gallery]]
+09-01 10:15:26.776  3494  3569 D BarFollowAnimation: onTaskInfoChanedForCaptionBar Task{53aef5c #10094 type=standard 
+I=one.aml.gallery/.MainActivity} shouldbeVisible:true isVisible:true isOnTop:true windowMode:1 preDisplayId:-1 
+displayId:0 mCaptionAssociatedTask:null mIsTouchedInCaption:false
+09-01 10:15:26.777  3494  5859 D BarFollowAnimation: pairAppearanceRegionAndWin win=Window{721c942 u0 Splash Screen 
+one.aml.gallery} 8
+09-01 10:15:26.777  3494  5859 I WindowManager: Allow fixed rotation for not collecting:ActivityRecord{256493939 u0 
+one.aml.gallery/.MainActivity t10094}
+09-01 10:15:26.778  5455  5954 D MiuiDecorationController: relayout::taskId=10094, visible=true, bounds=Rect(0, 0 - 
+1200, 2608), focused=true, oldImmersive=false, newImmersive=false, windowMode=1, activityType=1, displayId=0, 
+baseActivity=ComponentInfo{one.aml.gallery/one.aml.gallery.MainActivity}, 
+topActivity=ComponentInfo{one.aml.gallery/one.aml.gallery.MainActivity}, callers=com.android.wm.shell.multitasking.miui
+multiwinswitch.miuiwindowdecor.decoration.MiuiDecorationController.relayout:4 
+com.android.wm.shell.multitasking.miuimultiwinswitch.miuiwindowdecor.MulWinSwitchDecorViewModel.onTaskInfoChanged:18 
+com.android.wm.shell.multitasking.common.taskmanager.MultiTaskingTaskListener.onTaskInfoChanged:47 
+com.android.wm.shell.ShellTaskOrganizer.onTaskInfoChanged:136 
+android.window.TaskOrganizer$1.lambda$onTaskInfoChanged$6:300 
+09-01 10:15:26.778  5003  6721 D ScanManager: track LE scan event: callerPackage = [one.aml.gallery], scanMode = [0], 
+reportDelayMillis = [0], behavior = [1], scannerId = [8], duration = [0]
+09-01 10:15:26.779  3494  5594 D ActivityTaskManager:  setSkipCaptureLayers tr: Task{53aef5c #10094 type=standard 
+I=one.aml.gallery/.MainActivity}
+09-01 10:15:26.779  3494  5886 I ActivityManager: Background started FGS: Allowed [callingPackage: one.aml.gallery; 
+callingUid: 10489; uidState: TOP ; uidBFSL: [BFSL]; intent: Intent { xflg=0x4 
+cmp=one.aml.gallery/.OneDropListenService }; code:PROC_STATE_TOP; 
+tempAllowListReason:<,reasonCode:SYSTEM_ALLOW_LISTED,duration:9223372036854775807,callingUid:-1>; allowWiu:12; 
+targetSdkVersion:36; callerTargetSdkVersion:36; startForegroundCount:0; bindFromPackage:null: isBindService:false]
+09-01 10:15:26.784  3494  5609 I WifiService: acquireMulticastLock uid=10489 lockTag=gallery:onedrop
+09-01 10:15:26.842  5455  5455 D DynamicIslandSafeguardsController: delayExitApp: one.aml.gallery one.aml.gallery 
+count = 0
+09-01 10:15:26.855  3494  5608 D WindowManager: wms.finishDrawingLocked: mDrawState=COMMIT_DRAW_PENDING Window{25c44e3 
+u0 one.aml.gallery/one.aml.gallery.MainActivity} in 
+Surface(name=one.aml.gallery/one.aml.gallery.MainActivity#10545)/@0xb5aaed1
+09-01 10:15:26.855  3494  3616 D BarFollowAnimation: pairAppearanceRegionAndWin win=Window{721c942 u0 Splash Screen 
+one.aml.gallery} 8
+09-01 10:15:26.856  3494  3616 D WindowManager: wms.commitFinishDrawingLocked: mDrawState=READY_TO_SHOW Window{25c44e3 
+u0 one.aml.gallery/one.aml.gallery.MainActivity} in 
+Surface(name=one.aml.gallery/one.aml.gallery.MainActivity#10545)/@0xb5aaed1
+09-01 10:15:26.856  3494  3616 I WindowManager: onFirstWindowDrawn, try to remove startingWindow. ar: 
+ActivityRecord{256493939 u0 one.aml.gallery/.MainActivity t10094}  associatedTask: null  isMainWindow: true  
+startingWindow: Window{721c942 u0 Splash Screen one.aml.gallery}  startingData: SplashScreenStartingData{ce37fe1 
+removeAfterTransaction= 0}
+09-01 10:15:26.857  3494  3616 I SmartPower: Miui monitor launch : one.aml.gallery/.MainActivity  transitionTime:24  
+launchTime:230  launchFrom:com.miui.home  launchType:1
+09-01 10:15:26.857  3494  3616 I AppStartScenario: notifyScenarioChanged: active=false 
+param=Bundle[{renderThreadId=31500, pid=29544, uid=10489, name=one.aml.gallery.MainActivity, type=2, state=1, 
+processName=one.aml.gallery, packageName=one.aml.gallery}]
+09-01 10:15:26.857  3494  3616 D BarFollowAnimation: pairAppearanceRegionAndWin win=Window{721c942 u0 Splash Screen 
+one.aml.gallery} 8
+09-01 10:15:26.861  4790  6864 W RecentsModel: getRunningTask   taskInfo=TaskInfo{userId=0 taskId=10094 
+effectiveUid=10489 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN 
+cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=one.aml.gallery/.MainActivity } 
+baseActivity=ComponentInfo{one.aml.gallery/one.aml.gallery.MainActivity} 
+topActivity=ComponentInfo{one.aml.gallery/one.aml.gallery.MainActivity} origActivity=null 
+realActivity=ComponentInfo{one.aml.gallery/one.aml.gallery.MainActivity} numActivities=1 lastActiveTime=71581251 
+supportsSplitScreenMultiWindow=true mSoScDisplayMode=-1 supportsMultiWindow=true resizeMode=1 isResizeable=true 
+minWidth=-1 minHeight=-1 defaultMinSize=200 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@68c9828} 
+topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 
+lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 0 - 0, 0) topActivityInfo=ActivityInfo{7292941 
+one.aml.gallery.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true 
+isVisible=true isVisibleRequested=true isTopActivityNoDisplay=false isSleeping=false locusId=null 
+displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=false 
+lastNonFullscreenBounds=Rect(302, 752 - 898, 1952) capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=-9 
+topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { 
+topActivityInSizeCompat=false eligibleForLetterboxEducation= false topActivityInMiuiSizeCompat=false 
+isLetterboxEducationEnabled= false isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false 
+topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 
+topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 
+topActivityAppBounds=Rect(0, 0 - 1200, 2608) isUserFullscreenOverrideEnabled=false 
+isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null 
+cameraCompatTaskInfo=CameraCompatTaskInfo { freeformCameraCompatMode=inactive}} isImmersive=false 
+mTopActivityRequestOrientation=-1 mStatusBarParent=null mNavBarParent=null mBehindAppLockPkg=null mOriginatingUid=0 
+isEmbedded=false shouldBeVisible=true isCreatedByOrganizer=false mIsCastMode=false mTopActivityMediaSize=null 
+mTopActivityRecordName=ActivityRecord{256493939 u0 one.aml.gallery/.MainActivity t10094} mTopActivityOrientation=-1 
+topActivityMainWindowFrame=null}
+09-01 10:15:26.862  5455  6096 D BufferQueueProducer: [VRI[gallery]#572(BLAST 
+Consumer)572](id:154f00000347,api:1,p:5455,c:5455) disconnect: api 1 (caller=5455)
+09-01 10:15:26.863  3494  3577 I ActivityTaskManager: Displayed one.aml.gallery/.MainActivity for user 0: +230ms
+09-01 10:15:26.863  4790  6864 E ActivityManagerWrapper:  mainTaskId=10094   userId=0   windowMode=1   
+isExcludedFromRecents=false   baseIntent=Intent { act=android.intent.action.MAIN flag=270532608 
+cmp=ComponentInfo{one.aml.gallery/one.aml.gallery.MainActivity} }
+09-01 10:15:26.863  3494  3616 I WindowManager: wms.showSurfaceRobustly mWin:Window{25c44e3 u0 
+one.aml.gallery/one.aml.gallery.MainActivity} in 
+Surface(name=one.aml.gallery/one.aml.gallery.MainActivity#10545)/@0xb5aaed1
+09-01 10:15:26.863  4790  6864 D RecentsTaskLoader: reloadTasksData [TaskKey{id=10094, stackId=0, baseIntent=Intent { 
+act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=one.aml.gallery/.MainActivity 
+}, userId=0, lastActiveTime=71581058, windowingMode=1, isThumbnailBlur=false, isAccessLocked=false, isScreening=false, 
+topActivity=ComponentInfo{one.aml.gallery/one.aml.gallery.MainActivity}, mHashCode=301633906}, title=Gallery, 
+titleDescription=Gallery, bounds=null, isLaunchTarget=true, isStackTask=true, isSystemApp=false, isDockable=true, 
+baseActivity=ComponentInfo{one.aml.gallery/one.aml.gallery.MainActivity}, isLocked=false, mNeedHide=false, 
+hasMultipleTasks=false, cti1Key=, cti2Key=, cti1Task=, cti2Task=] 
+09-01 10:15:26.864  5455  6027 D BufferQueueConsumer: [VRI[gallery]#572(BLAST 
+Consumer)572](id:154f00000347,api:0,p:-1,c:5455) disconnect: caller 5455
+09-01 10:15:26.867  3494  5886 W AppCompatLetterboxPolicy: start not layout letterbox Window{721c942 u0 Splash Screen 
+one.aml.gallery EXITING}
+09-01 10:15:26.867  3494  5886 D BarFollowAnimation: pairAppearanceRegionAndWin win=Window{721c942 u0 Splash Screen 
+one.aml.gallery EXITING} 8
+09-01 10:15:26.868  3494  3616 D BarFollowAnimation: pairAppearanceRegionAndWin win=Window{721c942 u0 Splash Screen 
+one.aml.gallery EXITING} 8
+09-01 10:15:26.876  3494  4220 I ImeTracker: one.aml.gallery:917d7377: onRequestHide at ORIGIN_SERVER reason 
+HIDE_UNSPECIFIED_WINDOW fromUser false
+09-01 10:15:26.878  3494  5859 D MiuiSplitInputMethodImpl: Make sure ime layering to: Window{25c44e3 u0 
+one.aml.gallery/one.aml.gallery.MainActivity} when transition animation start
+09-01 10:15:26.878 16941 17132 I HeavyPackageIdentify: splitMode: false, splitPackages: null, foregroundPkg: 
+one.aml.gallery
+09-01 10:15:26.878  3494  5859 D MiuiMirrorInputMethodImpl: InsetsControlTarget invalid!:Window{25c44e3 u0 
+one.aml.gallery/one.aml.gallery.MainActivity}
+09-01 10:15:26.878  3494  3616 D BarFollowAnimation: pairAppearanceRegionAndWin win=Window{721c942 u0 Splash Screen 
+one.aml.gallery EXITING} 8
+09-01 10:15:26.888 29544 29544 I ImeTracker: one.aml.gallery:917d7377: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+09-01 10:15:26.998  5455  5455 D FocusPlugin: 0|one.aml.gallery|4071|null|10489 is not focus notification, isMedia: 
+false
+09-01 10:15:26.999  5455  5455 D AlarmScheduler-TIMEOUT: addAlarm, key=0|one.aml.gallery|4071|null|10489, 
+triggerTime=330781387
+09-01 10:15:27.013  5455  5455 D AlertCoordinator: onViewBound, buzzBeep for 0|one.aml.gallery|4071|null|10489
+09-01 10:15:27.022  3494  3616 I WindowManager: StartingWindow exit animation finished, win = Window{721c942 u0 Splash 
+Screen one.aml.gallery EXITING} remove = true
+09-01 10:15:27.022  3494  3616 I WindowManager: wms.hideSurface mWin:Window{721c942 u0 Splash Screen one.aml.gallery 
+EXITING} reason:(onExitAnimationDone) in Surface(name=Splash Screen one.aml.gallery#10532)/@0x8194bbc
+09-01 10:15:27.022  3494  3616 D WindowManager: postWindowRemoveCleanupLocked: Removing startingWindow Window{721c942 
+u0 Splash Screen one.aml.gallery} from ActivityRecord{256493939 u0 one.aml.gallery/.MainActivity t10094} activity = 
+ActivityRecord{256493939 u0 one.aml.gallery/.MainActivity t10094}
+09-01 10:15:27.023  3494  3616 D BarFollowAnimation: pairAppearanceRegionAndWin win=Window{25c44e3 u0 
+one.aml.gallery/one.aml.gallery.MainActivity} 8
+09-01 10:15:27.027  5455  5455 D NotificationHeaderExpandController: onExpansionChanged: progress =  0.0
+09-01 10:15:27.031  3494  3616 D BarFollowAnimation: pairAppearanceRegionAndWin win=Window{25c44e3 u0 
+one.aml.gallery/one.aml.gallery.MainActivity} 8
+09-01 10:15:27.310  3494  5608 I TransitionImpl: finishTransition: updateLastSurfacePosition tf=Task{53aef5c #10094 
+type=standard I=one.aml.gallery/.MainActivity}
+09-01 10:15:27.314  3494  3616 D BarFollowAnimation: pairAppearanceRegionAndWin win=Window{25c44e3 u0 
+one.aml.gallery/one.aml.gallery.MainActivity} 8
+09-01 10:15:27.315  3494  3616 D BarFollowAnimation: pairAppearanceRegionAndWin win=Window{25c44e3 u0 
+one.aml.gallery/one.aml.gallery.MainActivity} 8
+09-01 10:15:27.320  3494  5608 D BarFollowAnimation: pairAppearanceRegionAndWin win=Window{25c44e3 u0 
+one.aml.gallery/one.aml.gallery.MainActivity} 8
+09-01 10:15:27.322  3494  5609 D BarFollowAnimation: pairAppearanceRegionAndWin win=Window{25c44e3 u0 
+one.aml.gallery/one.aml.gallery.MainActivity} 8
+09-01 10:15:27.456  4790  4790 I TransitionCallback: clear leash = 
+Surface(name=TL_Surface(name=Task=10092#10470)/@0x19ddccf_transition-leash#10522)/@0xcfbb5ea, key = 
+ComponentInfo{one.aml.gallery/one.aml.gallery.MainActivity}#10092
+09-01 10:15:27.528  3113  4417 I libsensor-boledalgo: dbv:4292,lux:568.1,cct:5912.3,hsv:-1.0,CWB 
+R:17657.5,G:18265.2,B:18996.8Event C:17197.0,R:14041.6,G:7937.6,B:26502.0Cali C:5070.0,R:4178.0,G:2174.3,B:4093.9, DC:1
+09-01 10:15:27.641  1981  2214 E ANDR-PERF: ExtendedPerfBoost: trigger_rearm_timer() 164: setthermalbreak req empty 
+boostparam=boost:0
+09-01 10:15:27.641  3494  3709 D AurogonBandwidthController: skinTemperature:39.357
+09-01 10:15:27.642  3494  3709 D AurogonBandwidthController: skinTemperature:39.357
+09-01 10:15:27.642  3494  3709 D AurogonBandwidthController: skinTemperature:39.357
+09-01 10:15:27.642  1981  2213 E PERFHAL-RESOURCEQS: PERFHAL-RESOURCEQS: RemoveAndApply() 385: Failed to reset 
+optimization [15, 32]
+09-01 10:15:27.642  1981  2213 E PERFHAL-RESOURCEQS: PERFHAL-RESOURCEQS: RemoveAndApply() 385: Failed to reset 
+optimization [15, 31]
+09-01 10:15:27.642  1981  2213 E PERFHAL-RESOURCEQS: PERFHAL-RESOURCEQS: RemoveAndApply() 385: Failed to reset 
+optimization [15, 30]
+09-01 10:15:27.642  1981  2213 E PERFHAL-RESOURCEQS: PERFHAL-RESOURCEQS: RemoveAndApply() 385: Failed to reset 
+optimization [15, 29]
+09-01 10:15:27.644  1978  2442 I SDM     : DisplayBase::CommitThread: Received Idle Timeout, panel: cmd, timeout: 
+70000 us
+09-01 10:15:27.644  3113  3197 D libsensor-parseRGB: CWB NotifyIdleStatus 1
+09-01 10:15:27.675  3494  5284 D NetworkMetricsTracker: handleMessage:4
+09-01 10:15:27.679  5364  6158 D HighSpeedTrainModeController: msg.what = 7
+09-01 10:15:27.680  7807  7815 D QLM-Service: check_headroom_zone: Timer EVT, Temp: 55897
+09-01 10:15:27.680  7807  7815 D QLM-Service: Zone Switch! curr zone:5, new zone:6
+09-01 10:15:27.680  7807  7815 E QLM-Service: QLM-Server: Unable to get telemetry data
+09-01 10:15:27.680  7807  7815 D QLM-Service: No client connected for type:1 zone:6
+09-01 10:15:27.681  1902  5900 D vendor.qti.bluetooth@1.0-wake_lock: Release wakelock is released 
+09-01 10:15:27.745  1978  2444 E vendor.qti.hardware.display.composer-service: CWB_DEBUG[1]:time_diff[21097969],need 
+delay
+09-01 10:15:28.110  4790  4790 I TransitionCallback: clear leash = 
+Surface(name=TL_Surface(name=Task=10094#10527)/@0xb1d7dc_transition-leash#10541)/@0xbdb00f8, key = 
+ComponentInfo{one.aml.gallery/one.aml.gallery.MainActivity}#10094
+09-01 10:15:28.255 17059 17485 I lyra-conn-phys: PhysConnHandler::SendPayload:137 phys_conn_id=48E4BD74, 
+device_id=53AB8D62, medium_type=100, options={type=1(physical), timeout=10000, restrict=1/1}, data={hash=1944682725, 
+len=15}
+09-01 10:15:28.362 17059 17485 I lyra-conn-phys: PhysConnHandler::SendPayload:188 finish, phys_conn_id=48E4BD74, 
+data={hash=1944682725, len=15}, code=0, msg=success
+09-01 10:15:28.363 17059 17577 I lyra-mpt: MiplayTransportSession::CreateKcpSession:198 session=63713 [QOS] reason=2, 
+srtt=104, min/avg/max=105/105/105, windows=0/0, block_tm=0, throughput=470592
+09-01 10:15:28.382  3494  3613 D BarFollowAnimation: pairAppearanceRegionAndWin win=Window{25c44e3 u0 
+one.aml.gallery/one.aml.gallery.MainActivity} 8
+09-01 10:15:28.952  5103  5103 D ActivityThread: Package [one.aml.gallery] reported as REPLACED, but missing 
+application info. Assuming REMOVED.
+09-01 10:15:28.952  5103  5103 D ActivityThread: Package [one.aml.gallery] reported as REPLACED, but missing 
+application info. Assuming REMOVED.
+09-01 10:15:28.952  5424  5424 D ActivityThread: Package [one.aml.gallery] reported as REPLACED, but missing 
+application info. Assuming REMOVED.
+09-01 10:15:28.954 27376 27376 D ActivityThread: Package [one.aml.gallery] reported as REPLACED, but missing 
+application info. Assuming REMOVED.
+09-01 10:15:28.954 11404 11404 D ActivityThread: Package [one.aml.gallery] reported as REPLACED, but missing 
+application info. Assuming REMOVED.
+09-01 10:15:28.955  5424  5424 D ActivityThread: Package [one.aml.gallery] reported as REPLACED, but missing 
+application info. Assuming REMOVED.
+09-01 10:15:28.955 11404 11404 D ActivityThread: Package [one.aml.gallery] reported as REPLACED, but missing 
+application info. Assuming REMOVED.
+09-01 10:15:28.955 27376 27376 D ActivityThread: Package [one.aml.gallery] reported as REPLACED, but missing 
+application info. Assuming REMOVED.
+09-01 10:15:28.956 28323 28323 D ActivityThread: Package [one.aml.gallery] reported as REPLACED, but missing 
+application info. Assuming REMOVED.
+09-01 10:15:28.956 27383 27383 D ActivityThread: Package [one.aml.gallery] reported as REPLACED, but missing 
+application info. Assuming REMOVED.
+09-01 10:15:28.956 27621 27621 D ActivityThread: Package [one.aml.gallery] reported as REPLACED, but missing 
+application info. Assuming REMOVED.
+09-01 10:15:28.957 28323 28323 D ActivityThread: Package [one.aml.gallery] reported as REPLACED, but missing 
+application info. Assuming REMOVED.
+09-01 10:15:28.957 27621 27621 D ActivityThread: Package [one.aml.gallery] reported as REPLACED, but missing 
+application info. Assuming REMOVED.
+09-01 10:15:28.958 28536 28536 D ActivityThread: Package [one.aml.gallery] reported as REPLACED, but missing 
+application info. Assuming REMOVED.
+09-01 10:15:28.958 27383 27383 D ActivityThread: Package [one.aml.gallery] reported as REPLACED, but missing 
+application info. Assuming REMOVED.
+09-01 10:15:28.959 28536 28536 D ActivityThread: Package [one.aml.gallery] reported as REPLACED, but missing 
+application info. Assuming REMOVED.
+09-01 10:15:28.959 27835 27835 D ActivityThread: Package [one.aml.gallery] reported as REPLACED, but missing 
+application info. Assuming REMOVED.
+09-01 10:15:28.959 27473 27473 D ActivityThread: Package [one.aml.gallery] reported as REPLACED, but missing 
+application info. Assuming REMOVED.
+09-01 10:15:28.959 27964 27964 D ActivityThread: Package [one.aml.gallery] reported as REPLACED, but missing 
+application info. Assuming REMOVED.
+09-01 10:15:28.959 27835 27835 D ActivityThread: Package [one.aml.gallery] reported as REPLACED, but missing 
+application info. Assuming REMOVED.
+09-01 10:15:28.959 27964 27964 D ActivityThread: Package [one.aml.gallery] reported as REPLACED, but missing 
+application info. Assuming REMOVED.
+09-01 10:15:28.959 27663 27663 D ActivityThread: Package [one.aml.gallery] reported as REPLACED, but missing 
+application info. Assuming REMOVED.
+09-01 10:15:28.959 27473 27473 D ActivityThread: Package [one.aml.gallery] reported as REPLACED, but missing 
+application info. Assuming REMOVED.
+09-01 10:15:28.960 27923 27923 D ActivityThread: Package [one.aml.gallery] reported as REPLACED, but missing 
+application info. Assuming REMOVED.
+09-01 10:15:28.961 29860 29860 D ActivityThread: Package [one.aml.gallery] reported as REPLACED, but missing 
+application info. Assuming REMOVED.
+09-01 10:15:28.961 27923 27923 D ActivityThread: Package [one.aml.gallery] reported as REPLACED, but missing 
+application info. Assuming REMOVED.
+09-01 10:15:28.961 27663 27663 D ActivityThread: Package [one.aml.gallery] reported as REPLACED, but missing 
+application info. Assuming REMOVED.
+09-01 10:15:28.962 28905 28905 D ActivityThread: Package [one.aml.gallery] reported as REPLACED, but missing 
+application info. Assuming REMOVED.
+09-01 10:15:28.962 29860 29860 D ActivityThread: Package [one.aml.gallery] reported as REPLACED, but missing 
+application info. Assuming REMOVED.
+09-01 10:15:28.962 28905 28905 D ActivityThread: Package [one.aml.gallery] reported as REPLACED, but missing 
+application info. Assuming REMOVED.
+09-01 10:15:29.705  3494  4604 I SmartPower: com.miui.android.fashiongallery/10350(28536): background->idle(3000ms) 
+R(broadcast start Intent { act=android.intent.action.PACKAGE_ADDED dat=package: flg=0x4000010 (has extras) }) adj=905.
+09-01 10:15:31.202  3494  4541 D PolicyMaker: uid =10489 pkg=one.aml.gallery reason=VISIBLE_APP
+09-01 10:15:31.404  3494  4333 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+09-01 10:15:31.406  3494  4333 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+09-01 10:15:31.406  3494  4333 D InetDiagMessage: Destroyed live tcp sockets for uids={10212} in 4ms
+09-01 10:15:31.407  3494  4333 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+09-01 10:15:31.408  3494  4333 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+09-01 10:15:31.408  3494  4333 D InetDiagMessage: Destroyed live tcp sockets for uids={20212} in 2ms
+09-01 10:15:31.410  3494  4333 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+09-01 10:15:31.411  3494  4333 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+09-01 10:15:31.411  3494  4333 D InetDiagMessage: Destroyed live tcp sockets for uids={10121} in 3ms
+09-01 10:15:31.412  3494  4333 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+09-01 10:15:31.413  3494  4333 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+09-01 10:15:31.413  3494  4333 D InetDiagMessage: Destroyed live tcp sockets for uids={20121} in 1ms
+09-01 10:15:31.639  3494  5886 W ContentProviderHelper: No provider info for content provider 
+com.miui.personalassistant.servicedeliver.system.provider when providerRunning is false, caller is 
+ProcessRecord{4c9e484 4790:com.miui.home/u0a180}
+09-01 10:15:31.639  4790  5563 E ActivityThread: Failed to find provider info for 
+com.miui.personalassistant.servicedeliver.system.provider
+09-01 10:15:31.639  4790  5563 E ServiceDeliveryCompat: isSupportServiceDelivery
+09-01 10:15:31.639  4790  5563 E ServiceDeliveryCompat: java.lang.IllegalArgumentException: Unknown authority 
+com.miui.personalassistant.servicedeliver.system.provider
+09-01 10:15:31.639  4790  5563 E ServiceDeliveryCompat: 	at 
+android.content.ContentResolver.call(ContentResolver.java:2480)
+09-01 10:15:31.639  4790  5563 E ServiceDeliveryCompat: 	at 
+android.content.ContentResolver.call(ContentResolver.java:2463)
+09-01 10:15:31.639  4790  5563 E ServiceDeliveryCompat: 	at 
+com.miui.home.launcher.servicedeliver.ServiceDeliveryUtils.isSupportServiceDelivery(ServiceDeliveryUtils.kt:28)
+09-01 10:15:31.639  4790  5563 E ServiceDeliveryCompat: 	at com.miui.home.launcher.servicedeliver.ServiceDeliveryReplac
+eHelper.lambda$tryReplaceToServiceDelivery$1(ServiceDeliveryReplaceHelper.java:67)
+09-01 10:15:31.639  4790  5563 E ServiceDeliveryCompat: 	at com.miui.home.launcher.servicedeliver.ServiceDeliveryReplac
+eHelper.$r8$lambda$s9U3BY8MkdK37vq8y5WtKIb1ZiM(ServiceDeliveryReplaceHelper.java:0)
+09-01 10:15:31.639  4790  5563 E ServiceDeliveryCompat: 	at 
+com.miui.home.launcher.servicedeliver.ServiceDeliveryReplaceHelper$$ExternalSyntheticLambda1.run(R8$$SyntheticClass:0)
+09-01 10:15:31.639  4790  5563 E ServiceDeliveryCompat: 	at 
+java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:520)
+09-01 10:15:31.639  4790  5563 E ServiceDeliveryCompat: 	at java.util.concurrent.FutureTask.run(FutureTask.java:328)
+09-01 10:15:31.639  4790  5563 E ServiceDeliveryCompat: 	at 
+java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+09-01 10:15:31.639  4790  5563 E ServiceDeliveryCompat: 	at 
+java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+09-01 10:15:31.639  4790  5563 E ServiceDeliveryCompat: 	at java.lang.Thread.run(Thread.java:1572)
+09-01 10:15:31.640  4790  5563 I ServiceDeliveryReplaceHelper: tryReplaceToDelivery: isSupportServiceDelivery false
+09-01 10:15:32.066 29544 31664 D ProfileInstaller: Installing profile for one.aml.gallery
+09-01 10:15:33.530  3494  3634 I ThermalObserver: Gallery hdr is disable by thermal.
+09-01 10:15:36.767 29544 29544 W FinalizerDaemon: type=1400 audit(0.0:143717): avc:  denied  { getopt } for  
+path="/dev/socket/usap_pool_primary" scontext=u:r:untrusted_app:s0:c233,c257,c512,c768 tcontext=u:r:zygote:s0 
+tclass=unix_stream_socket permissive=0 app=one.aml.gallery
+09-01 10:15:37.626  1981  2197 E vendor.qti.hardware.perf2-hal-service: PerfLockHelper: cpufreq_stats_dump() 156: 
+cpufreq_stats:6 [768000 0] [883200 5606] [1017600 12] [1132800 0] [1267200 0] [1382400 1] [1497600 0] [1632000 0] 
+[1747200 0] [1862400 20] [1977600 0] [2112000 2] [2227200 1] [2438400 1] [2668800 1] [2880000 1] [3129600 1] [3398400 
+279] [3648000 0] [3763200 0] [3859200 0] [3974400 2] [4070400 75] [4185600 0] [4262400 0] [4339200 0] [4396800 0] 
+[4512000 0] [4608000 0] 
+09-01 10:15:37.626  1981  2197 E vendor.qti.hardware.perf2-hal-service: PerfLockHelper: cpufreq_stats_dump() 156: 
+cpufreq_stats:0 [384000 0] [537600 0] [691200 0] [787200 4952] [883200 41] [998400 84] [1113600 64] [1228800 31] 
+[1324800 31] [1440000 19] [1555200 22] [1670400 23] [1785600 7] [1900800 26] [1996800 24] [2112000 337] [2227200 23] 
+[2361600 3] [2496000 1] [2611200 2] [2745600 313] [2899200 0] [3033600 0] [3187200 0] [3302400 0] [3398400 0] [3513600 
+0] [3628800 0] 
+09-01 10:15:37.689  7807  7815 D QLM-Service: check_headroom_zone: Timer EVT, Temp: 45755
+09-01 10:15:38.062 17059 17485 I lyra-conn-phys: PhysConnHandler::SendPayload:137 phys_conn_id=48E4BD74, 
+device_id=53AB8D62, medium_type=100, options={type=1(physical), timeout=10000, restrict=1/1}, data={hash=314257842, 
+len=15}
+09-01 10:15:38.104 17059 17485 I lyra-conn-phys: PhysConnHandler::SendPayload:188 finish, phys_conn_id=48E4BD74, 
+data={hash=314257842, len=15}, code=0, msg=success
+09-01 10:15:38.105 17059 17485 I lyra-conn-phys: PhysConnHandler::SendPayload:137 phys_conn_id=48E4BD74, 
+device_id=53AB8D62, medium_type=100, options={type=1(physical), timeout=10000, restrict=1/1}, data={hash=776704434, 
+len=20}
+09-01 10:15:38.105 17059 17577 I lyra-mpt: MiplayTransportSession::CreateKcpSession:198 session=63713 [QOS] reason=2, 
+srtt=96, min/avg/max=42/42/42, windows=1/0, block_tm=0, throughput=510496
+09-01 10:15:38.122 17059 17485 I lyra-conn-phys: PhysConnHandler::SendPayload:188 finish, phys_conn_id=48E4BD74, 
+data={hash=776704434, len=20}, code=0, msg=success
+09-01 10:15:39.698  5455  5455 D ControlCenterHeaderExpandController: onExpansionChanged: progress =  0.0
+09-01 10:15:39.698  5455  5455 D ControlCenterHeaderExpandController: onExpansionChanged: progress =  0.0
+09-01 10:15:43.127 17059 17577 I lyra-mpt: MiplayTransportSession::CreateKcpSession:198 session=63713 [QOS] reason=2, 
+srtt=86, min/avg/max=18/18/18, windows=0/0, block_tm=0, throughput=568288
+09-01 10:15:43.531  3494  3634 I ThermalObserver: Gallery hdr is disable by thermal.
+09-01 10:15:47.657 29875 29949 D JavaheapMonitor: Java heap used=6M max=512M, proc: android.process.acore
+09-01 10:15:47.657 29875 29949 V JavaheapMonitor: Check java heap usage finished! Next check delay: 300000
+09-01 10:15:47.823 17059 17485 I lyra-conn-phys: PhysConnHandler::SendPayload:137 phys_conn_id=48E4BD74, 
+device_id=53AB8D62, medium_type=100, options={type=1(physical), timeout=10000, restrict=1/1}, data={hash=1922950457, 
+len=15}
+09-01 10:15:47.968 17059 17485 I lyra-conn-phys: PhysConnHandler::SendPayload:188 finish, phys_conn_id=48E4BD74, 
+data={hash=1922950457, len=15}, code=0, msg=success
+09-01 10:15:47.968 17059 17577 I lyra-mpt: MiplayTransportSession::CreateKcpSession:198 session=63713 [QOS] reason=2, 
+srtt=93, min/avg/max=144/144/144, windows=0/0, block_tm=0, throughput=525632
+09-01 10:15:53.534  3494  3634 I ThermalObserver: Gallery hdr is disable by thermal.
+09-01 10:15:57.224  3494  4333 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+09-01 10:15:57.226  3494  4333 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+09-01 10:15:57.226  3494  4333 D InetDiagMessage: Destroyed live tcp sockets for uids={10193} in 4ms
+09-01 10:15:57.228  3494  4333 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+09-01 10:15:57.229  3494  4333 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+09-01 10:15:57.229  3494  4333 D InetDiagMessage: Destroyed live tcp sockets for uids={20193} in 4ms
+09-01 10:15:57.650  1902  5900 D vendor.qti.bluetooth@1.0-wake_lock: Release wakelock is released 
+09-01 10:15:57.669 17059 17485 I lyra-system: SystemEnvMonitorImpl::IsScreenOn:97 is_screen_on=1
+09-01 10:15:57.670  3494  3569 W ActivityManagerServiceImpl: Sending non-protected broadcast 
+com.modemenhance.ACTION_MODEMWIFI_RSSI_POLL from system 5364:com.android.phone/1001 pkg com.android.phone. Callers=
+09-01 10:15:57.671 17059 17485 I lyra-conn-phys: PhysConnHandler::DoSendProtocolFrame:208 phys_conn_id=48E4BD74, 
+frame_type=4(keep_alive_request), data.len=15
+09-01 10:15:57.671 17059 17485 I lyra-conn-phys: PhysConnHandler::SendPayload:137 phys_conn_id=48E4BD74, 
+device_id=53AB8D62, medium_type=100, options={type=1(physical), timeout=10000, restrict=1/1}, data={hash=1578852350, 
+len=15}
+09-01 10:15:57.671 17059 17577 I lyra-mpt: MiplayTransportSession::CreateKcpSession:198 session=63713 rtt=55 srtt=93 
+rto=313 cwnd=36 incr=50625 srh=16 nsend=1122 nresend=37 nfastresend=0 nsent=1121 maxxmit=5
+09-01 10:15:57.676  5364  5364 D AmlSlaveWifiManager: getWifiSlaveConnectionInfo
+09-01 10:15:57.831 17059 17485 I lyra-conn-phys: PhysConnHandler::SendPayload:188 finish, phys_conn_id=48E4BD74, 
+data={hash=1578852350, len=15}, code=0, msg=success
+09-01 10:15:57.833 17059 17577 I lyra-mpt: MiplayTransportSession::CreateKcpSession:198 session=63713 [QOS] reason=2, 
+srtt=101, min/avg/max=160/160/160, windows=0/0, block_tm=0, throughput=484352
+09-01 10:16:00.019  5455  5455 D NotificationHeaderExpandController: onExpansionChanged: progress =  0.0
+09-01 10:16:00.020  5455  5455 D NotificationHeaderExpandController: onExpansionChanged: progress =  0.0
+09-01 10:16:03.453  3494  4186 I MIUIInput: [MotionEvent] publisher action=0x0, deviceId=9, 65792276, channel '25c44e3 
+one.aml.gallery/one.aml.gallery.MainActivity'
+09-01 10:16:03.458 29544 29544 I MIUIInput: [MotionEvent] ViewRootImpl windowName 
+'one.aml.gallery/one.aml.gallery.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=65792276, 
+downTime=65792276, phoneEventTime=1788246963450 } moveCount:0
+09-01 10:16:03.487  3494  3613 D BarFollowAnimation: pairAppearanceRegionAndWin win=Window{25c44e3 u0 
+one.aml.gallery/one.aml.gallery.MainActivity} 8
+09-01 10:16:03.532  3494  3634 I ThermalObserver: Gallery hdr is disable by thermal.
+09-01 10:16:03.630  3494  4186 I MIUIInput: [MotionEvent] publisher action=0x1, deviceId=9, 65792455, channel '25c44e3 
+one.aml.gallery/one.aml.gallery.MainActivity'
+09-01 10:16:03.631 29544 29544 I MIUIInput: [MotionEvent] ViewRootImpl windowName 
+'one.aml.gallery/one.aml.gallery.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=65792455, 
+downTime=65792276, phoneEventTime=1788246963630 } moveCount:4
+09-01 10:16:03.668 29544 29544 I flutter : AIRGRAB arm viewer n=1
+09-01 10:16:03.670  5003  6721 D ScanManager: track LE scan event: callerPackage = [one.aml.gallery], scanMode = [0], 
+reportDelayMillis = [0], behavior = [2], scannerId = [8], duration = [36892]
+09-01 10:16:03.670  5003  6721 D ScanManager: handling stopping scan  [ScanClient scanModeApp 0 scanModeUsed 0 
+scannerId 8 [appScanStats one.aml.gallery]]
+09-01 10:16:03.671 29544 31509 E one.aml.gallery: FrameInsert open fail: No such file or directory
+09-01 10:16:03.677  5003 22132 D ScanManager: startScan()  [ScanClient scanModeApp 1 scanModeUsed 1 scannerId 8 
+[appScanStats one.aml.gallery]]
+09-01 10:16:03.678  5003  6721 D ScanManager: track LE scan event: callerPackage = [one.aml.gallery], scanMode = [1], 
+reportDelayMillis = [0], behavior = [1], scannerId = [8], duration = [0]
+09-01 10:16:03.678  3494  5594 W ActivityManager: FGS type change for one.aml.gallery/.OneDropListenService from 
+1073741840 to 1073741904
+09-01 10:16:03.679  5003  6721 D ScanManager: Start gattClientScanNative with old 1M scanMode 0 new 1M scanMode 1 ( in 
+scan unit: 1168 / 292,  old coded scanMode 0 new coded scanMode 0 ( in scan unit: 1920 / 128, scanPhyMask: 5phy is all 
+supported ? true )  [ScanClient scanModeApp 1 scanModeUsed 1 scannerId 8 [appScanStats one.aml.gallery]] /  
+[ScanClient scanModeApp 1 scanModeUsed 0 scannerId 1 [appScanStats com.google.android.gms]]
+09-01 10:16:03.681  3494  3569 I WifiService: acquireWifiLock uid=10489 lockMode=3 packageName=one.aml.gallery
+09-01 10:16:03.683  5003  6721 D ScanManager: track LE scan event: callerPackage = [one.aml.gallery], scanMode = [1], 
+reportDelayMillis = [0], behavior = [2], scannerId = [8], duration = [5]
+09-01 10:16:03.683  5003  6721 D ScanManager: handling stopping scan  [ScanClient scanModeApp 1 scanModeUsed 1 
+scannerId 8 [appScanStats one.aml.gallery]]
+09-01 10:16:03.683 29544 29544 I OneDropP2p: BLE discovery paused for AirGrab camera
+09-01 10:16:03.706  3494  3569 D BarFollowAnimation: onTaskInfoChanedForCaptionBar Task{53aef5c #10094 type=standard 
+I=one.aml.gallery/.MainActivity} shouldbeVisible:true isVisible:true isOnTop:true windowMode:1 preDisplayId:-1 
+displayId:0 mCaptionAssociatedTask:null mIsTouchedInCaption:false
+09-01 10:16:03.707  3494  5594 D BarFollowAnimation: pairAppearanceRegionAndWin win=Window{25c44e3 u0 
+one.aml.gallery/one.aml.gallery.MainActivity} 0
+09-01 10:16:03.708  3494  5594 D WindowManager: updateSystemBarAttributes displayId: 0 Window{25c44e3 u0 
+one.aml.gallery/one.aml.gallery.MainActivity} winAppearance=
+09-01 10:16:03.708  3494  3613 D WmSystemUiDebug: on system bar attributes changed displayId=0 appearance= 
+appearanceRegions=[AppearanceRegion{ bounds=[0,0][1200,2608]}] navbarColorManagedByIme=false behavior=1 
+requestedVisibleTypes=[statusBars navigationBars captionBar systemGestures mandatorySystemGestures tappableElement 
+displayCutout windowDecor systemOverlays] packageName=one.aml.gallery letterboxDetails=[]
+09-01 10:16:03.709  5455  5954 D MiuiDecorationController: relayout::taskId=10094, visible=true, bounds=Rect(0, 0 - 
+1200, 2608), focused=true, oldImmersive=false, newImmersive=false, windowMode=1, activityType=1, displayId=0, 
+baseActivity=ComponentInfo{one.aml.gallery/one.aml.gallery.MainActivity}, 
+topActivity=ComponentInfo{one.aml.gallery/one.aml.gallery.MainActivity}, callers=com.android.wm.shell.multitasking.miui
+multiwinswitch.miuiwindowdecor.decoration.MiuiDecorationController.relayout:4 
+com.android.wm.shell.multitasking.miuimultiwinswitch.miuiwindowdecor.MulWinSwitchDecorViewModel.onTaskInfoChanged:18 
+com.android.wm.shell.multitasking.common.taskmanager.MultiTaskingTaskListener.onTaskInfoChanged:47 
+com.android.wm.shell.ShellTaskOrganizer.onTaskInfoChanged:136 
+android.window.TaskOrganizer$1.lambda$onTaskInfoChanged$6:300 
+09-01 10:16:03.709  3494  5609 D ActivityTaskManager:  setSkipCaptureLayers tr: Task{53aef5c #10094 type=standard 
+I=one.aml.gallery/.MainActivity}
+09-01 10:16:03.712  2758  5991 I AttributionAndPermissionUtils: checkPermission (forDataDelivery 0 startDataDelivery 
+0): Permission hard denied for client attribution [uid 10489, pid 29544, packageName "<unknown>"]
+09-01 10:16:03.713  2758  5991 I AttributionAndPermissionUtils: checkPermission (forDataDelivery 0 startDataDelivery 
+0): Permission hard denied for client attribution [uid 10489, pid 29544, packageName "<unknown>"]
+09-01 10:16:03.713  2758  5991 I AttributionAndPermissionUtils: checkPermission (forDataDelivery 0 startDataDelivery 
+0): Permission hard denied for client attribution [uid 10489, pid 29544, packageName "<unknown>"]
+09-01 10:16:03.716 29544 31754 I SkJpegCodec: [mId: 0] skia-debug SkJpegCodec::ReadHeader: progressive_mode = 0, 
+streamType: SkFILEStream
+09-01 10:16:03.727 29544 31760 I SkJpegCodec: [mId: 1] skia-debug SkJpegCodec::ReadHeader: progressive_mode = 0, 
+streamType: SkFILEStream
+09-01 10:16:03.733  2569  5892 I GPP-Service: [GPPService](0xb4000075d760fb50) isSupportedGame: package 
+one.aml.gallery is not supported
+09-01 10:16:03.734  2569  9045 I GPP-Service: [GPPService](0xb4000075d760fb50) isSupportedGame: package 
+one.aml.gallery is not supported
+09-01 10:16:03.741  2569  9045 I GPP-Service: [GPPService](0xb4000075d760fb50) isSupportedGame: package 
+one.aml.gallery is not supported
+09-01 10:16:03.741  2569  5892 I GPP-Service: [GPPService](0xb4000075d760fb50) isSupportedGame: package 
+one.aml.gallery is not supported
+09-01 10:16:03.741  2569  5892 I GPP-Service: [GPPService](0xb4000075d760fb50) isSupportedGame: package 
+one.aml.gallery is not supported
+09-01 10:16:03.741  2569  9045 I GPP-Service: [GPPService](0xb4000075d760fb50) isSupportedGame: package 
+one.aml.gallery is not supported
+09-01 10:16:03.742 29544 29544 I AirGrab : bound front camera analysis=320x240 overlay=false preview=0x0
+09-01 10:16:03.742 29544 29544 I OneDropP2p: BLE discovery resumed after AirGrab camera
+09-01 10:16:03.746  5003  5031 D ScanManager: startScan()  [ScanClient scanModeApp 1 scanModeUsed 1 scannerId 8 
+[appScanStats one.aml.gallery]]
+09-01 10:16:03.747 29544 29544 I flutter : AIRGRAB camera start ok=true
+09-01 10:16:03.747 29544 29544 I flutter : AIRGRAB camera on ok=true catch=false sender=true hud=AirGrabHud.hidden 
+resumed=true
+09-01 10:16:03.748  5003  6721 D ScanManager: track LE scan event: callerPackage = [one.aml.gallery], scanMode = [1], 
+reportDelayMillis = [0], behavior = [1], scannerId = [8], duration = [0]
+09-01 10:16:03.748 29544 31753 I CameraManager: Open camera top activityName is one.aml.gallery.MainActivity
+09-01 10:16:03.748  2758 13536 D CameraImpl: splitClientPackageActivityName: app packageName is 
+one.aml.gallery,activityName is one.aml.gallery.MainActivity, fullName is one.aml.gallery&one.aml.gallery.MainActivity
+09-01 10:16:03.749  5003  6721 D ScanManager: Start gattClientScanNative with old 1M scanMode 0 new 1M scanMode 1 ( in 
+scan unit: 1168 / 292,  old coded scanMode 0 new coded scanMode 0 ( in scan unit: 1920 / 128, scanPhyMask: 5phy is all 
+supported ? true )  [ScanClient scanModeApp 1 scanModeUsed 1 scannerId 8 [appScanStats one.aml.gallery]] /  
+[ScanClient scanModeApp 1 scanModeUsed 0 scannerId 1 [appScanStats com.google.android.gms]]
+09-01 10:16:03.750  2758 13536 I MiCameraSceneIdentify: setClientActivityName: The activity is 
+one.aml.gallery.MainActivity 
+09-01 10:16:03.750  2758 13536 I CameraService: CameraService::connect call (PID 29544 "one.aml.gallery", camera ID 1) 
+and Camera API version 2
+09-01 10:16:03.750  2758 13536 I Camera2ClientBase: Camera 1: Opened. Client: one.aml.gallery (PID 29544, UID 10489)
+09-01 10:16:03.750  2758 13536 I MiCameraCustomize: parseFunctionMask: activity: 
+one.aml.gallery.MainActivity∩╝îpackage: one.aml.gallery, cameraid: 1
+09-01 10:16:03.750  2758 13536 I MiCameraCustomize: trdCloudControl: activity: one.aml.gallery.MainActivity,package: 
+one.aml.gallery
+09-01 10:16:03.751  2758 13536 D CameraService: notifyCameraOpening: Start camera ops, package name = one.aml.gallery, 
+client UID = 10489
+09-01 10:16:03.755 29544 31763 D nativeloader: Load /data/app/~~lPwO6_FMoTgCxpEHs69IFg==/one.aml.gallery-RUH6wH8dd6LWym
+RnLAZY7w==/base.apk!/lib/arm64-v8a/libmediapipe_tasks_vision_jni.so using class loader ns clns-10 
+(caller=/data/app/~~lPwO6_FMoTgCxpEHs69IFg==/one.aml.gallery-RUH6wH8dd6LWymRnLAZY7w==/base.apk): ok
+09-01 10:16:03.809 29544 31763 I AdrenoGLES-0: Process Name                     : one.aml.gallery
+09-01 10:16:03.811  1989  1989 I qspmHal : gpuProfName:one.aml.gallery-gpu - gpu 
+prof_info.path:/data/vendor/gaming/one.aml.gallery-gpu
+09-01 10:16:03.852 29544 31763 I AirGrab : hand landmarker ready
+09-01 10:16:03.852  3494  4574 E HyperSentinel: ->pid:29544,processName:"one.aml.gallery",Rss Memory Size Change 
+321524kb -> 438668kb
+09-01 10:16:03.868  3494  3675 D MiuiEmbeddingWindow: notifyCameraStateChanged packageName:one.aml.gallery 
+cameraState:1
+09-01 10:16:03.869  3494  3675 D MiuiEmbeddingWindow: close:3rdApp camera pipeline :one.aml.gallery, force=true
+09-01 10:16:03.873  2758 13536 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:657 xmDevRfFindOneRule() Input rule xmDevApp: 
+one.aml.gallery, xmDevActivity: one.aml.gallery.MainActivity, xmDevOperationMode: ffffffff, xmDevFrameworkId: -1, 
+xmDevRoleId: 1, inputXmDevActionType: 2
+09-01 10:16:03.873  2758 13536 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:1168 xmDevCheckAppMatch() xmDevInputRule app: 
+com.android.camera, target app: one.aml.gallery
+09-01 10:16:03.873  2758 13536 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:697 xmDevRuleMatches() xmDevRuleId: 1 
+xmDevApp: one.aml.gallery mismatch
+09-01 10:16:03.873  2758 13536 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:1168 xmDevCheckAppMatch() xmDevInputRule app: 
+com.android.camera, target app: one.aml.gallery
+09-01 10:16:03.873  2758 13536 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:697 xmDevRuleMatches() xmDevRuleId: 2 
+xmDevApp: one.aml.gallery mismatch
+09-01 10:16:03.873  2758 13536 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:1168 xmDevCheckAppMatch() xmDevInputRule app: 
+com.android.camera, target app: one.aml.gallery
+09-01 10:16:03.873  2758 13536 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:697 xmDevRuleMatches() xmDevRuleId: 3 
+xmDevApp: one.aml.gallery mismatch
+09-01 10:16:03.873  2758 13536 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:1168 xmDevCheckAppMatch() xmDevInputRule app: 
+com.android.camera, target app: one.aml.gallery
+09-01 10:16:03.873  2758 13536 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:697 xmDevRuleMatches() xmDevRuleId: 4 
+xmDevApp: one.aml.gallery mismatch
+09-01 10:16:03.873  2758 13536 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:701 xmDevRuleMatches() xmDevRuleId: 5 
+xmDevActivity: one.aml.gallery.MainActivity mismatch
+09-01 10:16:03.873  2758 13536 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:701 xmDevRuleMatches() xmDevRuleId: 6 
+xmDevActivity: one.aml.gallery.MainActivity mismatch
+09-01 10:16:03.877  5165 13158 D StNfcExtensionService: srvStNfcOemExtensionVendorNtfCallback:  g=f, o=2, 
+payload=312000150508E9987040
+09-01 10:16:03.879  2758 13536 D CameraImpl: updateSessionParams 481 sucessfully update one.aml.gallery
+09-01 10:16:03.880  2758 13536 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:657 xmDevRfFindOneRule() Input rule xmDevApp: 
+one.aml.gallery, xmDevActivity: one.aml.gallery.MainActivity, xmDevOperationMode: 0, xmDevFrameworkId: -1, 
+xmDevRoleId: 1, inputXmDevActionType: 3
+09-01 10:16:03.880  2758 13536 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:1168 xmDevCheckAppMatch() xmDevInputRule app: 
+com.android.camera, target app: one.aml.gallery
+09-01 10:16:03.880  2758 13536 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:697 xmDevRuleMatches() xmDevRuleId: 1 
+xmDevApp: one.aml.gallery mismatch
+09-01 10:16:03.880  2758 13536 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:1168 xmDevCheckAppMatch() xmDevInputRule app: 
+com.android.camera, target app: one.aml.gallery
+09-01 10:16:03.880  2758 13536 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:697 xmDevRuleMatches() xmDevRuleId: 2 
+xmDevApp: one.aml.gallery mismatch
+09-01 10:16:03.880  2758 13536 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:1168 xmDevCheckAppMatch() xmDevInputRule app: 
+com.android.camera, target app: one.aml.gallery
+09-01 10:16:03.880  2758 13536 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:697 xmDevRuleMatches() xmDevRuleId: 3 
+xmDevApp: one.aml.gallery mismatch
+09-01 10:16:03.880  2758 13536 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:1168 xmDevCheckAppMatch() xmDevInputRule app: 
+com.android.camera, target app: one.aml.gallery
+09-01 10:16:03.880  2758 13536 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:697 xmDevRuleMatches() xmDevRuleId: 4 
+xmDevApp: one.aml.gallery mismatch
+09-01 10:16:03.880  2758 13536 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:701 xmDevRuleMatches() xmDevRuleId: 5 
+xmDevActivity: one.aml.gallery.MainActivity mismatch
+09-01 10:16:03.880  2758 13536 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:701 xmDevRuleMatches() xmDevRuleId: 6 
+xmDevActivity: one.aml.gallery.MainActivity mismatch
+09-01 10:16:03.886  5455  5455 D FocusPlugin: 0|one.aml.gallery|4071|null|10489 is not focus notification, isMedia: 
+false
+09-01 10:16:03.886  5455  5455 D AlarmScheduler-fold: addAlarm, key=0|one.aml.gallery|4071|null|10489, 
+triggerTime=93218275
+09-01 10:16:03.887  5455  5455 D AlarmScheduler-TIMEOUT: addAlarm, key=0|one.aml.gallery|4071|null|10489, 
+triggerTime=330818276
+09-01 10:16:03.890  5455  5455 D EmptyNotif: setContractedChild: 0|one.aml.gallery|4071|null|10489  null
+09-01 10:16:03.891  5455  6035 D AlarmScheduler-fold: scheduleNextAlarm, key=0|one.aml.gallery|4071|null|10489, 
+triggerTime=93218275, intent=118415300
+09-01 10:16:03.891  5455  6035 D AlarmScheduler-fold: setExactAlarm, key=0|one.aml.gallery|4071|null|10489, 
+triggerTime=93218275, intent=118415300
+09-01 10:16:03.896  5455  5455 D NotificationHeaderExpandController: onExpansionChanged: progress =  0.0
+09-01 10:16:03.896  5455  5455 D FocusPlugin: 0|one.aml.gallery|4071|null|10489 is not focus notification, isMedia: 
+false
+09-01 10:16:03.896  5455  5455 D AlarmScheduler-fold: addAlarm, key=0|one.aml.gallery|4071|null|10489, 
+triggerTime=93218285
+09-01 10:16:03.896  5455  6035 D AlarmScheduler-fold: cancelCurrentAlarm, key=0|one.aml.gallery|4071|null|10489, 
+intent=118415300
+09-01 10:16:03.896  5455  5455 D AlarmScheduler-TIMEOUT: addAlarm, key=0|one.aml.gallery|4071|null|10489, 
+triggerTime=330818285
+09-01 10:16:03.897  5455  6035 D AlarmScheduler-fold: scheduleNextAlarm, key=0|one.aml.gallery|4071|null|10489, 
+triggerTime=93218285, intent=118415300
+09-01 10:16:03.897  5455  6035 D AlarmScheduler-fold: setExactAlarm, key=0|one.aml.gallery|4071|null|10489, 
+triggerTime=93218285, intent=118415300
+09-01 10:16:03.905  5455  5455 D EmptyNotif: setContractedChild: 0|one.aml.gallery|4071|null|10489  null
+09-01 10:16:03.912  5455  5455 D NotificationHeaderExpandController: onExpansionChanged: progress =  0.0
+09-01 10:16:03.922  3113  4417 I libsensor-boledalgo: dbv:4292,lux:446.9,cct:5458.8,hsv:-1.0,CWB 
+R:8262.2,G:8444.6,B:8702.0Event C:12295.1,R:10206.6,G:5771.6,B:22225.4Cali C:2290.0,R:1897.6,G:961.4,B:1906.3, DC:1
+09-01 10:16:03.924  5455  5455 D AlertCoordinator: onViewBound, buzzBeep for 0|one.aml.gallery|4071|null|10489
+09-01 10:16:03.926  2758 31800 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:657 xmDevRfFindOneRule() Input rule xmDevApp: 
+one.aml.gallery, xmDevActivity: one.aml.gallery.MainActivity, xmDevOperationMode: ffffffff, xmDevFrameworkId: -1, 
+xmDevRoleId: 1, inputXmDevActionType: 1
+09-01 10:16:03.926  2758 31800 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:1168 xmDevCheckAppMatch() xmDevInputRule app: 
+com.android.camera, target app: one.aml.gallery
+09-01 10:16:03.926  2758 31800 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:697 xmDevRuleMatches() xmDevRuleId: 1 
+xmDevApp: one.aml.gallery mismatch
+09-01 10:16:03.926  2758 31800 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:1168 xmDevCheckAppMatch() xmDevInputRule app: 
+com.android.camera, target app: one.aml.gallery
+09-01 10:16:03.926  2758 31800 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:697 xmDevRuleMatches() xmDevRuleId: 2 
+xmDevApp: one.aml.gallery mismatch
+09-01 10:16:03.926  2758 31800 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:1168 xmDevCheckAppMatch() xmDevInputRule app: 
+com.android.camera, target app: one.aml.gallery
+09-01 10:16:03.926  2758 31800 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:697 xmDevRuleMatches() xmDevRuleId: 3 
+xmDevApp: one.aml.gallery mismatch
+09-01 10:16:03.926  2758 31800 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:1168 xmDevCheckAppMatch() xmDevInputRule app: 
+com.android.camera, target app: one.aml.gallery
+09-01 10:16:03.926  2758 31800 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:697 xmDevRuleMatches() xmDevRuleId: 4 
+xmDevApp: one.aml.gallery mismatch
+09-01 10:16:03.926  2758 31800 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:701 xmDevRuleMatches() xmDevRuleId: 5 
+xmDevActivity: one.aml.gallery.MainActivity mismatch
+09-01 10:16:03.926  2758 31800 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:701 xmDevRuleMatches() xmDevRuleId: 6 
+xmDevActivity: one.aml.gallery.MainActivity mismatch
+09-01 10:16:03.928  3494  3616 D BarFollowAnimation: pairAppearanceRegionAndWin win=Window{25c44e3 u0 
+one.aml.gallery/one.aml.gallery.MainActivity} 0
+09-01 10:16:03.929  3494  3616 D BarFollowAnimation: pairAppearanceRegionAndWin win=Window{25c44e3 u0 
+one.aml.gallery/one.aml.gallery.MainActivity} 0
+09-01 10:16:03.931 12589 14979 W MIUISafety-Monitor: sync 
+one.aml.gallery,userId:0,op:26,active:true,isNote:false,isTerminal:false,notify:true
+09-01 10:16:03.937  5455  5455 D ControlCenterHeaderExpandController: onExpansionChanged: progress =  0.0
+09-01 10:16:03.939  3494  3613 D BarFollowAnimation: pairAppearanceRegionAndWin win=Window{25c44e3 u0 
+one.aml.gallery/one.aml.gallery.MainActivity} 0
+09-01 10:16:03.982 12589 14979 W MIUISafety-Flares: setStatus event:1,content:Gallery,type:1-0-0-0
+09-01 10:16:03.982  5455  9673 D CommandQueueExt: setStatus: setStatus: what = 1, action = action_update_prompt, ext = 
+Bundle[mParcelledData.dataSize=7888][key_status_bar_home_state = android.widget.RemoteViews@ba08665[key_prompt_type = 
+[I@36a2f3a[key_prompt_controlCenterDotColor = -13184665[key_prompt_contentDescription = 
+Gallery[key_status_bar_mini_state = android.widget.RemoteViews@f75f7eb[key_prompt_pending = PendingIntent{1865948: 
+android.os.BinderProxy@b1823e1}[key_status_bar_priority = 1[key_fullscreen_dot_visibility = 0[key_dot_color = -13184665
+09-01 10:16:03.996  5455  5455 D ControlCenterHeaderExpandController: onExpansionChanged: progress =  0.0
+09-01 10:16:03.997  5455  5455 D ControlCenterHeaderExpandController: onExpansionChanged: progress =  0.0
+09-01 10:16:03.997  5455  5455 D ControlCenterHeaderExpandController: onExpansionChanged: progress =  0.0
+09-01 10:16:04.327  3494  4333 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+09-01 10:16:04.328  3494  4333 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+09-01 10:16:04.328  3494  4333 D InetDiagMessage: Destroyed live tcp sockets for uids={10343} in 1ms
+09-01 10:16:04.328  3494  4333 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+09-01 10:16:04.329  3494  4333 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+09-01 10:16:04.329  3494  4333 D InetDiagMessage: Destroyed live tcp sockets for uids={20343} in 1ms
+09-01 10:16:04.379 29544 31763 D nativeloader: Load /data/app/~~lPwO6_FMoTgCxpEHs69IFg==/one.aml.gallery-RUH6wH8dd6LWym
+RnLAZY7w==/base.apk!/lib/arm64-v8a/libimage_processing_util_jni.so using class loader ns clns-10 
+(caller=/data/app/~~lPwO6_FMoTgCxpEHs69IFg==/one.aml.gallery-RUH6wH8dd6LWymRnLAZY7w==/base.apk): ok
+09-01 10:16:04.380  5455  5455 D ControlCenterHeaderExpandController: onExpansionChanged: progress =  0.0
+09-01 10:16:04.380  5455  5455 D ControlCenterHeaderExpandController: onExpansionChanged: progress =  0.0
+09-01 10:16:04.403 29544 29544 I flutter : AIRGRAB frame shape=none in=false look=false att=0.00 
+hud=AirGrabHud.listening phase=idle
+09-01 10:16:04.986 29544 29544 I flutter : AIRGRAB frame shape=palm in=true look=false att=0.00 
+hud=AirGrabHud.listening phase=idle
+09-01 10:16:04.998  5455  5455 D ControlCenterHeaderExpandController: onExpansionChanged: progress =  0.0
+09-01 10:16:04.998  5455  5455 D ControlCenterHeaderExpandController: onExpansionChanged: progress =  0.0
+09-01 10:16:05.285 29544 29544 I flutter : AIRGRAB frame shape=palm in=true look=false att=0.00 
+hud=AirGrabHud.listening phase=idle
+09-01 10:16:05.364  5455  5455 D ControlCenterHeaderExpandController: onExpansionChanged: progress =  0.0
+09-01 10:16:05.364  5455  5455 D ControlCenterHeaderExpandController: onExpansionChanged: progress =  0.0
+09-01 10:16:05.555 29544 31763 D AirGrab : frame 320x240 hands=1 gaze=false look=null in=true
+09-01 10:16:05.555 29544 29544 I flutter : AIRGRAB frame shape=palm in=true look=false att=0.00 hud=AirGrabHud.palm 
+phase=palm
+09-01 10:16:05.835 29544 29544 I flutter : AIRGRAB frame shape=palm in=true look=false att=0.00 hud=AirGrabHud.palm 
+phase=palm
+09-01 10:16:06.119 29544 29544 I flutter : AIRGRAB frame shape=fist in=true look=false att=0.00 hud=AirGrabHud.palm 
+phase=palm
+09-01 10:16:06.211 29544 29544 W 1.raster: type=1400 audit(0.0:143726): avc:  denied  { getattr } for  
+path="/sys/module/metis/parameters/minor_window_app" dev="sysfs" ino=93349 
+scontext=u:r:untrusted_app:s0:c233,c257,c512,c768 tcontext=u:object_r:sysfs_migt:s0 tclass=file permissive=0 
+app=one.aml.gallery
+09-01 10:16:06.411 29544 29544 I flutter : AIRGRAB frame shape=fist in=true look=false att=0.00 hud=AirGrabHud.palm 
+phase=palm
+09-01 10:16:06.627  3113  4417 I libsensor-boledalgo: dbv:4292,lux:549.4,cct:5845.5,hsv:-1.0,CWB 
+R:1327.9,G:1117.6,B:744.3Event C:11690.8,R:9685.4,G:5474.6,B:21369.6Cali C:60.0,R:44.9,G:16.2,B:66.4, DC:1
+09-01 10:16:06.654 29544 29544 I flutter : AIRGRAB frame shape=fist in=true look=false att=0.00 hud=AirGrabHud.palm 
+phase=palm
+09-01 10:16:06.923 29544 31763 D AirGrab : frame 320x240 hands=1 gaze=false look=null in=true
+09-01 10:16:06.923 29544 29544 I flutter : AIRGRAB frame shape=fist in=true look=false att=0.00 hud=AirGrabHud.palm 
+phase=palm
+09-01 10:16:07.182 29544 29544 I flutter : AIRGRAB frame shape=fist in=true look=false att=0.00 hud=AirGrabHud.holding 
+phase=holding
+09-01 10:16:07.485 29544 29544 I flutter : AIRGRAB frame shape=fist in=true look=false att=0.00 hud=AirGrabHud.holding 
+phase=holding
+09-01 10:16:07.533 17059 17485 I lyra-conn-phys: PhysConnHandler::SendPayload:137 phys_conn_id=48E4BD74, 
+device_id=53AB8D62, medium_type=100, options={type=1(physical), timeout=10000, restrict=1/1}, data={hash=1142693928, 
+len=15}
+09-01 10:16:07.594 17059 17485 I lyra-conn-phys: PhysConnHandler::SendPayload:188 finish, phys_conn_id=48E4BD74, 
+data={hash=1142693928, len=15}, code=0, msg=success
+09-01 10:16:07.595 17059 17485 I lyra-conn-phys: PhysConnHandler::SendPayload:137 phys_conn_id=48E4BD74, 
+device_id=53AB8D62, medium_type=100, options={type=1(physical), timeout=10000, restrict=1/1}, data={hash=1743871753, 
+len=20}
+09-01 10:16:07.595 17059 17577 I lyra-mpt: MiplayTransportSession::CreateKcpSession:198 session=63713 [QOS] reason=2, 
+srtt=96, min/avg/max=62/62/62, windows=1/0, block_tm=0, throughput=510496
+09-01 10:16:07.603 17059 17485 I lyra-conn-phys: PhysConnHandler::SendPayload:188 finish, phys_conn_id=48E4BD74, 
+data={hash=1743871753, len=20}, code=0, msg=success
+09-01 10:16:07.604 17059 17485 I lyra-conn-phys: PhysConnClientHandler::OnConnTransDataReceived:403 
+phys_conn_id=48E4BD74, conn_trans_id=180, device_id=53AB8D62, medium_type=100, peer_phys_conn_id=83F6E0C1, 
+data.type=1(physical), data={hash=756179491, len=20}
+09-01 10:16:07.604 17059 17485 I lyra-conn-phys: InitialConnectedState::OnReceiveData:80 phys_conn_id=48E4BD74, 
+frame_type=5(keep_alive_response), data.len=20
+09-01 10:16:07.610  1972  4669 E CamX    : [ERROR][STATS_AF] camxcafioutil.cpp:5164 GetMiSegImageInfo() Meta Data is 
+NULL
+09-01 10:16:07.610  1972  4669 E CamX    : [ERROR][STATS_AF] camxcafioutil.cpp:5214 GetMiSegImageInfo() Failed to get 
+com.xiaomi.miSceneSeg
+09-01 10:16:07.614  1972  4668 W ChiNode : [ WARN][HWCFG            ] camxchinodehwcfgmctfedummy.cpp:798 
+OverrideMCTFEFDCropData() RealtimeDefault0_MCTFE0 req 110 get CropWindow metadata fail NULL pointer
+09-01 10:16:07.616  1978  2444 I vendor.qti.hardware.display.composer-service: Sensor: notify citsensorservice to 
+trigger cwb, misForced = 0, misPrimary 1
+09-01 10:16:07.616  5003  6680 V ScanController: onScanResult() - eventType=0x1b, addressType=1, 
+address=XX:XX:XX:XX:9E:23, primaryPhy=1, secondaryPhy=0, advertisingSid=0xff, txPower=127, rssi=-36, 
+periodicAdvInt=0x0, originalAddress=60:15:68:27:9E:23
+09-01 10:16:07.617  5003  6680 V ScanController: Skipping client: permission=true matches=false
+09-01 10:16:07.617  3113  4411 D libsensor-parseRGB: threadTriggerDump Directly dump if cwb done before notify
+09-01 10:16:07.617  3113  4411 D libsensor-parseRGB: 236 Dump start setCWBOutputBuffer disp_id 1 
+09-01 10:16:07.617  5003  6680 V ScanController: Skipping client: permission=true matches=false
+09-01 10:16:07.617  5003  6680 V ScanController: Skipping client: permission=true matches=false
+09-01 10:16:07.617  5003  6680 V ScanController: Skipping client: permission=true matches=false
+09-01 10:16:07.617  1978  3206 I SDM     : CWB config passed by cwb_client: Tap_Point/Control_Flag: 0x1 CWB_ROI : 
+(542.000000 94.000000 783.000000 335.000000) CWB_downscale_rect: (0.000000 0.000000 0.000000 0.000000) for display-0
+09-01 10:16:07.617  1978  3206 W SDM     : DisplayBase::ValidateCwbRoiWithOutputBuffer: Insufficient buffer(256x240) 
+provided for cwb roi(542.000000, 94.000000, 783.000000, 335.000000). Thus, falling to buffer fit ROI.
+09-01 10:16:07.617  5003  6680 V ScanController: Skipping client: permission=true matches=false
+09-01 10:16:07.617  5003  6680 V ScanController: Skipping client: permission=true matches=false
+09-01 10:16:07.617  5003  6680 V ScanController: Skipping client: permission=true matches=false
+09-01 10:16:07.618  6718  7453 D DeviceNickName_Plugin: data type: SUPPORT_REDMI_KERBOARD_FAST, []
+09-01 10:16:07.618  6718  7453 E MiuiFastConnectService_Plugin: check adv data not fast connect
+09-01 10:16:07.619  1972  4669 E CamX    : [ERROR][HAL    ] camxsession.cpp:12929 ProcessMetabufferPendingQueue() 
+Pending Queue session RealtimeDefault0 sequence old 106 new 106, FlushStatus 0, forceReleaseAll 0
+09-01 10:16:07.625  1972  4668 E CamX    : [ERROR][HAL    ] camxsession.cpp:12929 ProcessMetabufferPendingQueue() 
+Pending Queue session OfflineReprocessForThirdPartyApp0 sequence old 104 new 104, FlushStatus 0, forceReleaseAll 0
+09-01 10:16:07.643  1972  4666 E CamX    : [ERROR][STATS_AF] camxcafioutil.cpp:5164 GetMiSegImageInfo() Meta Data is 
+NULL
+09-01 10:16:07.643  1972  4666 E CamX    : [ERROR][STATS_AF] camxcafioutil.cpp:5214 GetMiSegImageInfo() Failed to get 
+com.xiaomi.miSceneSeg
+09-01 10:16:07.649  1978  2442 I SDM     : HWDeviceDRM::SetupConcurrentWriteback: Tear down the Concurrent Writeback 
+topology
+09-01 10:16:07.651  1978  4468 I SDM     : NotifyCWBStatus: Notify the client about buffer (0x62811bc0) status 0 for 
+display-0.
+09-01 10:16:07.651  1978  4468 I SDM     : SDMConcurrentWriteBack::ProcessCWBStatus: CWB queue is empty. Display: 0
+09-01 10:16:07.651  3113  3196 D libsensor-parseRGB: onCwbSuccess, mRequestDisplayId 0
+09-01 10:16:07.654  1972  4666 W ChiNode : [ WARN][HWCFG            ] camxchinodehwcfgmctfedummy.cpp:798 
+OverrideMCTFEFDCropData() RealtimeDefault0_MCTFE0 req 111 get CropWindow metadata fail NULL pointer
+09-01 10:16:07.654  1902  6649 I vendor.qti.bluetooth@1.0-ibs_handler: ProcessIbsCmd: Received IBS_SLEEP_IND: 0xFE
+09-01 10:16:07.654  1902  6649 D vendor.qti.bluetooth@1.0-ibs_handler: SerialClockVote: vote for UART CLK OFF
+09-01 10:16:07.655  1972  4668 E CamX    : [ERROR][HAL    ] camxsession.cpp:12929 ProcessMetabufferPendingQueue() 
+Pending Queue session RealtimeDefault0 sequence old 107 new 107, FlushStatus 0, forceReleaseAll 0
+09-01 10:16:07.661  1972  4672 E CamX    : [ERROR][HAL    ] camxsession.cpp:12929 ProcessMetabufferPendingQueue() 
+Pending Queue session OfflineReprocessForThirdPartyApp0 sequence old 105 new 105, FlushStatus 0, forceReleaseAll 0
+09-01 10:16:07.676  1972  4668 E CamX    : [ERROR][STATS_AF] camxcafioutil.cpp:5164 GetMiSegImageInfo() Meta Data is 
+NULL
+09-01 10:16:07.676  1972  4668 E CamX    : [ERROR][STATS_AF] camxcafioutil.cpp:5214 GetMiSegImageInfo() Failed to get 
+com.xiaomi.miSceneSeg
+09-01 10:16:07.676  1972  4671 E CamX    : [ERROR][HAL    ] camxsession.cpp:12929 ProcessMetabufferPendingQueue() 
+Pending Queue session OfflineReprocessForThirdPartyApp0 sequence old 106 new 106, FlushStatus 0, forceReleaseAll 0
+09-01 10:16:07.680  1972  4672 W ChiNode : [ WARN][HWCFG            ] camxchinodehwcfgmctfedummy.cpp:798 
+OverrideMCTFEFDCropData() RealtimeDefault0_MCTFE0 req 112 get CropWindow metadata fail NULL pointer
+09-01 10:16:07.685  1972  4667 E CamX    : [ERROR][HAL    ] camxsession.cpp:12929 ProcessMetabufferPendingQueue() 
+Pending Queue session RealtimeDefault0 sequence old 108 new 108, FlushStatus 0, forceReleaseAll 0
+09-01 10:16:07.731 29544 29544 I flutter : AIRGRAB frame shape=fist in=true look=false att=0.00 hud=AirGrabHud.holding 
+phase=holding
+09-01 10:16:07.933  3113  4417 I libsensor-boledalgo: dbv:4292,lux:536.0,cct:6017.6,hsv:-1.0,CWB 
+R:14022.6,G:19309.2,B:19197.6Event C:16862.6,R:13018.9,G:7736.6,B:25351.3Cali C:5279.2,R:3816.0,G:2174.8,B:3653.7, DC:1
+09-01 10:16:07.995 29544 29544 I flutter : AIRGRAB frame shape=none in=false look=false att=0.00 
+hud=AirGrabHud.holding phase=holding
+09-01 10:16:08.278 29544 31763 D AirGrab : frame 320x240 hands=0 gaze=false look=null in=false
+09-01 10:16:08.278 29544 29544 I flutter : AIRGRAB frame shape=none in=false look=false att=0.00 
+hud=AirGrabHud.holding phase=holding
+09-01 10:16:08.562 29544 29544 I flutter : AIRGRAB frame shape=none in=false look=false att=0.00 
+hud=AirGrabHud.holding phase=holding
+09-01 10:16:08.840 29544 29544 I flutter : AIRGRAB frame shape=none in=false look=false att=0.00 
+hud=AirGrabHud.holding phase=holding
+09-01 10:16:08.840 29544 29544 I flutter : AIRGRAB camera stop
+09-01 10:16:08.842  3494  5887 W ActivityManager: FGS type change for one.aml.gallery/.OneDropListenService from 
+1073741904 to 1073741840
+09-01 10:16:08.844 29544 29544 I AirGrab : stop unbound
+09-01 10:16:08.850  5003  6721 D ScanManager: track LE scan event: callerPackage = [one.aml.gallery], scanMode = [1], 
+reportDelayMillis = [0], behavior = [2], scannerId = [8], duration = [5102]
+09-01 10:16:08.850  5003  6721 D ScanManager: handling stopping scan  [ScanClient scanModeApp 1 scanModeUsed 1 
+scannerId 8 [appScanStats one.aml.gallery]]
+09-01 10:16:08.852  5003  7317 D ScanManager: startScan()  [ScanClient scanModeApp 0 scanModeUsed 0 scannerId 8 
+[appScanStats one.aml.gallery]]
+09-01 10:16:08.852  5003  6721 D ScanManager: track LE scan event: callerPackage = [one.aml.gallery], scanMode = [0], 
+reportDelayMillis = [0], behavior = [1], scannerId = [8], duration = [0]
+09-01 10:16:08.857  3494  3616 D BarFollowAnimation: pairAppearanceRegionAndWin win=Window{25c44e3 u0 
+one.aml.gallery/one.aml.gallery.MainActivity} 0
+09-01 10:16:08.857  2758 13536 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:657 xmDevRfFindOneRule() Input rule xmDevApp: 
+one.aml.gallery, xmDevActivity: one.aml.gallery.MainActivity, xmDevOperationMode: ffffffff, xmDevFrameworkId: -1, 
+xmDevRoleId: 1, inputXmDevActionType: 4
+09-01 10:16:08.857  2758 13536 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:1168 xmDevCheckAppMatch() xmDevInputRule app: 
+com.android.camera, target app: one.aml.gallery
+09-01 10:16:08.857  2758 13536 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:697 xmDevRuleMatches() xmDevRuleId: 1 
+xmDevApp: one.aml.gallery mismatch
+09-01 10:16:08.857  2758 13536 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:1168 xmDevCheckAppMatch() xmDevInputRule app: 
+com.android.camera, target app: one.aml.gallery
+09-01 10:16:08.857  2758 13536 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:697 xmDevRuleMatches() xmDevRuleId: 2 
+xmDevApp: one.aml.gallery mismatch
+09-01 10:16:08.857  2758 13536 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:1168 xmDevCheckAppMatch() xmDevInputRule app: 
+com.android.camera, target app: one.aml.gallery
+09-01 10:16:08.857  2758 13536 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:697 xmDevRuleMatches() xmDevRuleId: 3 
+xmDevApp: one.aml.gallery mismatch
+09-01 10:16:08.857  2758 13536 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:1168 xmDevCheckAppMatch() xmDevInputRule app: 
+com.android.camera, target app: one.aml.gallery
+09-01 10:16:08.857  2758 13536 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:697 xmDevRuleMatches() xmDevRuleId: 4 
+xmDevApp: one.aml.gallery mismatch
+09-01 10:16:08.857  2758 13536 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:701 xmDevRuleMatches() xmDevRuleId: 5 
+xmDevActivity: one.aml.gallery.MainActivity mismatch
+09-01 10:16:08.857  2758 13536 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:701 xmDevRuleMatches() xmDevRuleId: 6 
+xmDevActivity: one.aml.gallery.MainActivity mismatch
+09-01 10:16:08.857 12589 14979 W MIUISafety-Monitor: sync 
+one.aml.gallery,userId:0,op:26,active:false,isNote:false,isTerminal:false,notify:true
+09-01 10:16:08.858  3494  3616 D BarFollowAnimation: pairAppearanceRegionAndWin win=Window{25c44e3 u0 
+one.aml.gallery/one.aml.gallery.MainActivity} 0
+09-01 10:16:08.868  3494  3675 D MiuiEmbeddingWindow: notifyCameraStateChanged packageName:one.aml.gallery 
+cameraState:2
+09-01 10:16:08.868  3494  3675 D MiuiEmbeddingWindow: close:3rdApp camera pipeline :one.aml.gallery, force=true
+09-01 10:16:08.869  5455  5455 D ControlCenterHeaderExpandController: onExpansionChanged: progress =  0.0
+09-01 10:16:08.870  5455  5455 D ControlCenterHeaderExpandController: onExpansionChanged: progress =  0.0
+09-01 10:16:08.870  5455  5455 D ControlCenterHeaderExpandController: onExpansionChanged: progress =  0.0
+09-01 10:16:08.882  5165 13158 D StNfcExtensionService: srvStNfcOemExtensionVendorNtfCallback:  g=f, o=2, 
+payload=3120001204E9ABBD41
+09-01 10:16:08.892  5165 13158 D StNfcExtensionService: srvStNfcOemExtensionVendorNtfCallback:  g=f, o=2, 
+payload=3120000A0801000152E9ABC2AA
+09-01 10:16:08.903  5165 13158 D StNfcExtensionService: srvStNfcOemExtensionVendorNtfCallback:  g=f, o=2, 
+payload=3120000A0A070003050008E9ABC873
+09-01 10:16:08.912  5455  5455 D ControlCenterHeaderExpandController: onExpansionChanged: progress =  0.0
+09-01 10:16:08.913  5455  5455 D ControlCenterHeaderExpandController: onExpansionChanged: progress =  0.0
+09-01 10:16:08.913  5455  5455 D ControlCenterHeaderExpandController: onExpansionChanged: progress =  0.0
+09-01 10:16:08.929  5165 13158 D StNfcExtensionService: srvStNfcOemExtensionVendorNtfCallback:  g=f, o=2, 
+payload=3120000A0C18000500FFFF0003E9ABEA6D
+09-01 10:16:08.942  5165 13158 D StNfcExtensionService: srvStNfcOemExtensionVendorNtfCallback:  g=f, o=2, 
+payload=3120000A0A0A0003260100E9ABF7B1
+09-01 10:16:08.947  5455  5455 D ControlCenterHeaderExpandController: onExpansionChanged: progress =  0.0
+09-01 10:16:08.952  5165 13158 D StNfcExtensionService: srvStNfcOemExtensionVendorNtfCallback:  g=f, o=2, 
+payload=3120001304E9ABFA43
+09-01 10:16:09.058  5455  5455 D FocusPlugin: 0|one.aml.gallery|4071|null|10489 is not focus notification, isMedia: 
+false
+09-01 10:16:09.058  5455  5455 D AlarmScheduler-fold: addAlarm, key=0|one.aml.gallery|4071|null|10489, 
+triggerTime=93223447
+09-01 10:16:09.059  5455  6035 D AlarmScheduler-fold: cancelCurrentAlarm, key=0|one.aml.gallery|4071|null|10489, 
+intent=118415300
+09-01 10:16:09.059  5455  5455 D AlarmScheduler-TIMEOUT: addAlarm, key=0|one.aml.gallery|4071|null|10489, 
+triggerTime=330823447
+09-01 10:16:09.060  5455  6035 D AlarmScheduler-fold: scheduleNextAlarm, key=0|one.aml.gallery|4071|null|10489, 
+triggerTime=93223447, intent=118415300
+09-01 10:16:09.060  5455  6035 D AlarmScheduler-fold: setExactAlarm, key=0|one.aml.gallery|4071|null|10489, 
+triggerTime=93223447, intent=118415300
+09-01 10:16:09.067  5455  5455 D EmptyNotif: setContractedChild: 0|one.aml.gallery|4071|null|10489  null
+09-01 10:16:09.080  5455  5455 D NotificationHeaderExpandController: onExpansionChanged: progress =  0.0
+09-01 10:16:09.104  5455  5455 D AlertCoordinator: onViewBound, buzzBeep for 0|one.aml.gallery|4071|null|10489
+09-01 10:16:09.227  3113  4417 I libsensor-boledalgo: dbv:4292,lux:569.3,cct:6045.4,hsv:-1.0,CWB 
+R:1327.9,G:1117.6,B:744.3Event C:12788.5,R:10407.8,G:5948.8,B:22738.9Cali C:684.1,R:582.8,G:282.4,B:621.6, DC:1
+09-01 10:16:09.230  5455  5455 D ControlCenterHeaderExpandController: onExpansionChanged: progress =  0.0
+09-01 10:16:09.231  5455  5455 D ControlCenterHeaderExpandController: onExpansionChanged: progress =  0.0
+09-01 10:16:09.382  5165 13158 D StNfcExtensionService: srvStNfcOemExtensionVendorNtfCallback:  g=f, o=2, 
+payload=3120001204E9ADA684
+09-01 10:16:09.388  5165 13158 D StNfcExtensionService: srvStNfcOemExtensionVendorNtfCallback:  g=f, o=2, 
+payload=3120000A0801000152E9ADABED
+09-01 10:16:09.400  5165 13158 D StNfcExtensionService: srvStNfcOemExtensionVendorNtfCallback:  g=f, o=2, 
+payload=3120000A0A070003050008E9ADB1B6
+09-01 10:16:09.424  5165 13158 D StNfcExtensionService: srvStNfcOemExtensionVendorNtfCallback:  g=f, o=2, 
+payload=3120000A0C18000500FFFF0003E9ADD3B0
+09-01 10:16:09.437  5165 13158 D StNfcExtensionService: srvStNfcOemExtensionVendorNtfCallback:  g=f, o=2, 
+payload=3120000A0A0A0003260100E9ADE0F4
+09-01 10:16:09.448  5165 13158 D StNfcExtensionService: srvStNfcOemExtensionVendorNtfCallback:  g=f, o=2, 
+payload=3120001304E9ADE386
+09-01 10:16:09.875  5165 13158 D StNfcExtensionService: srvStNfcOemExtensionVendorNtfCallback:  g=f, o=2, 
+payload=3120001204E9AF8FB4
+09-01 10:16:09.883  5165 13158 D StNfcExtensionService: srvStNfcOemExtensionVendorNtfCallback:  g=f, o=2, 
+payload=3120000A0801000152E9AF951D
+09-01 10:16:09.893  5165 13158 D StNfcExtensionService: srvStNfcOemExtensionVendorNtfCallback:  g=f, o=2, 
+payload=3120000A0A070003050008E9AF9AE6
+09-01 10:16:09.920  5165 13158 D StNfcExtensionService: srvStNfcOemExtensionVendorNtfCallback:  g=f, o=2, 
+payload=3120000A0C18000500FFFF0003E9AFBCDF
+09-01 10:16:09.932  5165 13158 D StNfcExtensionService: srvStNfcOemExtensionVendorNtfCallback:  g=f, o=2, 
+payload=3120000A0A0A0003260100E9AFCA23
+09-01 10:16:09.942  5165 13158 D StNfcExtensionService: srvStNfcOemExtensionVendorNtfCallback:  g=f, o=2, 
+payload=3120001304E9AFCCB6
+09-01 10:16:10.369  5165 13158 D StNfcExtensionService: srvStNfcOemExtensionVendorNtfCallback:  g=f, o=2, 
+payload=3120001204E9B17896
+09-01 10:16:10.377  5165 13158 D StNfcExtensionService: srvStNfcOemExtensionVendorNtfCallback:  g=f, o=2, 
+payload=3120000A0801000152E9B17DFF
+09-01 10:16:10.387  5165 13158 D StNfcExtensionService: srvStNfcOemExtensionVendorNtfCallback:  g=f, o=2, 
+payload=3120000A0A070003050008E9B183C7
+09-01 10:16:10.413  5165 13158 D StNfcExtensionService: srvStNfcOemExtensionVendorNtfCallback:  g=f, o=2, 
+payload=3120000A0C18000500FFFF0003E9B1A5C2
+09-01 10:16:10.426  5165 13158 D StNfcExtensionService: srvStNfcOemExtensionVendorNtfCallback:  g=f, o=2, 
+payload=3120000A0A0A0003260100E9B1B305
+09-01 10:16:10.436  5165 13158 D StNfcExtensionService: srvStNfcOemExtensionVendorNtfCallback:  g=f, o=2, 
+payload=3120001304E9B1B598
+09-01 10:16:10.863  5165 13158 D StNfcExtensionService: srvStNfcOemExtensionVendorNtfCallback:  g=f, o=2, 
+payload=3120001204E9B36150
+09-01 10:16:10.872  5165 13158 D StNfcExtensionService: srvStNfcOemExtensionVendorNtfCallback:  g=f, o=2, 
+payload=3120000A0801000152E9B366B9
+09-01 10:16:10.883  5165 13158 D StNfcExtensionService: srvStNfcOemExtensionVendorNtfCallback:  g=f, o=2, 
+payload=3120000A0A070003050008E9B36C82
+09-01 10:16:10.907  5165 13158 D StNfcExtensionService: srvStNfcOemExtensionVendorNtfCallback:  g=f, o=2, 
+payload=3120000A0C18000500FFFF0003E9B38E7C
+09-01 10:16:10.921  5165 13158 D StNfcExtensionService: srvStNfcOemExtensionVendorNtfCallback:  g=f, o=2, 
+payload=3120000A0A0A0003260100E9B39BC0
+09-01 10:16:10.931  5165 13158 D StNfcExtensionService: srvStNfcOemExtensionVendorNtfCallback:  g=f, o=2, 
+payload=3120001304E9B39E52
+09-01 10:16:11.357  5165 13158 D StNfcExtensionService: srvStNfcOemExtensionVendorNtfCallback:  g=f, o=2, 
+payload=3120001B0500E9B54793
+09-01 10:16:11.364  5165 13158 D StNfcExtensionService: srvStNfcOemExtensionVendorNtfCallback:  g=f, o=2, 
+payload=312000A20A0101009500BBE9B54E28
+09-01 10:16:11.378  5165 13158 D StNfcExtensionService: srvStNfcOemExtensionVendorNtfCallback:  g=f, o=2, payload=31200
+0A20A0202005AFFE5E9B55EB4A208190201B2E9B55EB6140501E9B55EBCA20A1003001E0028E9B55EC0A20A110300130012E9B55EC2
+09-01 10:16:11.979  3494  4287 D AmlMiuiTcpSocketTracker: 10489 sentCound is greater than 1000 and is 1613
+09-01 10:16:12.605 17059 17577 I lyra-mpt: MiplayTransportSession::CreateKcpSession:198 session=63713 [QOS] reason=2, 
+srtt=85, min/avg/max=9/9/9, windows=0/0, block_tm=0, throughput=606816
+09-01 10:16:13.533  3494  3634 I ThermalObserver: Gallery hdr is disable by thermal.
+09-01 10:16:14.738  3494  4333 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+09-01 10:16:14.740  3494  4333 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+09-01 10:16:14.740  3494  4333 D InetDiagMessage: Destroyed live tcp sockets for uids={10182} in 5ms
+09-01 10:16:14.741  3494  4333 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+09-01 10:16:14.742  3494  4333 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+09-01 10:16:14.742  3494  4333 D InetDiagMessage: Destroyed live tcp sockets for uids={20182} in 1ms
+09-01 10:16:17.304 17059 17485 I lyra-conn-phys: PhysConnHandler::SendPayload:137 phys_conn_id=48E4BD74, 
+device_id=53AB8D62, medium_type=100, options={type=1(physical), timeout=10000, restrict=1/1}, data={hash=1848794387, 
+len=15}
+09-01 10:16:17.429 17059 17485 I lyra-conn-phys: PhysConnHandler::SendPayload:188 finish, phys_conn_id=48E4BD74, 
+data={hash=1848794387, len=15}, code=0, msg=success
+09-01 10:16:17.430 17059 17577 I lyra-mpt: MiplayTransportSession::CreateKcpSession:198 session=63713 [QOS] reason=2, 
+srtt=89, min/avg/max=123/123/123, windows=0/0, block_tm=0, throughput=580672
+09-01 10:16:19.751  3494  4333 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+09-01 10:16:19.753  3494  4333 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+09-01 10:16:19.753  3494  4333 D InetDiagMessage: Destroyed live tcp sockets for uids={10362} in 4ms
+09-01 10:16:19.755  3494  4333 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+09-01 10:16:19.757  3494  4333 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+09-01 10:16:19.757  3494  4333 D InetDiagMessage: Destroyed live tcp sockets for uids={20362} in 4ms
+09-01 10:16:23.234 29860 29931 D WM-NetworkStateTracker: Network capabilities changed: [ Transports: WIFI 
+Capabilities: NOT_METERED&INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN&VALIDATED&NOT_ROAMING&FOREGROUND&NOT_CONGESTED&NOT_SU
+SPENDED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED LinkUpBandwidth>=25201Kbps LinkDnBandwidth>=35214Kbps TransportInfo: 
+<SSID: <unknown ssid>, BSSID: 02:00:00:00:00:00, MAC: 02:00:00:00:00:00, IP: /192.168.31.241, Security type: 2, 
+Supplicant state: COMPLETED, Wi-Fi standard: 11ax, RSSI: -37, Link speed: 286Mbps, Tx Link speed: 286Mbps, Max 
+Supported Tx Link speed: 286Mbps, Calculated Tx : 165Mbps, Rx Link speed: 286Mbps, Max Supported Rx Link speed: 
+286Mbps, Calculated Rx : 196Mbps, Frequency: 2462MHz, Net ID: -1, Metered hint: false, score: 60, isUsable: true, 
+CarrierMerged: false, SubscriptionId: -1, IsPrimary: -1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: 
+false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: 
+<none><none>MLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO 
+Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>> SignalStrength: -37 UnderlyingNetworks: Null]
+09-01 10:16:23.536  3494  3634 I ThermalObserver: Gallery hdr is disable by thermal.
+09-01 10:16:27.129 17059 17485 I lyra-conn-phys: PhysConnHandler::SendPayload:137 phys_conn_id=48E4BD74, 
+device_id=53AB8D62, medium_type=100, options={type=1(physical), timeout=10000, restrict=1/1}, data={hash=1162396944, 
+len=15}
+09-01 10:16:27.440 17059 17577 I lyra-mpt: MiplayTransportSession::CreateKcpSession:198 session=63713 [QOS] reason=16, 
+srtt=89, min/avg/max=-1/0/0, windows=1/0, block_tm=310, throughput=443072
+09-01 10:16:27.470 17059 17485 I lyra-conn-phys: PhysConnHandler::SendPayload:188 finish, phys_conn_id=48E4BD74, 
+data={hash=1162396944, len=15}, code=0, msg=success
+09-01 10:16:32.683 17059 17577 I lyra-mpt: MiplayTransportSession::CreateKcpSession:198 session=63713 [QOS] reason=2, 
+srtt=135, min/avg/max=240/290/341, windows=0/0, block_tm=0, throughput=293088
+09-01 10:16:33.537  3494  3634 I ThermalObserver: Gallery hdr is disable by thermal.
+09-01 10:16:33.580  1943  4209 E sensors-hal: handle_sns_client_event:54, knuckle_event: ts=71647968202084, 
+event=0.000000 now = 71647969469263
+09-01 10:16:34.211  3494  4333 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+09-01 10:16:34.213  3494  4333 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+09-01 10:16:34.213  3494  4333 D InetDiagMessage: Destroyed live tcp sockets for uids={10343} in 3ms
+09-01 10:16:34.214  3494  4333 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+09-01 10:16:34.215  3494  4333 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+09-01 10:16:34.216  3494  4333 D InetDiagMessage: Destroyed live tcp sockets for uids={20343} in 3ms
+09-01 10:16:37.031 23541 31572 I SQLiteCastStore: [CastNetworkInfo] saved: 3, skipped: 0, [CastDeviceInfo]: saved 4, 
+skipped 0, [ProbedNetworks]: saved 0, skipped: 0, [ProbedSocketAddress]: saved 4, skipped: 0, [Network-Device pairs]: 
+saved: 12
+09-01 10:16:37.172 17059 17485 I lyra-conn-phys: PhysConnHandler::SendPayload:137 phys_conn_id=48E4BD74, 
+device_id=53AB8D62, medium_type=100, options={type=1(physical), timeout=10000, restrict=1/1}, data={hash=1329257050, 
+len=15}
+09-01 10:16:37.207 17059 17485 I lyra-conn-phys: PhysConnHandler::SendPayload:137 phys_conn_id=48E4BD74, 
+device_id=53AB8D62, medium_type=100, options={type=1(physical), timeout=10000, restrict=1/1}, data={hash=1793110990, 
+len=20}
+09-01 10:16:37.293 17059 17485 I lyra-conn-phys: PhysConnHandler::SendPayload:188 finish, phys_conn_id=48E4BD74, 
+data={hash=1329257050, len=15}, code=0, msg=success
+09-01 10:16:37.293 17059 17485 I lyra-conn-phys: PhysConnHandler::SendPayload:188 finish, phys_conn_id=48E4BD74, 
+data={hash=1793110990, len=20}, code=0, msg=success
+09-01 10:16:37.293 17059 17485 I lyra-conn-phys: PhysConnHandler::SendPayload:137 phys_conn_id=48E4BD74, 
+device_id=53AB8D62, medium_type=100, options={type=1(physical), timeout=10000, restrict=1/1}, data={hash=1921945543, 
+len=20}
+09-01 10:16:37.293 17059 17485 I lyra-conn-phys: PhysConnHandler::SendPayload:137 phys_conn_id=48E4BD74, 
+device_id=53AB8D62, medium_type=100, options={type=1(physical), timeout=10000, restrict=1/1}, data={hash=1725100147, 
+len=20}
+09-01 10:16:37.294 17059 17577 I lyra-mpt: MiplayTransportSession::CreateKcpSession:198 session=63713 [QOS] reason=2, 
+srtt=127, min/avg/max=86/103/121, windows=2/0, block_tm=0, throughput=310976
+09-01 10:16:37.307 17059 17485 I lyra-conn-phys: PhysConnHandler::SendPayload:188 finish, phys_conn_id=48E4BD74, 
+data={hash=1921945543, len=20}, code=0, msg=success
+09-01 10:16:37.307 17059 17485 I lyra-conn-phys: PhysConnHandler::SendPayload:188 finish, phys_conn_id=48E4BD74, 
+data={hash=1725100147, len=20}, code=0, msg=success
+09-01 10:16:37.626  1981  2197 E vendor.qti.hardware.perf2-hal-service: PerfLockHelper: cpufreq_stats_dump() 156: 
+cpufreq_stats:6 [768000 0] [883200 5853] [1017600 1] [1132800 0] [1267200 1] [1382400 1] [1497600 1] [1632000 0] 
+[1747200 8] [1862400 27] [1977600 0] [2112000 0] [2227200 0] [2438400 0] [2668800 0] [2880000 0] [3129600 0] [3398400 
+0] [3648000 0] [3763200 0] [3859200 0] [3974400 106] [4070400 0] [4185600 0] [4262400 0] [4339200 0] [4396800 0] 
+[4512000 0] [4608000 0] 
+09-01 10:16:37.627  1981  2197 E vendor.qti.hardware.perf2-hal-service: PerfLockHelper: cpufreq_stats_dump() 156: 
+cpufreq_stats:0 [384000 0] [537600 0] [691200 0] [787200 5459] [883200 67] [998400 85] [1113600 32] [1228800 24] 
+[1324800 16] [1440000 13] [1555200 20] [1670400 10] [1785600 0] [1900800 4] [1996800 7] [2112000 135] [2227200 1] 
+[2361600 0] [2496000 5] [2611200 0] [2745600 5] [2899200 103] [3033600 4] [3187200 1] [3302400 1] [3398400 1] [3513600 
+6] [3628800 0] 
+09-01 10:16:39.707  5455  5455 D ControlCenterHeaderExpandController: onExpansionChanged: progress =  0.0
+09-01 10:16:39.708  5455  5455 D ControlCenterHeaderExpandController: onExpansionChanged: progress =  0.0
+09-01 10:16:40.991  1943  4209 E sensors-hal: handle_sns_client_event:54, knuckle_event: ts=71655378498543, 
+event=0.000000 now = 71655379693895
+09-01 10:16:41.306  3494  5594 W AppOps  : Noting op not finished: uid 10401 pkg com.life360.android.safetymapd code 
+79 startTime of in progress event=1788246678000
+09-01 10:16:42.309 17059 17577 I lyra-mpt: MiplayTransportSession::CreateKcpSession:198 session=63713 [QOS] reason=2, 
+srtt=99, min/avg/max=14/14/14, windows=0/0, block_tm=0, throughput=399040
+09-01 10:16:43.537  3494  3634 I ThermalObserver: Gallery hdr is disable by thermal.
+09-01 10:16:47.008 17059 17485 I lyra-conn-phys: PhysConnHandler::SendPayload:137 phys_conn_id=48E4BD74, 
+device_id=53AB8D62, medium_type=100, options={type=1(physical), timeout=10000, restrict=1/1}, data={hash=1812535086, 
+len=15}
+09-01 10:16:47.027 17059 17577 I lyra-mpt: MiplayTransportSession::CreateKcpSession:198 session=63713 [QOS] reason=2, 
+srtt=88, min/avg/max=18/18/18, windows=0/0, block_tm=0, throughput=447200
+09-01 10:16:47.028 17059 17485 I lyra-conn-phys: PhysConnHandler::SendPayload:188 finish, phys_conn_id=48E4BD74, 
+data={hash=1812535086, len=15}, code=0, msg=success
+09-01 10:16:47.661  4790  5781 D JavaheapMonitor: Java heap used=21M max=512M, proc: com.miui.home
+09-01 10:16:47.661  4790  5781 V JavaheapMonitor: Check java heap usage finished! Next check delay: 300000
+09-01 10:16:49.816  3494  5886 W AppOps  : Noting op not finished: uid 10172 pkg com.google.android.gms code 113 
+startTime of in progress event=1788246907157
+09-01 10:16:49.821  3494  5859 W AppOps  : Noting op not finished: uid 10172 pkg com.google.android.gms code 113 
+startTime of in progress event=1788246907157
+09-01 10:16:49.827  3494  5608 W AppOps  : Noting op not finished: uid 10401 pkg com.life360.android.safetymapd code 
+79 startTime of in progress event=1788246678000
+09-01 10:16:49.830  3494  5859 W AppOps  : Noting op not finished: uid 10172 pkg com.google.android.gms code 113 
+startTime of in progress event=1788246907157
+09-01 10:16:49.832  3494  5594 W AppOps  : Noting op not finished: uid 10172 pkg com.google.android.gms code 79 
+startTime of in progress event=1788246907157
+09-01 10:16:49.838  3494  5887 W AppOps  : Noting op not finished: uid 10401 pkg com.life360.android.safetymapd code 
+79 startTime of in progress event=1788246678000
+09-01 10:16:50.818  3494  5609 W AppOps  : Noting op not finished: uid 10172 pkg com.google.android.gms code 113 
+startTime of in progress event=1788246907157
+09-01 10:16:53.100  5003  6721 D ScanManager: track LE scan event: callerPackage = [one.aml.gallery], scanMode = [0], 
+reportDelayMillis = [0], behavior = [2], scannerId = [8], duration = [44248]
+09-01 10:16:53.100  5003  6721 D ScanManager: handling stopping scan  [ScanClient scanModeApp 0 scanModeUsed 0 
+scannerId 8 [appScanStats one.aml.gallery]]
+09-01 10:16:53.112  5003  7317 D ScanManager: startScan()  [ScanClient scanModeApp 1 scanModeUsed 1 scannerId 8 
+[appScanStats one.aml.gallery]]
+09-01 10:16:53.115  5003  6721 D ScanManager: track LE scan event: callerPackage = [one.aml.gallery], scanMode = [1], 
+reportDelayMillis = [0], behavior = [1], scannerId = [8], duration = [0]
+09-01 10:16:53.117  3494  5886 W ActivityManager: FGS type change for one.aml.gallery/.OneDropListenService from 
+1073741840 to 1073741904
+09-01 10:16:53.117  5003  6721 D ScanManager: Start gattClientScanNative with old 1M scanMode 0 new 1M scanMode 1 ( in 
+scan unit: 1168 / 292,  old coded scanMode 0 new coded scanMode 0 ( in scan unit: 1920 / 128, scanPhyMask: 5phy is all 
+supported ? true )  [ScanClient scanModeApp 1 scanModeUsed 1 scannerId 8 [appScanStats one.aml.gallery]] /  
+[ScanClient scanModeApp 1 scanModeUsed 0 scannerId 1 [appScanStats com.google.android.gms]]
+09-01 10:16:53.121  3494  5886 I WifiService: acquireWifiLock uid=10489 lockMode=3 packageName=one.aml.gallery
+09-01 10:16:53.124  5003  6721 D ScanManager: track LE scan event: callerPackage = [one.aml.gallery], scanMode = [1], 
+reportDelayMillis = [0], behavior = [2], scannerId = [8], duration = [10]
+09-01 10:16:53.125  5003  6721 D ScanManager: handling stopping scan  [ScanClient scanModeApp 1 scanModeUsed 1 
+scannerId 8 [appScanStats one.aml.gallery]]
+09-01 10:16:53.127 29544 29544 I OneDropP2p: BLE discovery paused for AirGrab camera
+09-01 10:16:53.134  2569  9045 I GPP-Service: [GPPService](0xb4000075d760fb50) isSupportedGame: package 
+one.aml.gallery is not supported
+09-01 10:16:53.137  2569  5892 I GPP-Service: [GPPService](0xb4000075d760fb50) isSupportedGame: package 
+one.aml.gallery is not supported
+09-01 10:16:53.147  2569  5892 I GPP-Service: [GPPService](0xb4000075d760fb50) isSupportedGame: package 
+one.aml.gallery is not supported
+09-01 10:16:53.147  2569  5892 I GPP-Service: [GPPService](0xb4000075d760fb50) isSupportedGame: package 
+one.aml.gallery is not supported
+09-01 10:16:53.148  2569  9045 I GPP-Service: [GPPService](0xb4000075d760fb50) isSupportedGame: package 
+one.aml.gallery is not supported
+09-01 10:16:53.148  2569  9045 I GPP-Service: [GPPService](0xb4000075d760fb50) isSupportedGame: package 
+one.aml.gallery is not supported
+09-01 10:16:53.149 29544 29544 I AirGrab : bound front camera analysis=320x240 overlay=false preview=0x0
+09-01 10:16:53.149 29544 29544 I OneDropP2p: BLE discovery resumed after AirGrab camera
+09-01 10:16:53.152  5003  7317 D ScanManager: startScan()  [ScanClient scanModeApp 1 scanModeUsed 1 scannerId 8 
+[appScanStats one.aml.gallery]]
+09-01 10:16:53.152 29544 29544 I flutter : AIRGRAB camera start ok=true
+09-01 10:16:53.152 29544 29544 I flutter : AIRGRAB camera on ok=true catch=false sender=true hud=AirGrabHud.hidden 
+resumed=true
+09-01 10:16:53.153  5003  6721 D ScanManager: track LE scan event: callerPackage = [one.aml.gallery], scanMode = [1], 
+reportDelayMillis = [0], behavior = [1], scannerId = [8], duration = [0]
+09-01 10:16:53.154  5003  6721 D ScanManager: Start gattClientScanNative with old 1M scanMode 0 new 1M scanMode 1 ( in 
+scan unit: 1168 / 292,  old coded scanMode 0 new coded scanMode 0 ( in scan unit: 1920 / 128, scanPhyMask: 5phy is all 
+supported ? true )  [ScanClient scanModeApp 1 scanModeUsed 1 scannerId 8 [appScanStats one.aml.gallery]] /  
+[ScanClient scanModeApp 1 scanModeUsed 0 scannerId 1 [appScanStats com.google.android.gms]]
+09-01 10:16:53.156 29544 31753 I CameraManager: Open camera top activityName is one.aml.gallery.MainActivity
+09-01 10:16:53.156  2758  3080 D CameraImpl: splitClientPackageActivityName: app packageName is 
+one.aml.gallery,activityName is one.aml.gallery.MainActivity, fullName is one.aml.gallery&one.aml.gallery.MainActivity
+09-01 10:16:53.156  2758  3080 I MiCameraSceneIdentify: setClientActivityName: The activity is 
+one.aml.gallery.MainActivity 
+09-01 10:16:53.156  2758  3080 I CameraService: CameraService::connect call (PID 29544 "one.aml.gallery", camera ID 1) 
+and Camera API version 2
+09-01 10:16:53.157  2758  3080 I Camera2ClientBase: Camera 1: Opened. Client: one.aml.gallery (PID 29544, UID 10489)
+09-01 10:16:53.157  2758  3080 I MiCameraCustomize: parseFunctionMask: activity: 
+one.aml.gallery.MainActivity∩╝îpackage: one.aml.gallery, cameraid: 1
+09-01 10:16:53.157  2758  3080 I MiCameraCustomize: trdCloudControl: activity: one.aml.gallery.MainActivity,package: 
+one.aml.gallery
+09-01 10:16:53.158  2758  3080 D CameraService: notifyCameraOpening: Start camera ops, package name = one.aml.gallery, 
+client UID = 10489
+09-01 10:16:53.227 29544 31763 I AirGrab : hand landmarker ready
+09-01 10:16:53.272  3494  3675 D MiuiEmbeddingWindow: notifyCameraStateChanged packageName:one.aml.gallery 
+cameraState:1
+09-01 10:16:53.272  3494  3675 D MiuiEmbeddingWindow: close:3rdApp camera pipeline :one.aml.gallery, force=true
+09-01 10:16:53.272  2758  3080 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:657 xmDevRfFindOneRule() Input rule xmDevApp: 
+one.aml.gallery, xmDevActivity: one.aml.gallery.MainActivity, xmDevOperationMode: ffffffff, xmDevFrameworkId: -1, 
+xmDevRoleId: 1, inputXmDevActionType: 2
+09-01 10:16:53.272  2758  3080 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:1168 xmDevCheckAppMatch() xmDevInputRule app: 
+com.android.camera, target app: one.aml.gallery
+09-01 10:16:53.272  2758  3080 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:697 xmDevRuleMatches() xmDevRuleId: 1 
+xmDevApp: one.aml.gallery mismatch
+09-01 10:16:53.272  2758  3080 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:1168 xmDevCheckAppMatch() xmDevInputRule app: 
+com.android.camera, target app: one.aml.gallery
+09-01 10:16:53.272  2758  3080 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:697 xmDevRuleMatches() xmDevRuleId: 2 
+xmDevApp: one.aml.gallery mismatch
+09-01 10:16:53.272  2758  3080 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:1168 xmDevCheckAppMatch() xmDevInputRule app: 
+com.android.camera, target app: one.aml.gallery
+09-01 10:16:53.272  2758  3080 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:697 xmDevRuleMatches() xmDevRuleId: 3 
+xmDevApp: one.aml.gallery mismatch
+09-01 10:16:53.272  2758  3080 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:1168 xmDevCheckAppMatch() xmDevInputRule app: 
+com.android.camera, target app: one.aml.gallery
+09-01 10:16:53.272  2758  3080 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:697 xmDevRuleMatches() xmDevRuleId: 4 
+xmDevApp: one.aml.gallery mismatch
+09-01 10:16:53.272  2758  3080 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:701 xmDevRuleMatches() xmDevRuleId: 5 
+xmDevActivity: one.aml.gallery.MainActivity mismatch
+09-01 10:16:53.272  2758  3080 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:701 xmDevRuleMatches() xmDevRuleId: 6 
+xmDevActivity: one.aml.gallery.MainActivity mismatch
+09-01 10:16:53.277  2758  3080 D CameraImpl: updateSessionParams 481 sucessfully update one.aml.gallery
+09-01 10:16:53.277  2758  3080 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:657 xmDevRfFindOneRule() Input rule xmDevApp: 
+one.aml.gallery, xmDevActivity: one.aml.gallery.MainActivity, xmDevOperationMode: 0, xmDevFrameworkId: -1, 
+xmDevRoleId: 1, inputXmDevActionType: 3
+09-01 10:16:53.277  2758  3080 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:1168 xmDevCheckAppMatch() xmDevInputRule app: 
+com.android.camera, target app: one.aml.gallery
+09-01 10:16:53.277  2758  3080 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:697 xmDevRuleMatches() xmDevRuleId: 1 
+xmDevApp: one.aml.gallery mismatch
+09-01 10:16:53.277  2758  3080 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:1168 xmDevCheckAppMatch() xmDevInputRule app: 
+com.android.camera, target app: one.aml.gallery
+09-01 10:16:53.277  2758  3080 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:697 xmDevRuleMatches() xmDevRuleId: 2 
+xmDevApp: one.aml.gallery mismatch
+09-01 10:16:53.277  2758  3080 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:1168 xmDevCheckAppMatch() xmDevInputRule app: 
+com.android.camera, target app: one.aml.gallery
+09-01 10:16:53.277  2758  3080 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:697 xmDevRuleMatches() xmDevRuleId: 3 
+xmDevApp: one.aml.gallery mismatch
+09-01 10:16:53.277  2758  3080 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:1168 xmDevCheckAppMatch() xmDevInputRule app: 
+com.android.camera, target app: one.aml.gallery
+09-01 10:16:53.277  2758  3080 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:697 xmDevRuleMatches() xmDevRuleId: 4 
+xmDevApp: one.aml.gallery mismatch
+09-01 10:16:53.277  2758  3080 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:701 xmDevRuleMatches() xmDevRuleId: 5 
+xmDevActivity: one.aml.gallery.MainActivity mismatch
+09-01 10:16:53.277  2758  3080 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:701 xmDevRuleMatches() xmDevRuleId: 6 
+xmDevActivity: one.aml.gallery.MainActivity mismatch
+09-01 10:16:53.280  5165 13158 D StNfcExtensionService: srvStNfcOemExtensionVendorNtfCallback:  g=f, o=2, 
+payload=312000150508EA567A04
+09-01 10:16:53.308  2758 32004 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:657 xmDevRfFindOneRule() Input rule xmDevApp: 
+one.aml.gallery, xmDevActivity: one.aml.gallery.MainActivity, xmDevOperationMode: ffffffff, xmDevFrameworkId: -1, 
+xmDevRoleId: 1, inputXmDevActionType: 1
+09-01 10:16:53.308  2758 32004 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:1168 xmDevCheckAppMatch() xmDevInputRule app: 
+com.android.camera, target app: one.aml.gallery
+09-01 10:16:53.308  2758 32004 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:697 xmDevRuleMatches() xmDevRuleId: 1 
+xmDevApp: one.aml.gallery mismatch
+09-01 10:16:53.308  2758 32004 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:1168 xmDevCheckAppMatch() xmDevInputRule app: 
+com.android.camera, target app: one.aml.gallery
+09-01 10:16:53.308  2758 32004 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:697 xmDevRuleMatches() xmDevRuleId: 2 
+xmDevApp: one.aml.gallery mismatch
+09-01 10:16:53.308  2758 32004 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:1168 xmDevCheckAppMatch() xmDevInputRule app: 
+com.android.camera, target app: one.aml.gallery
+09-01 10:16:53.308  2758 32004 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:697 xmDevRuleMatches() xmDevRuleId: 3 
+xmDevApp: one.aml.gallery mismatch
+09-01 10:16:53.308  2758 32004 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:1168 xmDevCheckAppMatch() xmDevInputRule app: 
+com.android.camera, target app: one.aml.gallery
+09-01 10:16:53.308  2758 32004 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:697 xmDevRuleMatches() xmDevRuleId: 4 
+xmDevApp: one.aml.gallery mismatch
+09-01 10:16:53.308  2758 32004 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:701 xmDevRuleMatches() xmDevRuleId: 5 
+xmDevActivity: one.aml.gallery.MainActivity mismatch
+09-01 10:16:53.308  2758 32004 V XmDevCamRFConfig: XmDevCamRFConfig.cpp:701 xmDevRuleMatches() xmDevRuleId: 6 
+xmDevActivity: one.aml.gallery.MainActivity mismatch
+09-01 10:16:53.309  3494  3616 D BarFollowAnimation: pairAppearanceRegionAndWin win=Window{25c44e3 u0 
+one.aml.gallery/one.aml.gallery.MainActivity} 0
+09-01 10:16:53.314  3494  3616 D BarFollowAnimation: pairAppearanceRegionAndWin win=Window{25c44e3 u0 
+one.aml.gallery/one.aml.gallery.MainActivity} 0
+09-01 10:16:53.315 12589 14979 W MIUISafety-Monitor: sync 
+one.aml.gallery,userId:0,op:26,active:true,isNote:false,isTerminal:false,notify:true
+09-01 10:16:53.328  5455  5455 D ControlCenterHeaderExpandController: onExpansionChanged: progress =  0.0
+09-01 10:16:53.328  5455  5455 D FocusPlugin: 0|one.aml.gallery|4071|null|10489 is not focus notification, isMedia: 
+false
+09-01 10:16:53.328  5455  5455 D AlarmScheduler-fold: addAlarm, key=0|one.aml.gallery|4071|null|10489, 
+triggerTime=93267717
+09-01 10:16:53.328  5455  6035 D AlarmScheduler-fold: cancelCurrentAlarm, key=0|one.aml.gallery|4071|null|10489, 
+intent=118415300
+09-01 10:16:53.329  5455  5455 D AlarmScheduler-TIMEOUT: addAlarm, key=0|one.aml.gallery|4071|null|10489, 
+triggerTime=330867717
+09-01 10:16:53.329  5455  6035 D AlarmScheduler-fold: scheduleNextAlarm, key=0|one.aml.gallery|4071|null|10489, 
+triggerTime=93267717, intent=118415300
+09-01 10:16:53.329  5455  6035 D AlarmScheduler-fold: setExactAlarm, key=0|one.aml.gallery|4071|null|10489, 
+triggerTime=93267717, intent=118415300
+09-01 10:16:53.334  5455  5455 D FocusPlugin: 0|one.aml.gallery|4071|null|10489 is not focus notification, isMedia: 
+false
+09-01 10:16:53.334  5455  5455 D AlarmScheduler-fold: addAlarm, key=0|one.aml.gallery|4071|null|10489, 
+triggerTime=93267723
+09-01 10:16:53.334  5455  6035 D AlarmScheduler-fold: cancelCurrentAlarm, key=0|one.aml.gallery|4071|null|10489, 
+intent=118415300
+09-01 10:16:53.334  5455  5455 D AlarmScheduler-TIMEOUT: addAlarm, key=0|one.aml.gallery|4071|null|10489, 
+triggerTime=330867723
+09-01 10:16:53.334  5455  6035 D AlarmScheduler-fold: scheduleNextAlarm, key=0|one.aml.gallery|4071|null|10489, 
+triggerTime=93267723, intent=118415300
+09-01 10:16:53.334  5455  6035 D AlarmScheduler-fold: setExactAlarm, key=0|one.aml.gallery|4071|null|10489, 
+triggerTime=93267723, intent=118415300
+09-01 10:16:53.346  5455  5455 D EmptyNotif: setContractedChild: 0|one.aml.gallery|4071|null|10489  null
+09-01 10:16:53.358  3113  4417 I libsensor-boledalgo: dbv:4292,lux:582.4,cct:5897.6,hsv:-1.0,CWB 
+R:1327.9,G:1117.6,B:744.3Event C:12377.0,R:10217.5,G:5784.4,B:22544.5Cali C:56.9,R:42.6,G:15.4,B:63.5, DC:1
+09-01 10:16:53.361  5455  5455 D NotificationHeaderExpandController: onExpansionChanged: progress =  0.0
+09-01 10:16:53.366 12589 14979 W MIUISafety-Flares: setStatus event:1,content:Gallery,type:1-0-0-0
+09-01 10:16:53.366  5455  6068 D CommandQueueExt: setStatus: setStatus: what = 1, action = action_update_prompt, ext = 
+Bundle[mParcelledData.dataSize=7888][key_status_bar_home_state = android.widget.RemoteViews@52c0669[key_prompt_type = 
+[I@be8e8ee[key_prompt_controlCenterDotColor = -13184665[key_prompt_contentDescription = 
+Gallery[key_status_bar_mini_state = android.widget.RemoteViews@f37e18f[key_prompt_pending = PendingIntent{51ecc1c: 
+android.os.BinderProxy@b1823e1}[key_status_bar_priority = 1[key_fullscreen_dot_visibility = 0[key_dot_color = -13184665
+09-01 10:16:53.379  5455  5455 D AlertCoordinator: onViewBound, buzzBeep for 0|one.aml.gallery|4071|null|10489
+09-01 10:16:53.396  5455  5455 D ControlCenterHeaderExpandController: onExpansionChanged: progress =  0.0
+09-01 10:16:53.396  5455  5455 D ControlCenterHeaderExpandController: onExpansionChanged: progress =  0.0
+09-01 10:16:53.397  5455  5455 D ControlCenterHeaderExpandController: onExpansionChanged: progress =  0.0
+09-01 10:16:53.536  3494  3634 I ThermalObserver: Gallery hdr is disable by thermal.
+09-01 10:16:53.778  5455  5455 D ControlCenterHeaderExpandController: onExpansionChanged: progress =  0.0
+09-01 10:16:53.778  5455  5455 D ControlCenterHeaderExpandController: onExpansionChanged: progress =  0.0
+09-01 10:16:54.397  5455  5455 D ControlCenterHeaderExpandController: onExpansionChanged: progress =  0.0
+09-01 10:16:54.397  5455  5455 D ControlCenterHeaderExpandController: onExpansionChanged: progress =  0.0
+09-01 10:16:54.764  5455  5455 D ControlCenterHeaderExpandController: onExpansionChanged: progress =  0.0
+09-01 10:16:54.764  5455  5455 D ControlCenterHeaderExpandController: onExpansionChanged: progress =  0.0
+09-01 10:16:54.959 29544 31763 D AirGrab : frame 320x240 hands=0 gaze=false look=null in=false
+09-01 10:16:56.347 29544 31763 D AirGrab : frame 320x240 hands=0 gaze=false look=null in=false
+09-01 10:16:56.728 17059 17485 I lyra-conn-phys: PhysConnHandler::SendPayload:137 phys_conn_id=48E4BD74, 
+device_id=53AB8D62, medium_type=100, options={type=1(physical), timeout=10000, restrict=1/1}, data={hash=2134900925, 
+len=15}
+09-01 10:16:56.877 17059 17485 I lyra-conn-phys: PhysConnHandler::SendPayload:188 finish, phys_conn_id=48E4BD74, 
+data={hash=2134900925, len=15}, code=0, msg=success
+09-01 10:16:56.878 17059 17577 I lyra-mpt: MiplayTransportSession::CreateKcpSession:198 session=63713 [QOS] reason=2, 
+srtt=95, min/avg/max=149/149/149, windows=0/0, block_tm=0, throughput=415552
+09-01 10:16:57.203 32073 32073 D nativeloader: Configuring vendor-clns-10 for unbundled vendor apk 
+/vendor/framework/androidx.camera.extensions.impl.jar. target_sdk_version=35, uses_libraries=ALL, library_path=/data/ap
+p/~~2YOcgZGa2xByoON0K7tT1Q==/com.tencent.mm-8-b9Q6HDHAZAJwpvQFoGZA==/lib/arm64:/data/app/~~2YOcgZGa2xByoON0K7tT1Q==/com
+.tencent.mm-8-b9Q6HDHAZAJwpvQFoGZA==/base.apk!/lib/arm64-v8a:/data/app/~~2YOcgZGa2xByoON0K7tT1Q==/com.tencent.mm-8-b9Q6
+HDHAZAJwpvQFoGZA==/split_config.arm64_v8a.apk!/lib/arm64-v8a:/data/app/~~2YOcgZGa2xByoON0K7tT1Q==/com.tencent.mm-8-b9Q6
+HDHAZAJwpvQFoGZA==/split_config.en.apk!/lib/arm64-v8a:/data/app/~~2YOcgZGa2xByoON0K7tT1Q==/com.tencent.mm-8-b9Q6HDHAZAJ
+wpvQFoGZA==/split_config.xxhdpi.apk!/lib/arm64-v8a:/data/app/~~2YOcgZGa2xByoON0K7tT1Q==/com.tencent.mm-8-b9Q6HDHAZAJwpv
+QFoGZA==/split_delivery.apk!/lib/arm64-v8a:/data/app/~~2YOcgZGa2xByoON0K7tT1Q==/com.tencent.mm-8-b9Q6HDHAZAJwpvQFoGZA==
+/split_delivery.config.arm64_v8a.apk!/lib/arm64-v8a:/vendor/lib64, 
+permitted_path=/data:/mnt/expand:/data/user/0/com.tencent.mm:/vendor/li
+09-01 10:16:57.250 32073 32073 D nativeloader: Configuring clns-11 for other apk /data/app/~~2YOcgZGa2xByoON0K7tT1Q==/c
+om.tencent.mm-8-b9Q6HDHAZAJwpvQFoGZA==/base.apk:/data/app/~~2YOcgZGa2xByoON0K7tT1Q==/com.tencent.mm-8-b9Q6HDHAZAJwpvQFo
+GZA==/split_config.arm64_v8a.apk:/data/app/~~2YOcgZGa2xByoON0K7tT1Q==/com.tencent.mm-8-b9Q6HDHAZAJwpvQFoGZA==/split_con
+fig.en.apk:/data/app/~~2YOcgZGa2xByoON0K7tT1Q==/com.tencent.mm-8-b9Q6HDHAZAJwpvQFoGZA==/split_config.xxhdpi.apk:/data/a
+pp/~~2YOcgZGa2xByoON0K7tT1Q==/com.tencent.mm-8-b9Q6HDHAZAJwpvQFoGZA==/split_delivery.apk:/data/app/~~2YOcgZGa2xByoON0K7
+tT1Q==/com.tencent.mm-8-b9Q6HDHAZAJwpvQFoGZA==/split_delivery.config.arm64_v8a.apk. target_sdk_version=35, 
+uses_libraries=libcdsprpc.so:libOpenCL.so, library_path=/data/app/~~2YOcgZGa2xByoON0K7tT1Q==/com.tencent.mm-8-b9Q6HDHAZ
+AJwpvQFoGZA==/lib/arm64:/data/app/~~2YOcgZGa2xByoON0K7tT1Q==/com.tencent.mm-8-b9Q6HDHAZAJwpvQFoGZA==/base.apk!/lib/arm6
+4-v8a:/data/app/~~2YOcgZGa2xByoON0K7tT1Q==/com.tencent.mm-8-b9Q6HDHAZAJwpvQFoGZA==/split_config.arm64_v8a.apk!/lib/arm6
+4-v8a:/data
+09-01 10:16:57.383  2758  3080 I AttributionAndPermissionUtils: checkPermission (forDataDelivery 0 startDataDelivery 
+0): Permission hard denied for client attribution [uid 10441, pid 32073, packageName "<unknown>"]
+09-01 10:16:57.384  2758  3080 I AttributionAndPermissionUtils: checkPermission (forDataDelivery 0 startDataDelivery 
+0): Permission hard denied for client attribution [uid 10441, pid 32073, packageName "<unknown>"]
+09-01 10:16:57.384  2758  3080 I AttributionAndPermissionUtils: checkPermission (forDataDelivery 0 startDataDelivery 
+0): Permission hard denied for client attribution [uid 10441, pid 32073, packageName "<unknown>"]
+09-01 10:16:57.395 32148 32148 W ip      : type=1400 audit(0.0:143736): avc:  denied  { bind } for  
+scontext=u:r:untrusted_app:s0:c185,c257,c512,c768 tcontext=u:r:untrusted_app:s0:c185,c257,c512,c768 
+tclass=netlink_route_socket permissive=0 bug=b/155595000 app=com.tencent.mm
+09-01 10:16:57.405 32073 32147 I mars::stn: [longlink_connect_monitor.cc:122, 
+__LongLinkStateToSystemLog]:longlink_progress longlink state: connecting time: 71671793
+09-01 10:16:57.422 29544 29544 I flutter : AIRGRAB frame shape=none in=false look=false att=0.00 
+hud=AirGrabHud.listening phase=idle
+09-01 10:16:57.435 32073 32189 W HARDCODER: [localsocket.h,uninit:218]"uninit, pipe:[0,0], m_fd:0, queue:0, flag:1"
+09-01 10:16:57.435 32073 32189 D HARDCODER: [localsocket.h,createSocket:252]"createSocket, localPath: 
+com.tencent.mm.hardcoder.client.sock, remotePath: miui_booster"
+09-01 10:16:57.427 32181 32181 W ip      : type=1400 audit(0.0:143738): avc:  denied  { bind } for  
+scontext=u:r:untrusted_app:s0:c185,c257,c512,c768 tcontext=u:r:untrusted_app:s0:c185,c257,c512,c768 
+tclass=netlink_route_socket permissive=0 bug=b/155595000
+09-01 10:16:57.436 32073 32189 W HARDCODER: [localsocket.h,createSocket:313]"createSocket, connect socket, ret:0, 
+local:com.tencent.mm.hardcoder.client.sock, remote:miui_booster"
+09-01 10:16:57.436 32073 32189 W HARDCODER: [localsocket.h,createSocket:355]"create ClientProtocal socket:239 
+local:com.tencent.mm.hardcoder.client.sock remote:miui_booster"
+09-01 10:16:57.436 32073 32207 D HARDCODER: [localsocket.h,loop:128]"loop, m_fd:239, maxfd:239, isServer:0"
+09-01 10:16:57.436 32073 32207 E HARDCODER: [localsocket.h,loop:201]"loop, recv error, fd:239, ret:0, errno:0"
+09-01 10:16:57.436 32073 32207 E HARDCODER: [client.h,recvEvent:161]"LocalsocketClient recvEvent EVENT_ERROR: uid:0, 
+path:(null), fd:239. Reconnect now."
+09-01 10:16:57.497 32073 32187 D nativeloader: Load 
+/data/app/~~2YOcgZGa2xByoON0K7tT1Q==/com.tencent.mm-8-b9Q6HDHAZAJwpvQFoGZA==/lib/arm64/libflutter.so using class 
+loader ns clns-11 
+(caller=/data/app/~~2YOcgZGa2xByoON0K7tT1Q==/com.tencent.mm-8-b9Q6HDHAZAJwpvQFoGZA==/base.apk!classes10.dex): ok
+09-01 10:16:57.505 32073 32187 V WCDB.JNIHelp: Registering com/tencent/wcdb/database/ChunkedCursorWindow natives
+09-01 10:16:57.509 32211 32211 D nativeloader: Configuring vendor-clns-10 for unbundled vendor apk 
+/vendor/framework/androidx.camera.extensions.impl.jar. target_sdk_version=35, uses_libraries=ALL, library_path=/data/ap
+p/~~2YOcgZGa2xByoON0K7tT1Q==/com.tencent.mm-8-b9Q6HDHAZAJwpvQFoGZA==/lib/arm64:/data/app/~~2YOcgZGa2xByoON0K7tT1Q==/com
+.tencent.mm-8-b9Q6HDHAZAJwpvQFoGZA==/base.apk!/lib/arm64-v8a:/data/app/~~2YOcgZGa2xByoON0K7tT1Q==/com.tencent.mm-8-b9Q6
+HDHAZAJwpvQFoGZA==/split_config.arm64_v8a.apk!/lib/arm64-v8a:/data/app/~~2YOcgZGa2xByoON0K7tT1Q==/com.tencent.mm-8-b9Q6
+HDHAZAJwpvQFoGZA==/split_config.en.apk!/lib/arm64-v8a:/data/app/~~2YOcgZGa2xByoON0K7tT1Q==/com.tencent.mm-8-b9Q6HDHAZAJ
+wpvQFoGZA==/split_config.xxhdpi.apk!/lib/arm64-v8a:/data/app/~~2YOcgZGa2xByoON0K7tT1Q==/com.tencent.mm-8-b9Q6HDHAZAJwpv
+QFoGZA==/split_delivery.apk!/lib/arm64-v8a:/data/app/~~2YOcgZGa2xByoON0K7tT1Q==/com.tencent.mm-8-b9Q6HDHAZAJwpvQFoGZA==
+/split_delivery.config.arm64_v8a.apk!/lib/arm64-v8a:/vendor/lib64, 
+permitted_path=/data:/mnt/expand:/data/user/0/com.tencent.mm:/vendor/li
+09-01 10:16:57.532 32211 32211 D nativeloader: Configuring clns-11 for other apk /data/app/~~2YOcgZGa2xByoON0K7tT1Q==/c
+om.tencent.mm-8-b9Q6HDHAZAJwpvQFoGZA==/base.apk:/data/app/~~2YOcgZGa2xByoON0K7tT1Q==/com.tencent.mm-8-b9Q6HDHAZAJwpvQFo
+GZA==/split_config.arm64_v8a.apk:/data/app/~~2YOcgZGa2xByoON0K7tT1Q==/com.tencent.mm-8-b9Q6HDHAZAJwpvQFoGZA==/split_con
+fig.en.apk:/data/app/~~2YOcgZGa2xByoON0K7tT1Q==/com.tencent.mm-8-b9Q6HDHAZAJwpvQFoGZA==/split_config.xxhdpi.apk:/data/a
+pp/~~2YOcgZGa2xByoON0K7tT1Q==/com.tencent.mm-8-b9Q6HDHAZAJwpvQFoGZA==/split_delivery.apk:/data/app/~~2YOcgZGa2xByoON0K7
+tT1Q==/com.tencent.mm-8-b9Q6HDHAZAJwpvQFoGZA==/split_delivery.config.arm64_v8a.apk. target_sdk_version=35, 
+uses_libraries=libcdsprpc.so:libOpenCL.so, library_path=/data/app/~~2YOcgZGa2xByoON0K7tT1Q==/com.tencent.mm-8-b9Q6HDHAZ
+AJwpvQFoGZA==/lib/arm64:/data/app/~~2YOcgZGa2xByoON0K7tT1Q==/com.tencent.mm-8-b9Q6HDHAZAJwpvQFoGZA==/base.apk!/lib/arm6
+4-v8a:/data/app/~~2YOcgZGa2xByoON0K7tT1Q==/com.tencent.mm-8-b9Q6HDHAZAJwpvQFoGZA==/split_config.arm64_v8a.apk!/lib/arm6
+4-v8a:/data
+09-01 10:16:57.550 32073 32147 I mars::stn: [longlink_connect_monitor.cc:269, NetworkChange]:longlink_progress network 
+change time: 71671938
+09-01 10:16:57.550 32073 32147 I mars::stn: [longlink_connect_monitor.cc:289, __IntervalConnect]:longlink_progress 
+next connect interval: 0, process active state: true, process foreground: false
+09-01 10:16:57.555 32073 32147 I mars::stn: [longlink_connect_monitor.cc:122, 
+__LongLinkStateToSystemLog]:longlink_progress longlink state: connect failed connect socket error, disconnected time: 
+71671944
+09-01 10:16:57.557 32073 32147 I mars::stn: [longlink_connect_monitor.cc:122, 
+__LongLinkStateToSystemLog]:longlink_progress longlink state: connecting time: 71671945
+09-01 10:16:57.600 32211 32211 I com.tencent.mm: AssetManager2(0x7af8c0edf8) locale list changing from [] to [en]
+09-01 10:16:57.601 32211 32211 I com.tencent.mm: AssetManager2(0x7af8c0edf8) locale list changing from [en] to [en-US]
+09-01 10:16:57.602  3494  5594 D PackageManager: set app 
+component=ComponentInfo{com.tencent.mm/androidx.work.impl.background.systemjob.SystemJobService} enabled state: 1 from 
+com.tencent.mm,uid=10441,pid=32211
+09-01 10:16:57.604 32211 32269 D nativeloader: Load 
+/data/app/~~2YOcgZGa2xByoON0K7tT1Q==/com.tencent.mm-8-b9Q6HDHAZAJwpvQFoGZA==/lib/arm64/libwechatxlog.so using class 
+loader ns clns-11 
+(caller=/data/app/~~2YOcgZGa2xByoON0K7tT1Q==/com.tencent.mm-8-b9Q6HDHAZAJwpvQFoGZA==/base.apk!classes10.dex): ok
+09-01 10:16:57.604 32211 32269 D jnicat  : cacheitem("java/lang/Throwable", "toString", "()Ljava/lang/String;", 1)
+09-01 10:16:57.604 32211 32269 D jnicat  : cacheitem("android/util/Log", "getStackTraceString", 
+"(Ljava/lang/Throwable;)Ljava/lang/String;", 2)
+09-01 10:16:57.604 32211 32269 D nativeloader: Load 
+/data/app/~~2YOcgZGa2xByoON0K7tT1Q==/com.tencent.mm-8-b9Q6HDHAZAJwpvQFoGZA==/lib/arm64/libmarscomm.so using class 
+loader ns clns-11 
+(caller=/data/app/~~2YOcgZGa2xByoON0K7tT1Q==/com.tencent.mm-8-b9Q6HDHAZAJwpvQFoGZA==/base.apk!classes10.dex): ok
+09-01 10:16:57.604 32211 32269 D jnicat  : cacheitem("java/lang/Throwable", "toString", "()Ljava/lang/String;", 1)
+09-01 10:16:57.604 32211 32269 D jnicat  : cacheitem("android/util/Log", "getStackTraceString", 
+"(Ljava/lang/Throwable;)Ljava/lang/String;", 2)
+09-01 10:16:57.605  3494  4272 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=8911, [ Capabilities: 
+INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10441 RequestorUid: 10441 RequestorPkg: 
+com.tencent.mm UnderlyingNetworks: Null] ]
+09-01 10:16:57.605  3494  4272 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=8911, [ 
+Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10441 RequestorUid: 10441 
+RequestorPkg: com.tencent.mm UnderlyingNetworks: Null] ]
+09-01 10:16:57.606  3494  4333 D ConnectivityService: NetReassign [8911 : null ΓåÆ 181] [c 5] [a 1] [i 2]
+09-01 10:16:57.606  3494  4272 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=8911, [ 
+Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10441 RequestorUid: 10441 
+RequestorPkg: com.tencent.mm UnderlyingNetworks: Null] ]
+09-01 10:16:57.606  3494  4272 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=8911, [ 
+Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10441 RequestorUid: 10441 
+RequestorPkg: com.tencent.mm UnderlyingNetworks: Null] ]
+09-01 10:16:57.606 32211 32211 I com.tencent.mm: AssetManager2(0x7af8c0edf8) locale list changing from [en-US] to [en]
+09-01 10:16:57.608  3494  4333 D ConnectivityService: NetReassign [no changes] [c 0] [a 1] [i 0]
+09-01 10:16:57.608 32211 32211 I com.tencent.mm: AssetManager2(0xb400007af8c0f758) locale list changing from [en-US] 
+to [en]
+09-01 10:16:57.612 32073 32239 I tencent.mm:push: Explicit concurrent mark compact GC freed 37MB AllocSpace bytes, 
+53(2188KB) LOS objects, 52% free, 7385KB/15MB, paused 941us,1.660ms total 64.275ms
+09-01 10:16:57.614  1972  4671 E CamX    : [ERROR][STATS_AF] camxcafioutil.cpp:5164 GetMiSegImageInfo() Meta Data is 
+NULL
+09-01 10:16:57.614  1972  4671 E CamX    : [ERROR][STATS_AF] camxcafioutil.cpp:5214 GetMiSegImageInfo() Failed to get 
+com.xiaomi.miSceneSeg
+09-01 10:16:57.614  1972  4669 E CamX    : [ERROR][HAL    ] camxsession.cpp:12929 ProcessMetabufferPendingQueue() 
+Pending Queue session OfflineReprocessForThirdPartyApp0 sequence old 122 new 122, FlushStatus 0, forceReleaseAll 0
+09-01 10:16:57.616  1972  4668 W ChiNode : [ WARN][HWCFG            ] camxchinodehwcfgmctfedummy.cpp:798 
+OverrideMCTFEFDCropData() RealtimeDefault0_MCTFE0 req 128 get CropWindow metadata fail NULL pointer
+09-01 10:16:57.616 32211 32211 D ResMonitorStub: The current process type is: third_party_app, process name is: 
+com.tencent.mm
+09-01 10:16:57.617 32211 32291 D ActivityThread: invoke error.
+09-01 10:16:57.617 32211 32291 E MiuiPreloadClassImpl: File does not exist: 
+/data/misc/profiles/ref/com.tencent.mm/start_preload_class.xml
+09-01 10:16:57.618  1902  6649 I vendor.qti.bluetooth@1.0-ibs_handler: ProcessIbsCmd: Received IBS_WAKE_IND: 0xFD
+09-01 10:16:57.618  1902  6649 D vendor.qti.bluetooth@1.0-ibs_handler: SerialClockVote: vote for UART CLK ON
+09-01 10:16:57.618  1902  6649 D vendor.qti.bluetooth@1.0-wake_lock: Acquire wakelock is acquired 
+09-01 10:16:57.618  1902  6649 I vendor.qti.bluetooth@1.0-ibs_handler: ProcessIbsCmd: Writing IBS_WAKE_ACK
+09-01 10:16:57.619  5003  6680 V ScanController: onScanResult() - eventType=0x1, addressType=1, 
+address=XX:XX:XX:XX:77:B9, primaryPhy=1, secondaryPhy=1, advertisingSid=0x1, txPower=127, rssi=-25, 
+periodicAdvInt=0x0, originalAddress=67:7B:9F:2E:77:B9
+09-01 10:16:57.619  5003  6680 V ScanController: Skipping client: permission=true matches=false
+09-01 10:16:57.619 32073 32239 W tencent.mm:push: Deferring native library unloading due to contention
+09-01 10:16:57.619  5003  6680 V ScanController: Legacy scan, non legacy result; skip.
+09-01 10:16:57.619  5003  6680 V ScanController: Skipping client: permission=true matches=false
+09-01 10:16:57.619  5003  6680 V ScanController: Legacy scan, non legacy result; skip.
+09-01 10:16:57.619  5003  6680 V ScanController: Legacy scan, non legacy result; skip.
+09-01 10:16:57.619  5003  6680 V ScanController: Skipping client: permission=true matches=false
+09-01 10:16:57.619  5003  6680 V ScanController: Legacy scan, non legacy result; skip.
+09-01 10:16:57.621  1972  4672 E CamX    : [ERROR][HAL    ] camxsession.cpp:12929 ProcessMetabufferPendingQueue() 
+Pending Queue session RealtimeDefault0 sequence old 124 new 124, FlushStatus 0, forceReleaseAll 0
+09-01 10:16:57.623  3494  3569 D Aurogon :  packageName = com.tencent.mm isAllowWakeUpList 
+09-01 10:16:57.629  1983  1983 I vendor.qti.hardware.servicetrackeraidl-service: bindService is called for service : 
+com.google.android.gms/.gcm.PushMessagingRegistrarProxy and for client com.tencent.mm
+09-01 10:16:57.629  1983  1983 I vendor.qti.hardware.servicetrackeraidl-service: total connections for service : 
+com.google.android.gms/.gcm.PushMessagingRegistrarProxyare :1
+09-01 10:16:57.629  1983  1983 I vendor.qti.hardware.servicetrackeraidl-service: total connections for client : 
+com.tencent.mmare :1
+09-01 10:16:57.634 32211 32211 I WindowExtensionsImpl: Initializing Window Extensions, vendor API level=9, activity 
+embedding enabled=true
+09-01 10:16:57.634 32211 32211 D WindowExtensionsImpl: WindowExtensionsImpl: com.tencent.mm isRunningOnPhone not 
+Projected
+09-01 10:16:57.637 32211 32307 I FA      : Collection disabled with firebase_analytics_collection_enabled=0
+09-01 10:16:57.638 32211 32307 I FA      : App measurement is starting up, version: 12451
+09-01 10:16:57.638 32211 32307 I FA      : To enable debug logging run: adb shell setprop log.tag.FA VERBOSE
+09-01 10:16:57.638 32211 32307 I FA      : To enable faster debug mode event logging run:
+09-01 10:16:57.638 32211 32307 I FA      :   adb shell setprop debug.firebase.analytics.app com.tencent.mm
+09-01 10:16:57.638 32211 32307 E FA      : Task exception on worker thread: java.lang.IllegalArgumentException: 
+com.tencent.mm: Targeting S+ (version 31 and above) requires that one of FLAG_IMMUTABLE or FLAG_MUTABLE be specified 
+when creating a PendingIntent.
+09-01 10:16:57.638 32211 32307 E FA      : Strongly consider using FLAG_IMMUTABLE, only use FLAG_MUTABLE if some 
+functionality depends on the PendingIntent being mutable, e.g. if it needs to be used with inline replies or bubbles.: 
+com.google.android.gms.internal.measurement.zzjn.zzek(SourceFile:25)
+09-01 10:16:57.638 32211 32294 D nativeloader: Load 
+/data/app/~~2YOcgZGa2xByoON0K7tT1Q==/com.tencent.mm-8-b9Q6HDHAZAJwpvQFoGZA==/lib/arm64/libvoipComm.so using class 
+loader ns clns-11 
+(caller=/data/app/~~2YOcgZGa2xByoON0K7tT1Q==/com.tencent.mm-8-b9Q6HDHAZAJwpvQFoGZA==/base.apk!classes10.dex): ok
+09-01 10:16:57.638 32211 32294 D jnicat  : cacheitem("java/lang/Throwable", "toString", "()Ljava/lang/String;", 1)
+09-01 10:16:57.638 32211 32294 D jnicat  : cacheitem("android/util/Log", "getStackTraceString", 
+"(Ljava/lang/Throwable;)Ljava/lang/String;", 2)
+09-01 10:16:57.641  1972  4669 E CamX    : [ERROR][HAL    ] camxsession.cpp:12929 ProcessMetabufferPendingQueue() 
+Pending Queue session OfflineReprocessForThirdPartyApp0 sequence old 123 new 123, FlushStatus 0, forceReleaseAll 0
+09-01 10:16:57.644 32211 32294 D nativeloader: Load 
+/data/app/~~2YOcgZGa2xByoON0K7tT1Q==/com.tencent.mm-8-b9Q6HDHAZAJwpvQFoGZA==/lib/arm64/libvoipCodec.so using class 
+loader ns clns-11 
+(caller=/data/app/~~2YOcgZGa2xByoON0K7tT1Q==/com.tencent.mm-8-b9Q6HDHAZAJwpvQFoGZA==/base.apk!classes10.dex): ok
+09-01 10:16:57.644 32211 32294 D jnicat  : cacheitem("java/lang/Throwable", "toString", "()Ljava/lang/String;", 1)
+09-01 10:16:57.644 32211 32294 D jnicat  : cacheitem("android/util/Log", "getStackTraceString", 
+"(Ljava/lang/Throwable;)Ljava/lang/String;", 2)
+09-01 10:16:57.647  3494  5608 W system_server: Large reply transaction of 606252 bytes, interface descriptor 
+android.content.pm.IPackageManager, code 3
+09-01 10:16:57.648  3494  5292 D FileUtils: Rounded bytes from 15741366272 to 16000000000
+09-01 10:16:57.649  1972  4671 E CamX    : [ERROR][STATS_AF] camxcafioutil.cpp:5164 GetMiSegImageInfo() Meta Data is 
+NULL
+09-01 10:16:57.649  1972  4671 E CamX    : [ERROR][STATS_AF] camxcafioutil.cpp:5214 GetMiSegImageInfo() Failed to get 
+com.xiaomi.miSceneSeg
+09-01 10:16:57.652  1972  4669 W ChiNode : [ WARN][HWCFG            ] camxchinodehwcfgmctfedummy.cpp:798 
+OverrideMCTFEFDCropData() RealtimeDefault0_MCTFE0 req 129 get CropWindow metadata fail NULL pointer
+09-01 10:16:57.655 32211 32211 W libc    : Access denied finding property "vendor.boostfwk.frameprefetcher"
+09-01 10:16:57.656  3494  4267 I MiuiNetworkPolicy: updateUidState uid = 10441, uidState = 10
+09-01 10:16:57.656 32211 32211 D FramePredict: FramePredict init: false
+09-01 10:16:57.659  1972  4667 E CamX    : [ERROR][HAL    ] camxsession.cpp:12929 ProcessMetabufferPendingQueue() 
+Pending Queue session RealtimeDefault0 sequence old 125 new 125, FlushStatus 0, forceReleaseAll 0
+09-01 10:16:57.659  3494  3569 I ActivityManager: unbindService com.android.server.am.ActiveServices@dafcd18 
+conn=android.os.BinderProxy@39aeec callingPid=32211
+09-01 10:16:57.660  1983  1983 I vendor.qti.hardware.servicetrackeraidl-service: unbindService is called for service : 
+com.google.android.gms/.gcm.PushMessagingRegistrarProxy and for client com.tencent.mm
+09-01 10:16:57.660  1983  1983 I vendor.qti.hardware.servicetrackeraidl-service: size of service connections for 
+service: com.google.android.gms/.gcm.PushMessagingRegistrarProxyafter removal is 0
+09-01 10:16:57.660  1983  1983 I vendor.qti.hardware.servicetrackeraidl-service: size of client connections for 
+client: com.tencent.mmafter removal is 0
+09-01 10:16:57.660  1983  1983 I vendor.qti.hardware.servicetrackeraidl-service: destroyService is called for service 
+: com.google.android.gms/.gcm.PushMessagingRegistrarProxy
+09-01 10:16:57.669 32073 32117 I tencent.mm:push: Explicit concurrent mark compact GC freed 848KB AllocSpace bytes, 
+4(80KB) LOS objects, 52% free, 7345KB/15MB, paused 1.186ms,1.382ms total 43.209ms
+09-01 10:16:57.674 32073 32117 W tencent.mm:push: Deferring native library unloading due to contention
+09-01 10:16:57.676 32211 32294 D nativeloader: Load 
+/data/app/~~2YOcgZGa2xByoON0K7tT1Q==/com.tencent.mm-8-b9Q6HDHAZAJwpvQFoGZA==/lib/arm64/libkinda_android.so using class 
+loader ns clns-11 
+(caller=/data/app/~~2YOcgZGa2xByoON0K7tT1Q==/com.tencent.mm-8-b9Q6HDHAZAJwpvQFoGZA==/base.apk!classes10.dex): ok
+09-01 10:16:57.676 32211 32294 D [KindaLib] JniHelper: jniInit
+09-01 10:16:57.678 32211 32294 D [KindaLib] JniHelper: register_constructor_proxy_method
+09-01 10:16:57.679 32211 32292 D nativeloader: Load 
+/data/app/~~2YOcgZGa2xByoON0K7tT1Q==/com.tencent.mm-8-b9Q6HDHAZAJwpvQFoGZA==/lib/arm64/libwechatbase.so using class 
+loader ns clns-11 
+(caller=/data/app/~~2YOcgZGa2xByoON0K7tT1Q==/com.tencent.mm-8-b9Q6HDHAZAJwpvQFoGZA==/base.apk!classes10.dex): ok
+09-01 10:16:57.680  3494  3569 W JobScheduler.JobStatus: Exempted app one.aml.store considered buggy
+09-01 10:16:57.680  3494  3569 W JobScheduler.JobStatus: Exempted app one.aml.store considered buggy
+09-01 10:16:57.680  1972  4671 E CamX    : [ERROR][STATS_AF] camxcafioutil.cpp:5164 GetMiSegImageInfo() Meta Data is 
+NULL
+09-01 10:16:57.680  1972  4671 E CamX    : [ERROR][STATS_AF] camxcafioutil.cpp:5214 GetMiSegImageInfo() Failed to get 
+com.xiaomi.miSceneSeg
+09-01 10:16:57.682 32211 32292 D jnicat  : cacheitem("java/lang/Throwable", "toString", "()Ljava/lang/String;", 1)
+09-01 10:16:57.682 32211 32292 D jnicat  : cacheitem("android/util/Log", "getStackTraceString", 
+"(Ljava/lang/Throwable;)Ljava/lang/String;", 2)
+09-01 10:16:57.683 32211 32297 D nativeloader: Load 
+/data/app/~~2YOcgZGa2xByoON0K7tT1Q==/com.tencent.mm-8-b9Q6HDHAZAJwpvQFoGZA==/lib/arm64/libWCDB.so using class loader 
+ns clns-11 
+(caller=/data/app/~~2YOcgZGa2xByoON0K7tT1Q==/com.tencent.mm-8-b9Q6HDHAZAJwpvQFoGZA==/base.apk!classes10.dex): ok
+09-01 10:16:57.683  1972  4668 W ChiNode : [ WARN][HWCFG            ] camxchinodehwcfgmctfedummy.cpp:798 
+OverrideMCTFEFDCropData() RealtimeDefault0_MCTFE0 req 130 get CropWindow metadata fail NULL pointer
+09-01 10:16:57.683 32211 32297 V WCDB.JNIHelp: Registering com/tencent/wcdb/CursorWindow natives
+09-01 10:16:57.683 32211 32297 V WCDB.JNIHelp: Registering com/tencent/wcdb/database/ChunkedCursorWindow natives
+09-01 10:16:57.683 32211 32297 V WCDB.JNIHelp: Registering com/tencent/wcdb/database/SQLiteAsyncQuery natives
+09-01 10:16:57.683 32211 32297 V WCDB.JNIHelp: Registering com/tencent/wcdb/database/SQLiteDebug natives
+09-01 10:16:57.683 32211 32297 V WCDB.JNIHelp: Registering com/tencent/wcdb/database/SQLiteDirectQuery natives
+09-01 10:16:57.683 32211 32297 V WCDB.JNIHelp: Registering com/tencent/wcdb/extension/fts/MMFtsTokenizer natives
+09-01 10:16:57.683 32211 32297 V WCDB.JNIHelp: Registering com/tencent/wcdb/FileUtils natives
+09-01 10:16:57.683 32211 32297 V WCDB.JNIHelp: Registering com/tencent/wcdb/repair/BackupKit natives
+09-01 10:16:57.683 32211 32297 V WCDB.JNIHelp: Registering com/tencent/wcdb/repair/RecoverKit natives
+09-01 10:16:57.683 32211 32297 V WCDB.JNIHelp: Registering com/tencent/wcdb/repair/DBDumpUtil natives
+09-01 10:16:57.683 32211 32297 V WCDB.JNIHelp: Registering com/tencent/wcdb/repair/RepairKit$RepairCursor natives
+09-01 10:16:57.684 32211 32297 V WCDB.JNIHelp: Registering com/tencent/wcdb/support/Log natives
+09-01 10:16:57.684 32211 32297 V WCDB.JNIHelp: Registering com/tencent/wcdb/database/SQLiteGlobal natives
+09-01 10:16:57.685 32211 32323 D nativeloader: Load 
+/data/app/~~2YOcgZGa2xByoON0K7tT1Q==/com.tencent.mm-8-b9Q6HDHAZAJwpvQFoGZA==/lib/arm64/libNLog.so using class loader 
+ns clns-11 
+(caller=/data/app/~~2YOcgZGa2xByoON0K7tT1Q==/com.tencent.mm-8-b9Q6HDHAZAJwpvQFoGZA==/base.apk!classes10.dex): ok
+09-01 10:16:57.685 32211 32323 I NLog    : Load NLog 1.3
+09-01 10:16:57.685  3494  3569 D PackageManager: set app 
+component=ComponentInfo{com.tencent.mm/androidx.work.impl.background.systemalarm.RescheduleReceiver} enabled state: 1 
+from com.tencent.mm,uid=10441,pid=32211
+09-01 10:16:57.686 32211 32321 D CompatChangeReporter: Compat change id reported: 311402873; UID 10441; state: ENABLED
+09-01 10:16:57.686 32211 32321 D CompatChangeReporter: Compat change id reported: 323349338; UID 10441; state: ENABLED
+09-01 10:16:57.687  3494  3569 D CompatChangeReporter: Compat change id reported: 311402873; UID 10441; state: ENABLED
+09-01 10:16:57.687  3494  3569 D CompatChangeReporter: Compat change id reported: 323349338; UID 10441; state: ENABLED
+09-01 10:16:57.688 32211 32297 W libc    : Access denied finding property "qemu.hw.mainkeys"
+09-01 10:16:57.689  1972  4668 E CamX    : [ERROR][HAL    ] camxsession.cpp:12929 ProcessMetabufferPendingQueue() 
+Pending Queue session RealtimeDefault0 sequence old 126 new 126, FlushStatus 0, forceReleaseAll 0
+09-01 10:16:57.692  1983  1983 I vendor.qti.hardware.servicetrackeraidl-service: bindService is called for service : 
+com.tencent.mm/.service.ProcessService$MMProcessService and for client com.tencent.mm
+09-01 10:16:57.692  1983  1983 I vendor.qti.hardware.servicetrackeraidl-service: total connections for service : 
+com.tencent.mm/.service.ProcessService$MMProcessServiceare :2
+09-01 10:16:57.692  1983  1983 I vendor.qti.hardware.servicetrackeraidl-service: total connections for client : 
+com.tencent.mmare :1
+09-01 10:16:57.694 29544 31763 D AirGrab : frame 320x240 hands=0 gaze=false look=null in=false
+09-01 10:16:57.696  1972  4666 E CamX    : [ERROR][HAL    ] camxsession.cpp:12929 ProcessMetabufferPendingQueue() 
+Pending Queue session OfflineReprocessForThirdPartyApp0 sequence old 124 new 124, FlushStatus 0, forceReleaseAll 0
+09-01 10:16:57.697  1902  6649 I vendor.qti.bluetooth@1.0-ibs_handler: ProcessIbsCmd: Received IBS_SLEEP_IND: 0xFE
+09-01 10:16:57.697  1902  6649 D vendor.qti.bluetooth@1.0-ibs_handler: SerialClockVote: vote for UART CLK OFF
+09-01 10:16:57.733 32073 32187 I feat_flutter_common: ::JNI_OnLoad of feat_flutter_common AFF_ALL_IN_ONE_SO_MODE=true
+09-01 10:16:57.733 32073 32187 I feat_flutter_common: feat_flutter_common_jni_register default entry
+09-01 10:16:57.733 32073 32187 I iam_flutter_container: ::JNI_OnLoad of iam_flutter_container 
+AFF_ALL_IN_ONE_SO_MODE=true
+09-01 10:16:57.733 32073 32187 I iam_flutter_container: iam_flutter_container_jni_register default entry
+09-01 10:16:59.115 29544 31763 D AirGrab : frame 320x240 hands=0 gaze=false look=null in=false
+09-01 10:16:59.583 32359 32359 W ip      : type=1400 audit(0.0:143748): avc:  denied  { bind } for  
+scontext=u:r:untrusted_app:s0:c185,c257,c512,c768 tcontext=u:r:untrusted_app:s0:c185,c257,c512,c768 
+tclass=netlink_route_socket permissive=0 bug=b/155595000 app=com.tencent.mm
+09-01 10:17:00.022  5455  5455 D NotificationHeaderExpandController: onExpansionChanged: progress =  0.0
+09-01 10:17:00.024  5455  5455 D NotificationHeaderExpandController: onExpansionChanged: progress =  0.0
+09-01 10:17:00.028  5455  5455 D NotificationHeaderExpandController: onExpansionChanged: progress =  0.0
+09-01 10:17:00.545 29544 31763 D AirGrab : frame 320x240 hands=0 gaze=false look=null in=false
+09-01 10:17:00.940 32073 32147 I mars::stn: [longlink_connect_monitor.cc:122, 
+__LongLinkStateToSystemLog]:longlink_progress longlink state: connected time: 71675328
+09-01 10:17:00.953 32073 32250 I mars::stn: [longlink_connect_monitor.cc:538, OnHeartbeatAlarmSet]:longlink_progress 
+on_heartbeat_set, time: 71675342, time interval:210000
+09-01 10:17:00.956 32073 32250 I mars::stn: [longlink_connect_monitor.cc:538, OnHeartbeatAlarmSet]:longlink_progress 
+on_heartbeat_set, time: 71675345, time interval:210000
+09-01 10:17:01.080  2758  3080 I Camera2ClientBase: ~Camera2ClientBase: Client object's dtor for Camera Id 1 
+completed. Client was: one.aml.gallery (PID 29544, UID 10489)
+09-01 10:17:01.548  3113  4417 I libsensor-boledalgo: dbv:4292,lux:570.5,cct:5847.0,hsv:-1.0,CWB 
+R:1327.9,G:1117.6,B:744.3Event C:12130.8,R:10056.8,G:5676.2,B:22165.0Cali C:56.9,R:42.6,G:15.4,B:63.5, DC:1
+09-01 10:17:01.678 29544 29544 I flutter : AIRGRAB frame shape=none in=false look=false att=0.00 
+hud=AirGrabHud.listening phase=idle
+09-01 10:17:01.946 29544 31763 D AirGrab : frame 320x240 hands=0 gaze=false look=null in=false
+09-01 10:17:02.169  3494  4333 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+09-01 10:17:02.171  3494  4333 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+09-01 10:17:02.171  3494  4333 D InetDiagMessage: Destroyed live tcp sockets for uids={10362} in 4ms
+09-01 10:17:02.173  3494  4333 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+09-01 10:17:02.175  3494  4333 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+09-01 10:17:02.175  3494  4333 D InetDiagMessage: Destroyed live tcp sockets for uids={20362} in 4ms
+09-01 10:17:02.865 32211 32376 I chromium: [32376:0901/101702.865619:INFO:socket_impl.cc(157)] andromeda init, build 
+time: Apr 27 2026,07:50:33
+09-01 10:17:02.865 32211 32376 I chromium: [32376:0901/101702.865710:INFO:socket_impl.cc(158)] default supported QUIC 
+versions: RFCv1
+09-01 10:17:02.865 32211 32376 I chromium: [32376:0901/101702.865759:INFO:socket_impl.cc(173)]  pipe fd[0] 260, fd[1] 
+261
+09-01 10:17:02.900 32211 32375 D nativeloader: Load 
+/data/app/~~2YOcgZGa2xByoON0K7tT1Q==/com.tencent.mm-8-b9Q6HDHAZAJwpvQFoGZA==/lib/arm64/libflutter.so using class 
+loader ns clns-11 
+(caller=/data/app/~~2YOcgZGa2xByoON0K7tT1Q==/com.tencent.mm-8-b9Q6HDHAZAJwpvQFoGZA==/base.apk!classes10.dex): ok
+09-01 10:17:02.912 32211 32401 I flutter : 
+[INFO:/data/landun/workspace/wxa_lite_app/third_party/luggage/fml/message_loop.cc(31)] create MessageLoop for current 
+thread
+09-01 10:17:02.913 32211 32402 I flutter : 
+[INFO:/data/landun/workspace/wxa_lite_app/third_party/luggage/fml/message_loop.cc(31)] create MessageLoop for current 
+thread
+09-01 10:17:02.950  2758  4165 I AttributionAndPermissionUtils: checkPermission (forDataDelivery 0 startDataDelivery 
+0): Permission hard denied for client attribution [uid 10441, pid 32211, packageName "<unknown>"]
+09-01 10:17:02.962  2758  4165 I AttributionAndPermissionUtils: checkPermission (forDataDelivery 0 startDataDelivery 
+0): Permission hard denied for client attribution [uid 10441, pid 32211, packageName "<unknown>"]
+09-01 10:17:02.962  2758  4165 I AttributionAndPermissionUtils: checkPermission (forDataDelivery 0 startDataDelivery 
+0): Permission hard denied for client attribution [uid 10441, pid 32211, packageName "<unknown>"]
+09-01 10:17:02.962  2758  4165 I AttributionAndPermissionUtils: checkPermission (forDataDelivery 0 startDataDelivery 
+0): Permission hard denied for client attribution [uid 10441, pid 32211, packageName "<unknown>"]
+09-01 10:17:03.014 32430 32430 W wfdhdcphalservice: libminijail[32430]: allowing syscall: socket
+09-01 10:17:03.081 32211 32378 I feat_flutter_common: ::JNI_OnLoad of feat_flutter_common AFF_ALL_IN_ONE_SO_MODE=true
+09-01 10:17:03.081 32211 32378 I feat_flutter_common: feat_flutter_common_jni_register default entry
+09-01 10:17:03.082 32211 32378 I iam_flutter_container: ::JNI_OnLoad of iam_flutter_container 
+AFF_ALL_IN_ONE_SO_MODE=true
+09-01 10:17:03.082 32211 32378 I iam_flutter_container: iam_flutter_container_jni_register default entry
+09-01 10:17:03.104  2758  3080 I AttributionAndPermissionUtils: checkPermission (forDataDelivery 0 startDataDelivery 
+0): Permission hard denied for client attribution [uid 10441, pid 32211, packageName "<unknown>"]
+09-01 10:17:03.104  2758 13536 I AttributionAndPermissionUtils: checkPermission (forDataDelivery 0 startDataDelivery 
+0): Permission hard denied for client attribution [uid 10441, pid 32211, packageName "<unknown>"]
+09-01 10:17:03.104  2758 13536 I AttributionAndPermissionUtils: checkPermission (forDataDelivery 0 startDataDelivery 
+0): Permission hard denied for client attribution [uid 10441, pid 32211, packageName "<unknown>"]
+09-01 10:17:03.104  2758 13536 I AttributionAndPermissionUtils: checkPermission (forDataDelivery 0 startDataDelivery 
+0): Permission hard denied for client attribution [uid 10441, pid 32211, packageName "<unknown>"]
+09-01 10:17:03.105  2758 13536 I AttributionAndPermissionUtils: checkPermission (forDataDelivery 0 startDataDelivery 
+0): Permission hard denied for client attribution [uid 10441, pid 32211, packageName "<unknown>"]
+09-01 10:17:03.105  2758 13536 I AttributionAndPermissionUtils: checkPermission (forDataDelivery 0 startDataDelivery 
+0): Permission hard denied for client attribution [uid 10441, pid 32211, packageName "<unknown>"]
+09-01 10:17:03.105  2758 13536 I AttributionAndPermissionUtils: checkPermission (forDataDelivery 0 startDataDelivery 
+0): Permission hard denied for client attribution [uid 10441, pid 32211, packageName "<unknown>"]
+09-01 10:17:03.105  2758 13536 I AttributionAndPermissionUtils: checkPermission (forDataDelivery 0 startDataDelivery 
+0): Permission hard denied for client attribution [uid 10441, pid 32211, packageName "<unknown>"]
+09-01 10:17:03.150 32211 32441 I flutter : 
+[INFO:/data/landun/workspace/wxa_lite_app/third_party/luggage/fml/message_loop.cc(31)] create MessageLoop for current 
+thread
+09-01 10:17:03.156 32211 32442 I flutter : 
+[INFO:/data/landun/workspace/wxa_lite_app/third_party/luggage/fml/message_loop.cc(31)] create MessageLoop for current 
+thread
+09-01 10:17:03.162 32211 32446 I flutter : 
+[INFO:/data/landun/workspace/wxa_lite_app/third_party/luggage/fml/message_loop.cc(31)] create MessageLoop for current 
+thread
+09-01 10:17:03.246 32211 32380 W HARDCODER: [localsocket.h,uninit:218]"uninit, pipe:[0,0], m_fd:0, queue:0, flag:1"
+09-01 10:17:03.246 32211 32380 D HARDCODER: [localsocket.h,createSocket:252]"createSocket, localPath: 
+com.tencent.mm.hardcoder.client.sock, remotePath: miui_booster"
+09-01 10:17:03.246 32211 32380 W HARDCODER: [localsocket.h,createSocket:313]"createSocket, connect socket, ret:0, 
+local:com.tencent.mm.hardcoder.client.sock, remote:miui_booster"
+09-01 10:17:03.246 32211 32380 W HARDCODER: [localsocket.h,createSocket:355]"create ClientProtocal socket:421 
+local:com.tencent.mm.hardcoder.client.sock remote:miui_booster"
+09-01 10:17:03.248 32211 32455 D HARDCODER: [localsocket.h,loop:128]"loop, m_fd:421, maxfd:421, isServer:0"
+09-01 10:17:03.248 32211 32455 E HARDCODER: [localsocket.h,loop:201]"loop, recv error, fd:421, ret:0, errno:0"
+09-01 10:17:03.248 32211 32455 E HARDCODER: [client.h,recvEvent:161]"LocalsocketClient recvEvent EVENT_ERROR: uid:0, 
+path:(null), fd:421. Reconnect now."
+09-01 10:17:03.255 32211 32455 D HARDCODER: [localsocket.h,loop:185]"loop, poll success, revents&POLLIN:1, read pipe 
+ret:4"
+09-01 10:17:03.255 32211 32455 D HARDCODER: [localsocket.h,checkCanWrite:63]"checkCanWrite poll ret:1 
+revent&POLLOUT:4, fd:421"
+09-01 10:17:03.255 32211 32455 E HARDCODER: [localsocket.h,loop:139]"loop, send failed, fd:421, m_fd:421"
+09-01 10:17:03.255 32211 32455 E HARDCODER: [client.h,recvEvent:161]"LocalsocketClient recvEvent EVENT_ERROR: uid:0, 
+path:(null), fd:421. Reconnect now."
+09-01 10:17:03.255 32211 32455 W HARDCODER: [localsocket.h,uninit:218]"uninit, pipe:[418,419], m_fd:421, queue:1, 
+flag:-1"
+09-01 10:17:03.255 32211 32455 W HARDCODER: [client.h,localsocketClientThread:269]"localsocketClientThread finish. 
+tid:32455"
+09-01 10:17:03.290 29544 31763 D AirGrab : frame 320x240 hands=0 gaze=false look=null in=false
+09-01 10:17:03.539  3494  3634 I ThermalObserver: Gallery hdr is disable by thermal.
+09-01 10:17:03.544 32211 32211 D [KindaLib] JniHelper: map_interface_default_constructor _classname  
+com.tencent.kinda.framework.widget.base.MMKProgressDialogImpl _interface KProgressDialog
+09-01 10:17:03.547 32211 32211 D [KindaLib] JniHelper: map_interface_default_constructor _classname  
+com.tencent.kinda.framework.app.KTransferPayServiceImpl _interface KTransferPayService
+09-01 10:17:03.584 32211 32501 D skia    : [SkFontMgr Android Parser] 
+/data/user/0/com.tencent.mm/code_cache/flutter_2512BPNDAG/com.tencent.mm/flutter_custom_fonts2.xml:1:0 error 3: no 
+element found.
+09-01 10:17:03.685 32073 32250 I mars::stn: [longlink_connect_monitor.cc:538, OnHeartbeatAlarmSet]:longlink_progress 
+on_heartbeat_set, time: 71678074, time interval:210000
+09-01 10:17:03.898 32073 32250 I mars::stn: [longlink_connect_monitor.cc:538, OnHeartbeatAlarmSet]:longlink_progress 
+on_heartbeat_set, time: 71678287, time interval:210000
+09-01 10:17:04.658 29544 31763 D AirGrab : frame 320x240 hands=0 gaze=false look=null in=false
+09-01 10:17:05.182  3113  4417 I libsensor-boledalgo: dbv:4292,lux:577.6,cct:5901.9,hsv:-1.0,CWB 
+R:1327.9,G:1117.6,B:744.3Event C:12275.7,R:10140.5,G:5727.1,B:22359.6Cali C:56.9,R:42.6,G:15.4,B:63.5, DC:1
+09-01 10:17:05.301 32211 32533 I mars::cdn: [connection_factory.cc:2143, __ReorderIPv6Address]:TCP ipv4 move ahead 
+(ipstack 1 reason 4) 1:43.152.186.131:80|
+09-01 10:17:05.717 29544 29544 I flutter : AIRGRAB frame shape=none in=false look=false att=0.00 
+hud=AirGrabHud.listening phase=idle
+09-01 10:17:05.997 29544 31763 D AirGrab : frame 320x240 hands=0 gaze=false look=null in=false
+09-01 10:17:06.015 32544 32544 W ip      : type=1400 audit(0.0:143769): avc:  denied  { bind } for  
+scontext=u:r:untrusted_app:s0:c185,c257,c512,c768 tcontext=u:r:untrusted_app:s0:c185,c257,c512,c768 
+tclass=netlink_route_socket permissive=0 bug=b/155595000
+09-01 10:17:06.026 32073 32147 I mars::stn: [longlink_connect_monitor.cc:122, 
+__LongLinkStateToSystemLog]:longlink_progress longlink state: disconnect reason user disconnect, disconnected time: 
+71680414
+09-01 10:17:06.028 32073 32147 I mars::stn: [longlink_connect_monitor.cc:122, 
+__LongLinkStateToSystemLog]:longlink_progress longlink state: connecting time: 71680416
+09-01 10:17:06.139 32073 32147 I mars::stn: [longlink_connect_monitor.cc:289, __IntervalConnect]:longlink_progress 
+next connect interval: 30000, process active state: true, process foreground: false
+09-01 10:17:06.146 32073 32147 I mars::stn: [longlink_connect_monitor.cc:122, 
+__LongLinkStateToSystemLog]:longlink_progress longlink state: connect failed connect socket error, disconnected time: 
+71680534
+09-01 10:17:06.149 32073 32147 I mars::stn: [longlink_connect_monitor.cc:122, 
+__LongLinkStateToSystemLog]:longlink_progress longlink state: connecting time: 71680537
+09-01 10:17:06.349 32211 32533 I mars::cdn: [connection_factory.cc:905, _GetOrCreateTCPConnection]:cdntask 1 create 
+conn 0x796ce67528(606)@TCP
+09-01 10:17:06.349 32211 32533 I mars::cdn: [taskbase.cc:1630, OnMainConnectionEnstablished]:cdntask 1 connect ok 
+43.152.186.131:80 *0x796ce67528(606)@TCP* source NEW overvpn false, prev addr:0.0.0.0:0, proxyaddr:0.0.0.0:0, 
+cost:(1045,1046)
+09-01 10:17:06.580 17059 17485 I lyra-conn-phys: PhysConnHandler::SendPayload:137 phys_conn_id=48E4BD74, 
+device_id=53AB8D62, medium_type=100, options={type=1(physical), timeout=10000, restrict=1/1}, data={hash=303418985, 
+len=15}
+09-01 10:17:06.703 17059 17485 I lyra-conn-phys: PhysConnHandler::SendPayload:188 finish, phys_conn_id=48E4BD74, 
+data={hash=303418985, len=15}, code=0, msg=success
+09-01 10:17:06.703 17059 17485 I lyra-conn-phys: PhysConnHandler::SendPayload:137 phys_conn_id=48E4BD74, 
+device_id=53AB8D62, medium_type=100, options={type=1(physical), timeout=10000, restrict=1/1}, data={hash=539289787, 
+len=20}
+09-01 10:17:06.703 17059 17577 I lyra-mpt: MiplayTransportSession::CreateKcpSession:198 session=63713 [QOS] reason=2, 
+srtt=98, min/avg/max=122/122/122, windows=1/0, block_tm=0, throughput=401792
+09-01 10:17:06.791 17059 17485 I lyra-conn-phys: PhysConnHandler::SendPayload:188 finish, phys_conn_id=48E4BD74, 
+data={hash=539289787, len=20}, code=0, msg=success
+09-01 10:17:07.334 29544 31763 D AirGrab : frame 320x240 hands=0 gaze=false look=null in=false
+09-01 10:17:07.601  1972  4668 W ChiNode : [ WARN][HWCFG            ] camxchinodehwcfgmctfedummy.cpp:798 
+OverrideMCTFEFDCropData() RealtimeDefault0_MCTFE0 req 428 get CropWindow metadata fail NULL pointer
+09-01 10:17:07.606  1972  4672 E CamX    : [ERROR][HAL    ] camxsession.cpp:12929 ProcessMetabufferPendingQueue() 
+Pending Queue session RealtimeDefault0 sequence old 424 new 424, FlushStatus 0, forceReleaseAll 0
+09-01 10:17:07.612  1972  4671 E CamX    : [ERROR][HAL    ] camxsession.cpp:12929 ProcessMetabufferPendingQueue() 
+Pending Queue session OfflineReprocessForThirdPartyApp0 sequence old 422 new 422, FlushStatus 0, forceReleaseAll 0
+09-01 10:17:07.632  1972  4669 E CamX    : [ERROR][STATS_AF] camxcafioutil.cpp:5164 GetMiSegImageInfo() Meta Data is 
+NULL
+09-01 10:17:07.632  1972  4669 E CamX    : [ERROR][STATS_AF] camxcafioutil.cpp:5214 GetMiSegImageInfo() Failed to get 
+com.xiaomi.miSceneSeg
+09-01 10:17:07.633  1972  4672 E CamX    : [ERROR][HAL    ] camxsession.cpp:12929 ProcessMetabufferPendingQueue() 
+Pending Queue session OfflineReprocessForThirdPartyApp0 sequence old 423 new 423, FlushStatus 0, forceReleaseAll 0
+09-01 10:17:07.640  1972  4672 W ChiNode : [ WARN][HWCFG            ] camxchinodehwcfgmctfedummy.cpp:798 
+OverrideMCTFEFDCropData() RealtimeDefault0_MCTFE0 req 429 get CropWindow metadata fail NULL pointer
+09-01 10:17:07.641  1972  4668 E CamX    : [ERROR][HAL    ] camxsession.cpp:12929 ProcessMetabufferPendingQueue() 
+Pending Queue session RealtimeDefault0 sequence old 425 new 425, FlushStatus 0, forceReleaseAll 0
+09-01 10:17:07.665  1972  4667 E CamX    : [ERROR][STATS_AF] camxcafioutil.cpp:5164 GetMiSegImageInfo() Meta Data is 
+NULL
+09-01 10:17:07.665  1972  4667 E CamX    : [ERROR][STATS_AF] camxcafioutil.cpp:5214 GetMiSegImageInfo() Failed to get 
+com.xiaomi.miSceneSeg
+09-01 10:17:07.668  1972  4669 W ChiNode : [ WARN][HWCFG            ] camxchinodehwcfgmctfedummy.cpp:798 
+OverrideMCTFEFDCropData() RealtimeDefault0_MCTFE0 req 430 get CropWindow metadata fail NULL pointer
+09-01 10:17:07.670  1972  4671 E CamX    : [ERROR][HAL    ] camxsession.cpp:12929 ProcessMetabufferPendingQueue() 
+Pending Queue session OfflineReprocessForThirdPartyApp0 sequence old 424 new 424, FlushStatus 0, forceReleaseAll 0
+09-01 10:17:07.674  1972  4669 E CamX    : [ERROR][HAL    ] camxsession.cpp:12929 ProcessMetabufferPendingQueue() 
+Pending Queue session RealtimeDefault0 sequence old 426 new 426, FlushStatus 0, forceReleaseAll 0
+09-01 10:17:07.698  1972  4672 E CamX    : [ERROR][STATS_AF] camxcafioutil.cpp:5164 GetMiSegImageInfo() Meta Data is 
+NULL
+09-01 10:17:07.698  1972  4672 E CamX    : [ERROR][STATS_AF] camxcafioutil.cpp:5214 GetMiSegImageInfo() Failed to get 
+com.xiaomi.miSceneSeg
+09-01 10:17:07.885  3494  4924 D SSRU-CpuResourceTracker: [deal]doCpuMonitor:AppCpuState{uid=10419, 
+pkgName='com.nemoholding.android.rubi', usages=0.024, duringTime=120237, details={com.nemoholding.android.rubi=0.024}, 
+state=0, stateUpdateTime={}, restricter=1}
+09-01 10:17:07.885  3494  4924 D SSRU-CpuResourceTracker: [deal]doCpuMonitor:AppCpuState{uid=10489, 
+pkgName='one.aml.gallery', usages=2.731, duringTime=360545, details={one.aml.gallery=2.731}, state=1, 
+stateUpdateTime={1=65755484}, restricter=0}
+09-01 10:17:08.024 32211 32580 I mars::cdn: [connection_factory.cc:2143, __ReorderIPv6Address]:TCP ipv4 move ahead 
+(ipstack 1 reason 4) 1:43.152.186.131:80|
+09-01 10:17:08.175 32073 32147 I mars::stn: [longlink_connect_monitor.cc:122, 
+__LongLinkStateToSystemLog]:longlink_progress longlink state: connected time: 71682564
+09-01 10:17:08.176 32211 32580 I mars::cdn: [connection_factory.cc:905, _GetOrCreateTCPConnection]:cdntask 2 create 
+conn 0x796a26c528(606)@TCP
+09-01 10:17:08.176 32211 32580 I mars::cdn: [taskbase.cc:1630, OnMainConnectionEnstablished]:cdntask 2 connect ok 
+43.152.186.131:80 *0x796a26c528(606)@TCP* source NEW overvpn false, prev addr:0.0.0.0:0, proxyaddr:0.0.0.0:0, 
+cost:(150,151)
+09-01 10:17:08.183 32073 32555 I mars::stn: [longlink_connect_monitor.cc:538, OnHeartbeatAlarmSet]:longlink_progress 
+on_heartbeat_set, time: 71682571, time interval:210000
+09-01 10:17:08.184 32073 32555 I mars::stn: [longlink_connect_monitor.cc:538, OnHeartbeatAlarmSet]:longlink_progress 
+on_heartbeat_set, time: 71682572, time interval:210000
+09-01 10:17:08.196 32073 32555 I mars::stn: [longlink_connect_monitor.cc:538, OnHeartbeatAlarmSet]:longlink_progress 
+on_heartbeat_set, time: 71682584, time interval:210000
+09-01 10:17:08.661 29544 31763 D AirGrab : frame 320x240 hands=0 gaze=false look=null in=false
+09-01 10:17:08.719 32073 32555 I mars::stn: [longlink_connect_monitor.cc:538, OnHeartbeatAlarmSet]:longlink_progress 
+on_heartbeat_set, time: 71683108, time interval:210000
+09-01 10:17:08.772 13265 13265 I SLM-Slad-iptablesManager: SEND SLA NDC COMMAND - PASS  
+/system/bin/iptables-wrapper-1.0 -w -t mangle -A qcom_SLA -p tcp -m state --state NEW -m statistic --mode random 
+--probability 0.800000 -j qcom_fw_wlan0
+09-01 10:17:08.790 13265 13265 I SLM-Slad-iptablesManager: SEND SLA NDC COMMAND - PASS  
+/system/bin/iptables-wrapper-1.0 -w -t mangle -A qcom_SLA -p tcp -m state --state NEW -m statistic --mode random 
+--probability 1.000000 -j qcom_fw_wlan1_wrapper
+09-01 10:17:08.809 13265 13265 I SLM-Slad-iptablesManager: SEND SLA NDC COMMAND - PASS  
+/system/bin/iptables-wrapper-1.0 -w -t mangle -A qcom_SLA -p tcp -m state --state NEW -m statistic --mode random 
+--probability 0.000000 -j qcom_fw_rmnet_data1_wrapper
+09-01 10:17:09.797 29544 29544 I flutter : AIRGRAB frame shape=none in=false look=false att=0.00 
+hud=AirGrabHud.listening phase=idle
+09-01 10:17:09.848 13265 13265 I SLM-Slad-iptablesManager: SEND SLA NDC COMMAND - PASS  
+/system/bin/iptables-wrapper-1.0 -w -t mangle -A qcom_SLA -p tcp -m state --state NEW -m statistic --mode random 
+--probability 0.064250 -j qcom_fw_wlan0
+09-01 10:17:09.870 13265 13265 I SLM-Slad-iptablesManager: SEND SLA NDC COMMAND - PASS  
+/system/bin/iptables-wrapper-1.0 -w -t mangle -A qcom_SLA -p tcp -m state --state NEW -m statistic --mode random 
+--probability 0.500000 -j qcom_fw_wlan1_wrapper
+09-01 10:17:09.893 13265 13265 I SLM-Slad-iptablesManager: SEND SLA NDC COMMAND - PASS  
+/system/bin/iptables-wrapper-1.0 -w -t mangle -A qcom_SLA -p tcp -m state --state NEW -m statistic --mode random 
+--probability 1.000000 -j qcom_fw_rmnet_data1_wrapper
+09-01 10:17:09.999  3159  3159 I adbd    : adbd service requested 'shell,v2,TERM=dumb:export ANDROID_LOG_TAGS=''; exec 
+logcat '-d' '-t' '4000' '*:S' 'Flutter:V' 'AIRGRAB:V' 'OneDrop:V' 'gallery:V' 'AirGrab:V' 'Drop:V' 'libc:W' 
+'AndroidRuntime:E''
+09-01 10:17:10.069 29544 31763 D AirGrab : frame 320x240 hands=0 gaze=false look=null in=false
+09-01 10:17:10.386  3113  4417 I libsensor-boledalgo: dbv:4292,lux:566.4,cct:5846.0,hsv:-1.0,CWB 
+R:1327.9,G:1117.6,B:744.3Event C:12053.7,R:10000.7,G:5631.1,B:22058.7Cali C:56.9,R:42.6,G:15.4,B:63.5, DC:1
+09-01 10:17:10.949 13265 13265 I SLM-Slad-iptablesManager: SEND SLA NDC COMMAND - PASS  
+/system/bin/iptables-wrapper-1.0 -w -t mangle -A qcom_SLA -p tcp -m state --state NEW -m statistic --mode random 
+--probability 0.800000 -j qcom_fw_wlan0
+09-01 10:17:10.969 13265 13265 I SLM-Slad-iptablesManager: SEND SLA NDC COMMAND - PASS  
+/system/bin/iptables-wrapper-1.0 -w -t mangle -A qcom_SLA -p tcp -m state --state NEW -m statistic --mode random 
+--probability 1.000000 -j qcom_fw_wlan1_wrapper
+09-01 10:17:10.984 13265 13265 I SLM-Slad-iptablesManager: SEND SLA NDC COMMAND - PASS  
+/system/bin/iptables-wrapper-1.0 -w -t mangle -A qcom_SLA -p tcp -m state --state NEW -m statistic --mode random 
+--probability 0.000000 -j qcom_fw_rmnet_data1_wrapper
+09-01 10:17:11.395 29544 31763 D AirGrab : frame 320x240 hands=0 gaze=false look=null in=false
+09-01 10:17:11.646 32211 32648 D vulkan  : searching for layers in 
+'/data/app/~~2YOcgZGa2xByoON0K7tT1Q==/com.tencent.mm-8-b9Q6HDHAZAJwpvQFoGZA==/split_delivery.apk!/lib/arm64-v8a'
+09-01 10:17:11.646 32211 32648 D vulkan  : searching for layers in '/data/app/~~2YOcgZGa2xByoON0K7tT1Q==/com.tencent.mm
+-8-b9Q6HDHAZAJwpvQFoGZA==/split_delivery.config.arm64_v8a.apk!/lib/arm64-v8a'
+09-01 10:17:11.739 32211 32647 I flutter : BridgeMap add 632151859!!
+09-01 10:17:11.739 32211 32647 I flutter : Zidl2DartFFIEnv: Zidl2DartFFIEnv: aff_biz false
+09-01 10:17:11.740 32211 32647 I flutter : BridgeMap add 146897988!!
+09-01 10:17:11.746 32211 32656 I flutter : [I][MicroMsg.Flutter.EmojiPlatformResPathProvider]: configInit
+09-01 10:17:11.746 32211 32656 I flutter : [I][MicroMsg.Flutter.Emoji.SystemEmojiProcessor]: try to init system emoji 
+res , path:/data/user/0/com.tencent.mm/app_font/color_emoji_new
+09-01 10:17:11.746 32211 32656 I flutter : [I][MicroMsg.Flutter.Emoji.SystemEmojiProcessor]: check , read emoji 
+headerinfo bytes count:16
+09-01 10:17:11.746 32211 32656 I flutter : [I][MicroMsg.Flutter.Emoji.SystemEmojiProcessor]: 
+supportVersion:1,emojiVersion:1647833108401000, headerSize:119152
+09-01 10:17:11.764 32211 32656 I flutter : [I][MicroMsg.Flutter.Emoji.SystemEmojiProcessor]: emojiheader parse done, 
+emoji item count:4084 , softbankItem count:470, nameIdxItem count:467
+09-01 10:17:11.771 32211 32656 I flutter : [I][MicroMsg.Flutter.Emoji.QQSmileyManager]: initXMLSmiley texts.length:105 
+_textsCh.length:105
+09-01 10:17:11.772 32211 32656 I flutter : [I][MicroMsg.Flutter.Emoji.QQSmileyManager]: initXMLSmiley success
+09-01 10:17:11.776 32211 32656 I flutter : [I][MicroMsg.Flutter.Emoji.QQSmileyManager]: updateSmiley: new smiley load 
+size: 45
+09-01 10:17:11.796 17059 17577 I lyra-mpt: MiplayTransportSession::CreateKcpSession:198 session=63713 [QOS] reason=2, 
+srtt=96, min/avg/max=88/88/88, windows=0/0, block_tm=0, throughput=410048
+09-01 10:17:12.777 29544 31763 D AirGrab : frame 320x240 hands=0 gaze=false look=null in=false
+09-01 10:17:12.809  3113  4417 I libsensor-boledalgo: dbv:4292,lux:578.8,cct:5897.4,hsv:-1.0,CWB 
+R:1327.9,G:1117.6,B:744.3Event C:12302.3,R:10160.2,G:5745.4,B:22414.6Cali C:56.9,R:42.6,G:15.4,B:63.5, DC:1
+09-01 10:17:13.538  3494  3634 I ThermalObserver: Gallery hdr is disable by thermal.
+09-01 10:17:13.853 29544 29544 I flutter : AIRGRAB frame shape=none in=false look=false att=0.00 
+hud=AirGrabHud.listening phase=idle
+09-01 10:17:13.960  3494  4333 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+09-01 10:17:13.962  3494  4333 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+09-01 10:17:13.962  3494  4333 D InetDiagMessage: Destroyed live tcp sockets for uids={10182} in 9ms
+09-01 10:17:13.964  3494  4333 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+09-01 10:17:13.966  3494  4333 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+09-01 10:17:13.966  3494  4333 D InetDiagMessage: Destroyed live tcp sockets for uids={20182} in 4ms
+09-01 10:17:14.126 29544 31763 D AirGrab : frame 320x240 hands=0 gaze=false look=null in=false
+09-01 10:17:15.546 29544 31763 D AirGrab : frame 320x240 hands=0 gaze=false look=null in=false
+09-01 10:17:16.492 17059 17485 I lyra-conn-phys: PhysConnHandler::SendPayload:137 phys_conn_id=48E4BD74, 
+device_id=53AB8D62, medium_type=100, options={type=1(physical), timeout=10000, restrict=1/1}, data={hash=847894348, 
+len=15}
+09-01 10:17:16.591 17059 17485 I lyra-conn-phys: PhysConnHandler::SendPayload:137 phys_conn_id=48E4BD74, 
+device_id=53AB8D62, medium_type=100, options={type=1(physical), timeout=10000, restrict=1/1}, data={hash=913941809, 
+len=20}
+09-01 10:17:16.603 17059 17485 I lyra-conn-phys: PhysConnHandler::SendPayload:188 finish, phys_conn_id=48E4BD74, 
+data={hash=847894348, len=15}, code=0, msg=success
+09-01 10:17:16.604 17059 17577 I lyra-mpt: MiplayTransportSession::CreateKcpSession:198 session=63713 [QOS] reason=2, 
+srtt=97, min/avg/max=109/109/109, windows=1/0, block_tm=13, throughput=405920
+09-01 10:17:16.629 17059 17485 I lyra-conn-phys: PhysConnHandler::SendPayload:188 finish, phys_conn_id=48E4BD74, 
+data={hash=913941809, len=20}, code=0, msg=success
+09-01 10:17:16.956 29544 31763 D AirGrab : frame 320x240 hands=0 gaze=false look=null in=false
+09-01 10:17:17.616  1972  4668 E CamX    : [ERROR][STATS_AF] camxcafioutil.cpp:5164 GetMiSegImageInfo() Meta Data is 
+NULL
+09-01 10:17:17.616  1972  4668 E CamX    : [ERROR][STATS_AF] camxcafioutil.cpp:5214 GetMiSegImageInfo() Failed to get 
+com.xiaomi.miSceneSeg
+09-01 10:17:17.619  1972  4669 E CamX    : [ERROR][HAL    ] camxsession.cpp:12929 ProcessMetabufferPendingQueue() 
+Pending Queue session OfflineReprocessForThirdPartyApp0 sequence old 723 new 723, FlushStatus 0, forceReleaseAll 0
+09-01 10:17:17.623  1972  4672 W ChiNode : [ WARN][HWCFG            ] camxchinodehwcfgmctfedummy.cpp:798 
+OverrideMCTFEFDCropData() RealtimeDefault0_MCTFE0 req 729 get CropWindow metadata fail NULL pointer
+09-01 10:17:17.625  1972  4668 E CamX    : [ERROR][HAL    ] camxsession.cpp:12929 ProcessMetabufferPendingQueue() 
+Pending Queue session RealtimeDefault0 sequence old 725 new 725, FlushStatus 0, forceReleaseAll 0
+09-01 10:17:17.649  1972  4668 E CamX    : [ERROR][STATS_AF] camxcafioutil.cpp:5164 GetMiSegImageInfo() Meta Data is 
+NULL
+09-01 10:17:17.649  1972  4668 E CamX    : [ERROR][STATS_AF] camxcafioutil.cpp:5214 GetMiSegImageInfo() Failed to get 
+com.xiaomi.miSceneSeg
+09-01 10:17:17.653  1972  4669 W ChiNode : [ WARN][HWCFG            ] camxchinodehwcfgmctfedummy.cpp:798 
+OverrideMCTFEFDCropData() RealtimeDefault0_MCTFE0 req 730 get CropWindow metadata fail NULL pointer
+09-01 10:17:17.656  1972  4668 E CamX    : [ERROR][HAL    ] camxsession.cpp:12929 ProcessMetabufferPendingQueue() 
+Pending Queue session OfflineReprocessForThirdPartyApp0 sequence old 724 new 724, FlushStatus 0, forceReleaseAll 0
+09-01 10:17:17.658  1972  4666 E CamX    : [ERROR][HAL    ] camxsession.cpp:12929 ProcessMetabufferPendingQueue() 
+Pending Queue session RealtimeDefault0 sequence old 726 new 726, FlushStatus 0, forceReleaseAll 0
+09-01 10:17:17.682  1972  4671 E CamX    : [ERROR][STATS_AF] camxcafioutil.cpp:5164 GetMiSegImageInfo() Meta Data is 
+NULL
+09-01 10:17:17.682  1972  4671 E CamX    : [ERROR][STATS_AF] camxcafioutil.cpp:5214 GetMiSegImageInfo() Failed to get 
+com.xiaomi.miSceneSeg
+09-01 10:17:17.690  1972  4666 W ChiNode : [ WARN][HWCFG            ] camxchinodehwcfgmctfedummy.cpp:798 
+OverrideMCTFEFDCropData() RealtimeDefault0_MCTFE0 req 731 get CropWindow metadata fail NULL pointer
+09-01 10:17:17.691  1972  4667 E CamX    : [ERROR][HAL    ] camxsession.cpp:12929 ProcessMetabufferPendingQueue() 
+Pending Queue session RealtimeDefault0 sequence old 727 new 727, FlushStatus 0, forceReleaseAll 0
+09-01 10:17:17.696  1972  4667 E CamX    : [ERROR][HAL    ] camxsession.cpp:12929 ProcessMetabufferPendingQueue() 
+Pending Queue session OfflineReprocessForThirdPartyApp0 sequence old 725 new 725, FlushStatus 0, forceReleaseAll 0
+09-01 10:17:18.050 29544 29544 I flutter : AIRGRAB frame shape=none in=false look=false att=0.00 
+hud=AirGrabHud.listening phase=idle
+09-01 10:17:18.338 29544 31763 D AirGrab : frame 320x240 hands=0 gaze=false look=null in=false
+09-01 10:17:19.706 29544 31763 D AirGrab : frame 320x240 hands=0 gaze=false look=null in=false
+09-01 10:17:21.110 29544 31763 D AirGrab : frame 320x240 hands=0 gaze=false look=null in=false
+09-01 10:17:21.633 17059 17577 I lyra-mpt: MiplayTransportSession::CreateKcpSession:198 session=63713 [QOS] reason=2, 
+srtt=89, min/avg/max=38/38/38, windows=0/0, block_tm=0, throughput=473344
+09-01 10:17:22.226 29544 29544 I flutter : AIRGRAB frame shape=none in=false look=false att=0.00 
+hud=AirGrabHud.listening phase=idle
+09-01 10:17:22.514 29544 31763 D AirGrab : frame 320x240 hands=0 gaze=false look=null in=false
+
+
