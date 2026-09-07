@@ -27,3 +27,4 @@ Thumbs.db
 *.hprof
 .release-bump-lock
 deploy-gallery.tgz
+tmp/
