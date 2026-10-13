@@ -27,6 +27,11 @@ Absolute checkouts on this Windows machine:
 
 Icon family generator and shared OTA live in MessageMe (`messageme`). Do not invent a second pipeline.
 
+## Live hosts
+
+- **MessageMe** API + OTA (`messageme.aml.one`): dedicated VPS. `ssh -p 717 ambrus@85.190.105.25`. App `/home/ambrus/apps/messageme`. Releases `/home/ambrus/www/aml/messageme.aml.one/apk`. Env: `MESSAGEME_SSH` / `MESSAGEME_SSH_PORT`. See `messageme/.cursor/rules/messageme-host.mdc`.
+- **Frankfurt** (One Mail, OneBrowser, pixx, AmL One, `auth.aml.one`, `downloads.aml.one`, `launcher.aml.one`): `ssh -p 717 ambrus@frankfurt.aml.one`. Env: `AML_FRANKFURT_SSH`. Never use `MESSAGEME_SSH` for those products.
+
 ## Graphify
 
 This product's knowledge graph is **this repo's** `graphify-out/`. Always `cd` to this repo before `graphify query` / `graphify update .`.
