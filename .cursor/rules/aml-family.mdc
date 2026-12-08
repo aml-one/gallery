@@ -29,7 +29,7 @@ Icon family generator and shared OTA live in MessageMe (`messageme`). Do not inv
 
 ## Live hosts
 
-- **MessageMe** API + OTA (`messageme.aml.one`): dedicated VPS. `ssh -p 717 ambrus@85.190.105.25`. App `/home/ambrus/apps/messageme`. Releases `/home/ambrus/www/aml/messageme.aml.one/apk`. Env: `MESSAGEME_SSH` / `MESSAGEME_SSH_PORT`. See `messageme/.cursor/rules/messageme-host.mdc`.
+- **MessageMe** API + OTA (`messageme.aml.one`): Frankfurt again (the dedicated VPS `85.190.105.25` was retired in December 2026). `ssh -p 717 ambrus@frankfurt.aml.one`. App `/home/ambrus/apps/messageme`. Releases `/home/ambrus/www/aml/messageme.aml.one/apk`. Env: `MESSAGEME_SSH` / `MESSAGEME_SSH_PORT`. See `messageme/.cursor/rules/messageme-host.mdc`.
 - **Frankfurt** (One Mail, OneBrowser, pixx, AmL One, `auth.aml.one`, `downloads.aml.one`, `launcher.aml.one`): `ssh -p 717 ambrus@frankfurt.aml.one`. Env: `AML_FRANKFURT_SSH`. Never use `MESSAGEME_SSH` for those products.
 
 ## Graphify
